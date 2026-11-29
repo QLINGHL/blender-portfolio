@@ -106,9 +106,9 @@ CANDLE_SIDES = 12
 ARM_R = 0.007
 ARM_SIDES = 8
 STATIONS = [
-    ("Center", 0.280, 0.286, 0.360),
-    ("Left", 0.252, 0.258, 0.318),
-    ("Right", 0.252, 0.258, 0.318),
+    ("Center", 0.280, 0.282, 0.356),
+    ("Left", 0.252, 0.254, 0.314),
+    ("Right", 0.252, 0.254, 0.314),
 ]
 ARM_POINTS_R = [
     (0.016, 0, 0.205), (0.055, 0, 0.208), (0.095, 0, 0.222),
@@ -596,8 +596,9 @@ def check_arm_junction(by_name, base_rings):
 
 
 def check_candle_cup(by_name):
-    """Per station: candle base above the cup floor (design 0.006)
-    and below the cup rim (design 0.012); the wax puddle (r 0.020,
+    """Per station: candle base above the cup floor (design 0.002,
+    i.e. buried 0.001 into the wax puddle top at cup+0.003)
+    and below the cup rim (design 0.016); the wax puddle (r 0.020,
     z cup+0.001..cup+0.003) must sit inside the cup wall (cup radius
     ~0.042-0.044 at that height) and the candle base must meet the
     puddle top -- a gap there means the candle floats."""
@@ -629,9 +630,9 @@ def check_candle_cup(by_name):
             "candle_base_z": round(cnd_base, 4),
             "candle_top_z": round(cnd_top_z, 4),
             "candle_above_floor": round(cnd_base - cup_floor, 4),
-            "candle_above_floor_design": 0.006,
+            "candle_above_floor_design": 0.002,
             "candle_below_rim": round(cup_rim - cnd_base, 4),
-            "candle_below_rim_design": 0.012,
+            "candle_below_rim_design": 0.016,
             "puddle_z": (round(puddle_bot, 4), round(puddle_top, 4)),
             "puddle_z_design": (round(cup_z + 0.001, 3),
                                 round(cup_z + 0.003, 3)),
@@ -643,8 +644,8 @@ def check_candle_cup(by_name):
                 round(cup_r_at_puddle - puddle_r, 4)
                 if cup_r_at_puddle else None),
             "candle_vs_puddle_gap": round(cnd_base - puddle_top, 4),
-            "ok": bool(abs(cnd_base - cup_floor - 0.006) < 0.002
-                       and abs(cup_rim - cnd_base - 0.012) < 0.002
+            "ok": bool(abs(cnd_base - cup_floor - 0.002) < 0.002
+                       and abs(cup_rim - cnd_base - 0.016) < 0.002
                        and abs(puddle_bot - (cup_z + 0.001)) < 0.002
                        and abs(puddle_top - (cup_z + 0.003)) < 0.002
                        and abs(puddle_r - 0.020) < 0.002
@@ -1244,7 +1245,7 @@ def main():
             cc = candle_cup["stations"][label]
             cnd = tapered["Candle%s" % label]
             pud = tapered["WaxPuddle%s" % label]
-            f.write("- %s：烛底 z %.4f，高出杯底 z %.4f 达 %.4f（设计 0.006）、低于杯沿 z %.4f 达 %.4f（设计 0.012）；蜡池 z %.4f–%.4f（设计 %.3f–%.3f）、半径 %.4f（设计 0.020），杯壁在该高度半径 %.4f，蜡池离杯壁 %.4f；**烛底比蜡池顶高 %.4f**（设计应 ≤0.001，见第 7 节待修项）；蜡烛 2 环（每环 12 顶点）%s，蜡池 2 环（每环 12 顶点）%s：%s\n" % (
+            f.write("- %s：烛底 z %.4f，高出杯底 z %.4f 达 %.4f（设计 0.002）、低于杯沿 z %.4f 达 %.4f（设计 0.016）；蜡池 z %.4f–%.4f（设计 %.3f–%.3f）、半径 %.4f（设计 0.020），杯壁在该高度半径 %.4f，蜡池离杯壁 %.4f；烛底与蜡池顶的间隙 %.4f（设计 ≤0.001，负值表示烛底埋进蜡池内）；蜡烛 2 环（每环 12 顶点）%s，蜡池 2 环（每环 12 顶点）%s：%s\n" % (
                 label, cc["candle_base_z"], cc["cup_floor_z"],
                 cc["candle_above_floor"], cc["cup_rim_z"],
                 cc["candle_below_rim"],
@@ -1337,13 +1338,14 @@ def main():
             f.write("待修项：\n\n")
             for _i, (label, _c, _b, _t) in enumerate(STATIONS):
                 cc = candle_cup["stations"][label]
-                f.write("%d. %s 蜡烛悬空 %.4f m：烛底 z %.4f，蜡池顶 z %.4f（蜡池 z %.4f–%.4f、半径 0.020），烛底比蜡池顶高 %.4f——蜡烛没有落在蜡池上，俯视角度下烛根与蜡池之间有一道缝（075 笔记只写了“烛底高出杯底 0.006”，没提蜡池顶与烛底的关系）。修法：三支蜡烛各下移 0.004（烛底 z 改为杯底 + 0.002，埋进蜡池顶 0.001），灯芯与火焰随烛顶同步下移 0.004，蜡滴 z_base 同步下移 0.004；修完重跑本脚本复核到 PASS，重渲美观图与线框图。\n" % (
+                f.write("%d. %s 蜡烛悬空 %.4f m：烛底 z %.4f，蜡池顶 z %.4f（蜡池 z %.4f–%.4f、半径 0.020），烛底比蜡池顶高 %.4f——蜡烛没有落在蜡池上，俯视角度下烛根与蜡池之间有一道缝。修法：三支蜡烛各下移 %.4f（烛底埋进蜡池顶 0.001），灯芯与火焰随烛顶同步下移，蜡滴 z_base 同步下移；修完重跑本脚本复核到 PASS，重渲美观图与线框图。\n" % (
                     _i + 1,
                     label, cc["candle_vs_puddle_gap"],
                     cc["candle_base_z"],
                     cc["puddle_z"][1],
                     cc["puddle_z"][0], cc["puddle_z"][1],
-                    cc["candle_vs_puddle_gap"]))
+                    cc["candle_vs_puddle_gap"],
+                    cc["candle_vs_puddle_gap"] + 0.001))
 
 
 if __name__ == "__main__":

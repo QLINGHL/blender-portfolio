@@ -251,9 +251,9 @@ ARM_SIDES = 8
 
 # Candle stations: (label, cup base z, candle base z, candle top z).
 STATIONS = [
-    ("Center", 0.280, 0.286, 0.360),
-    ("Left", 0.252, 0.258, 0.318),
-    ("Right", 0.252, 0.258, 0.318),
+    ("Center", 0.280, 0.282, 0.356),
+    ("Left", 0.252, 0.254, 0.314),
+    ("Right", 0.252, 0.254, 0.314),
 ]
 # Side-arm polyline (right side, mirrored for left): from the stem at
 # z 0.205 out to the side cup centre at (±0.14, 0, 0.252).
@@ -485,8 +485,8 @@ def main():
                 "5 个断面、16 段；外径 0.044、碗深 0.018；中央杯底 "
                 "z 0.28，两侧杯底 z 0.252\n")
         f.write("- 蜡烛（CandleCenter / CandleLeft / CandleRight）：锥台"
-                " r 0.011→0.010、12 段；中央烛 z 0.286–0.360（高 0.074），"
-                "两侧烛 z 0.258–0.318（高 0.060）\n")
+                " r 0.011→0.010、12 段；中央烛 z 0.282–0.356（高 0.074），"
+                "两侧烛 z 0.254–0.314（高 0.060）\n")
         f.write("- 蜡池（WaxPuddle*）：薄圆盘 r 0.020、厚 0.002，贴在烛杯"
                 "底、围在烛根周围\n")
         f.write("- 灯芯（Wick*）：锥台 r 0.0016→0.0012、高 0.008，深棕\n")

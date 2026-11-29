@@ -25,8 +25,8 @@
   "uv_out_of_bounds": 0,
   "uv_ok": true,
   "uv_utilization_per_part": {
-    "ArmJointLeft": 0.481,
-    "ArmJointRight": 0.49,
+    "ArmJointLeft": 0.49,
+    "ArmJointRight": 0.498,
     "ArmLeft_0": 0.643,
     "ArmLeft_1": 0.686,
     "ArmLeft_2": 0.657,
@@ -500,86 +500,86 @@
           0.013,
           -0.013,
           0.013,
-          0.366,
-          0.41
+          0.362,
+          0.406
         ],
         "expected": [
           -0.013,
           0.013,
           -0.013,
           0.013,
-          0.366,
-          0.41
+          0.362,
+          0.406
         ],
         "rings": [
           {
-            "distance": 0.366,
+            "distance": 0.362,
             "count": 12,
             "center": [
               -0.0,
               -0.0,
-              0.366
+              0.362
             ],
             "radius": 0.001
           },
           {
-            "distance": 0.37,
+            "distance": 0.366,
             "count": 12,
             "center": [
               0.0,
               0.0,
-              0.37
+              0.366
             ],
             "radius": 0.01
           },
           {
-            "distance": 0.378,
+            "distance": 0.374,
             "count": 12,
             "center": [
               0.0,
               0.0,
-              0.378
+              0.374
             ],
             "radius": 0.013
           },
           {
-            "distance": 0.388,
+            "distance": 0.384,
             "count": 12,
             "center": [
               0.0,
               0.0,
-              0.388
+              0.384
             ],
             "radius": 0.011
           },
           {
-            "distance": 0.4,
+            "distance": 0.396,
             "count": 12,
             "center": [
               0.0,
               0.0,
-              0.4
+              0.396
             ],
             "radius": 0.006
           },
           {
-            "distance": 0.41,
+            "distance": 0.406,
             "count": 12,
             "center": [
               -0.0,
               -0.0,
-              0.41
+              0.406
             ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.362,
           0.366,
-          0.37,
-          0.378,
-          0.388,
-          0.4,
-          0.41
+          0.374,
+          0.384,
+          0.396,
+          0.406
         ],
         "ring_counts": [
           12,
@@ -598,12 +598,12 @@
           0.001
         ],
         "design_distances": [
+          0.362,
           0.366,
-          0.37,
-          0.378,
-          0.388,
-          0.4,
-          0.41
+          0.374,
+          0.384,
+          0.396,
+          0.406
         ],
         "design_radii": [
           0.001,
@@ -614,7 +614,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.366
+          0.362
         ],
         "tri_count": 12,
         "ok": true
@@ -625,18 +625,28 @@
           0.013,
           -0.0,
           0.012,
-          0.336,
-          0.36
+          0.332,
+          0.356
         ],
         "expected": [
           0.001,
           0.013,
           -0.0,
           0.012,
-          0.336,
-          0.36
+          0.332,
+          0.356
         ],
         "rings": [
+          {
+            "distance": 0.332,
+            "count": 8,
+            "center": [
+              0.007,
+              0.006,
+              0.332
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.336,
             "count": 8,
@@ -645,27 +655,27 @@
               0.006,
               0.336
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.34,
-            "count": 8,
-            "center": [
-              0.007,
-              0.006,
-              0.34
-            ],
             "radius": 0.005
           },
           {
-            "distance": 0.348,
+            "distance": 0.344,
             "count": 8,
             "center": [
               0.007,
               0.006,
-              0.348
+              0.344
             ],
             "radius": 0.006
+          },
+          {
+            "distance": 0.352,
+            "count": 8,
+            "center": [
+              0.007,
+              0.006,
+              0.352
+            ],
+            "radius": 0.004
           },
           {
             "distance": 0.356,
@@ -675,25 +685,15 @@
               0.006,
               0.356
             ],
-            "radius": 0.004
-          },
-          {
-            "distance": 0.36,
-            "count": 8,
-            "center": [
-              0.007,
-              0.006,
-              0.36
-            ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.332,
           0.336,
-          0.34,
-          0.348,
-          0.356,
-          0.36
+          0.344,
+          0.352,
+          0.356
         ],
         "ring_counts": [
           8,
@@ -710,11 +710,11 @@
           0.001
         ],
         "design_distances": [
+          0.332,
           0.336,
-          0.34,
-          0.348,
-          0.356,
-          0.36
+          0.344,
+          0.352,
+          0.356
         ],
         "design_radii": [
           0.001,
@@ -724,7 +724,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.336
+          0.332
         ],
         "tri_count": 8,
         "ok": true
@@ -735,18 +735,28 @@
           -0.001,
           -0.012,
           0.0,
-          0.336,
-          0.36
+          0.332,
+          0.356
         ],
         "expected": [
           -0.013,
           -0.001,
           -0.012,
           0.0,
-          0.336,
-          0.36
+          0.332,
+          0.356
         ],
         "rings": [
+          {
+            "distance": 0.332,
+            "count": 8,
+            "center": [
+              -0.007,
+              -0.006,
+              0.332
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.336,
             "count": 8,
@@ -755,27 +765,27 @@
               -0.006,
               0.336
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.34,
-            "count": 8,
-            "center": [
-              -0.007,
-              -0.006,
-              0.34
-            ],
             "radius": 0.005
           },
           {
-            "distance": 0.348,
+            "distance": 0.344,
             "count": 8,
             "center": [
               -0.007,
               -0.006,
-              0.348
+              0.344
             ],
             "radius": 0.006
+          },
+          {
+            "distance": 0.352,
+            "count": 8,
+            "center": [
+              -0.007,
+              -0.006,
+              0.352
+            ],
+            "radius": 0.004
           },
           {
             "distance": 0.356,
@@ -785,25 +795,15 @@
               -0.006,
               0.356
             ],
-            "radius": 0.004
-          },
-          {
-            "distance": 0.36,
-            "count": 8,
-            "center": [
-              -0.007,
-              -0.006,
-              0.36
-            ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.332,
           0.336,
-          0.34,
-          0.348,
-          0.356,
-          0.36
+          0.344,
+          0.352,
+          0.356
         ],
         "ring_counts": [
           8,
@@ -820,11 +820,11 @@
           0.001
         ],
         "design_distances": [
+          0.332,
           0.336,
-          0.34,
-          0.348,
-          0.356,
-          0.36
+          0.344,
+          0.352,
+          0.356
         ],
         "design_radii": [
           0.001,
@@ -834,7 +834,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.336
+          0.332
         ],
         "tri_count": 8,
         "ok": true
@@ -955,18 +955,28 @@
           -0.127,
           -0.013,
           0.013,
-          0.324,
-          0.368
+          0.32,
+          0.364
         ],
         "expected": [
           -0.153,
           -0.127,
           -0.013,
           0.013,
-          0.324,
-          0.368
+          0.32,
+          0.364
         ],
         "rings": [
+          {
+            "distance": 0.32,
+            "count": 12,
+            "center": [
+              -0.14,
+              0.0,
+              0.32
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.324,
             "count": 12,
@@ -975,66 +985,56 @@
               0.0,
               0.324
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.328,
-            "count": 12,
-            "center": [
-              -0.14,
-              0.0,
-              0.328
-            ],
             "radius": 0.01
           },
           {
-            "distance": 0.336,
+            "distance": 0.332,
             "count": 12,
             "center": [
               -0.14,
               0.0,
-              0.336
+              0.332
             ],
             "radius": 0.013
           },
           {
-            "distance": 0.346,
+            "distance": 0.342,
             "count": 12,
             "center": [
               -0.14,
               0.0,
-              0.346
+              0.342
             ],
             "radius": 0.011
           },
           {
-            "distance": 0.358,
+            "distance": 0.354,
             "count": 12,
             "center": [
               -0.14,
               0.0,
-              0.358
+              0.354
             ],
             "radius": 0.006
           },
           {
-            "distance": 0.368,
+            "distance": 0.364,
             "count": 12,
             "center": [
               -0.14,
               0.0,
-              0.368
+              0.364
             ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.32,
           0.324,
-          0.328,
-          0.336,
-          0.346,
-          0.358,
-          0.368
+          0.332,
+          0.342,
+          0.354,
+          0.364
         ],
         "ring_counts": [
           12,
@@ -1053,12 +1053,12 @@
           0.001
         ],
         "design_distances": [
+          0.32,
           0.324,
-          0.328,
-          0.336,
-          0.346,
-          0.358,
-          0.368
+          0.332,
+          0.342,
+          0.354,
+          0.364
         ],
         "design_radii": [
           0.001,
@@ -1069,7 +1069,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.324
+          0.32
         ],
         "tri_count": 12,
         "ok": true
@@ -1080,18 +1080,28 @@
           -0.127,
           -0.0,
           0.012,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "expected": [
           -0.139,
           -0.127,
           -0.0,
           0.012,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "rings": [
+          {
+            "distance": 0.29,
+            "count": 8,
+            "center": [
+              -0.133,
+              0.006,
+              0.29
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.294,
             "count": 8,
@@ -1100,27 +1110,27 @@
               0.006,
               0.294
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.298,
-            "count": 8,
-            "center": [
-              -0.133,
-              0.006,
-              0.298
-            ],
             "radius": 0.005
           },
           {
-            "distance": 0.306,
+            "distance": 0.302,
             "count": 8,
             "center": [
               -0.133,
               0.006,
-              0.306
+              0.302
             ],
             "radius": 0.006
+          },
+          {
+            "distance": 0.31,
+            "count": 8,
+            "center": [
+              -0.133,
+              0.006,
+              0.31
+            ],
+            "radius": 0.004
           },
           {
             "distance": 0.314,
@@ -1130,25 +1140,15 @@
               0.006,
               0.314
             ],
-            "radius": 0.004
-          },
-          {
-            "distance": 0.318,
-            "count": 8,
-            "center": [
-              -0.133,
-              0.006,
-              0.318
-            ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "ring_counts": [
           8,
@@ -1165,11 +1165,11 @@
           0.001
         ],
         "design_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "design_radii": [
           0.001,
@@ -1179,7 +1179,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.294
+          0.29
         ],
         "tri_count": 8,
         "ok": true
@@ -1190,18 +1190,28 @@
           -0.141,
           -0.012,
           0.0,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "expected": [
           -0.153,
           -0.141,
           -0.012,
           0.0,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "rings": [
+          {
+            "distance": 0.29,
+            "count": 8,
+            "center": [
+              -0.147,
+              -0.006,
+              0.29
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.294,
             "count": 8,
@@ -1210,27 +1220,27 @@
               -0.006,
               0.294
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.298,
-            "count": 8,
-            "center": [
-              -0.147,
-              -0.006,
-              0.298
-            ],
             "radius": 0.005
           },
           {
-            "distance": 0.306,
+            "distance": 0.302,
             "count": 8,
             "center": [
               -0.147,
               -0.006,
-              0.306
+              0.302
             ],
             "radius": 0.006
+          },
+          {
+            "distance": 0.31,
+            "count": 8,
+            "center": [
+              -0.147,
+              -0.006,
+              0.31
+            ],
+            "radius": 0.004
           },
           {
             "distance": 0.314,
@@ -1240,25 +1250,15 @@
               -0.006,
               0.314
             ],
-            "radius": 0.004
-          },
-          {
-            "distance": 0.318,
-            "count": 8,
-            "center": [
-              -0.147,
-              -0.006,
-              0.318
-            ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "ring_counts": [
           8,
@@ -1275,11 +1275,11 @@
           0.001
         ],
         "design_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "design_radii": [
           0.001,
@@ -1289,7 +1289,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.294
+          0.29
         ],
         "tri_count": 8,
         "ok": true
@@ -1410,18 +1410,28 @@
           0.153,
           -0.013,
           0.013,
-          0.324,
-          0.368
+          0.32,
+          0.364
         ],
         "expected": [
           0.127,
           0.153,
           -0.013,
           0.013,
-          0.324,
-          0.368
+          0.32,
+          0.364
         ],
         "rings": [
+          {
+            "distance": 0.32,
+            "count": 12,
+            "center": [
+              0.14,
+              0.0,
+              0.32
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.324,
             "count": 12,
@@ -1430,66 +1440,56 @@
               0.0,
               0.324
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.328,
-            "count": 12,
-            "center": [
-              0.14,
-              0.0,
-              0.328
-            ],
             "radius": 0.01
           },
           {
-            "distance": 0.336,
+            "distance": 0.332,
             "count": 12,
             "center": [
               0.14,
               0.0,
-              0.336
+              0.332
             ],
             "radius": 0.013
           },
           {
-            "distance": 0.346,
+            "distance": 0.342,
             "count": 12,
             "center": [
               0.14,
               0.0,
-              0.346
+              0.342
             ],
             "radius": 0.011
           },
           {
-            "distance": 0.358,
+            "distance": 0.354,
             "count": 12,
             "center": [
               0.14,
               0.0,
-              0.358
+              0.354
             ],
             "radius": 0.006
           },
           {
-            "distance": 0.368,
+            "distance": 0.364,
             "count": 12,
             "center": [
               0.14,
               0.0,
-              0.368
+              0.364
             ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.32,
           0.324,
-          0.328,
-          0.336,
-          0.346,
-          0.358,
-          0.368
+          0.332,
+          0.342,
+          0.354,
+          0.364
         ],
         "ring_counts": [
           12,
@@ -1508,12 +1508,12 @@
           0.001
         ],
         "design_distances": [
+          0.32,
           0.324,
-          0.328,
-          0.336,
-          0.346,
-          0.358,
-          0.368
+          0.332,
+          0.342,
+          0.354,
+          0.364
         ],
         "design_radii": [
           0.001,
@@ -1524,7 +1524,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.324
+          0.32
         ],
         "tri_count": 12,
         "ok": true
@@ -1535,18 +1535,28 @@
           0.153,
           -0.0,
           0.012,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "expected": [
           0.141,
           0.153,
           -0.0,
           0.012,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "rings": [
+          {
+            "distance": 0.29,
+            "count": 8,
+            "center": [
+              0.147,
+              0.006,
+              0.29
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.294,
             "count": 8,
@@ -1555,27 +1565,27 @@
               0.006,
               0.294
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.298,
-            "count": 8,
-            "center": [
-              0.147,
-              0.006,
-              0.298
-            ],
             "radius": 0.005
           },
           {
-            "distance": 0.306,
+            "distance": 0.302,
             "count": 8,
             "center": [
               0.147,
               0.006,
-              0.306
+              0.302
             ],
             "radius": 0.006
+          },
+          {
+            "distance": 0.31,
+            "count": 8,
+            "center": [
+              0.147,
+              0.006,
+              0.31
+            ],
+            "radius": 0.004
           },
           {
             "distance": 0.314,
@@ -1585,25 +1595,15 @@
               0.006,
               0.314
             ],
-            "radius": 0.004
-          },
-          {
-            "distance": 0.318,
-            "count": 8,
-            "center": [
-              0.147,
-              0.006,
-              0.318
-            ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "ring_counts": [
           8,
@@ -1620,11 +1620,11 @@
           0.001
         ],
         "design_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "design_radii": [
           0.001,
@@ -1634,7 +1634,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.294
+          0.29
         ],
         "tri_count": 8,
         "ok": true
@@ -1645,18 +1645,28 @@
           0.139,
           -0.012,
           0.0,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "expected": [
           0.127,
           0.139,
           -0.012,
           0.0,
-          0.294,
-          0.318
+          0.29,
+          0.314
         ],
         "rings": [
+          {
+            "distance": 0.29,
+            "count": 8,
+            "center": [
+              0.133,
+              -0.006,
+              0.29
+            ],
+            "radius": 0.001
+          },
           {
             "distance": 0.294,
             "count": 8,
@@ -1665,27 +1675,27 @@
               -0.006,
               0.294
             ],
-            "radius": 0.001
-          },
-          {
-            "distance": 0.298,
-            "count": 8,
-            "center": [
-              0.133,
-              -0.006,
-              0.298
-            ],
             "radius": 0.005
           },
           {
-            "distance": 0.306,
+            "distance": 0.302,
             "count": 8,
             "center": [
               0.133,
               -0.006,
-              0.306
+              0.302
             ],
             "radius": 0.006
+          },
+          {
+            "distance": 0.31,
+            "count": 8,
+            "center": [
+              0.133,
+              -0.006,
+              0.31
+            ],
+            "radius": 0.004
           },
           {
             "distance": 0.314,
@@ -1695,25 +1705,15 @@
               -0.006,
               0.314
             ],
-            "radius": 0.004
-          },
-          {
-            "distance": 0.318,
-            "count": 8,
-            "center": [
-              0.133,
-              -0.006,
-              0.318
-            ],
             "radius": 0.001
           }
         ],
         "ring_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "ring_counts": [
           8,
@@ -1730,11 +1730,11 @@
           0.001
         ],
         "design_distances": [
+          0.29,
           0.294,
-          0.298,
-          0.306,
-          0.314,
-          0.318
+          0.302,
+          0.31,
+          0.314
         ],
         "design_radii": [
           0.001,
@@ -1744,7 +1744,7 @@
           0.001
         ],
         "tri_axial_positions": [
-          0.294
+          0.29
         ],
         "tri_count": 8,
         "ok": true
@@ -1757,32 +1757,32 @@
           0.011,
           -0.011,
           0.011,
-          0.286,
-          0.36
+          0.282,
+          0.356
         ],
         "expected": [
           -0.011,
           0.011,
           -0.011,
           0.011,
-          0.286,
-          0.36
+          0.282,
+          0.356
         ],
         "rings": [
           [
-            0.286,
+            0.282,
             12,
             0.011
           ],
           [
-            0.36,
+            0.356,
             12,
             0.01
           ]
         ],
         "tri_axial_positions": [
-          0.286,
-          0.36
+          0.282,
+          0.356
         ],
         "tri_count": 24,
         "ok": true
@@ -1829,32 +1829,32 @@
           0.002,
           -0.001,
           0.001,
-          0.36,
-          0.368
+          0.356,
+          0.364
         ],
         "expected": [
           -0.002,
           0.002,
           -0.002,
           0.002,
-          0.36,
-          0.368
+          0.356,
+          0.364
         ],
         "rings": [
           [
-            0.36,
+            0.356,
             6,
             0.002
           ],
           [
-            0.368,
+            0.364,
             6,
             0.001
           ]
         ],
         "tri_axial_positions": [
-          0.36,
-          0.368
+          0.356,
+          0.364
         ],
         "tri_count": 12,
         "ok": true
@@ -1865,32 +1865,32 @@
           -0.129,
           -0.011,
           0.011,
-          0.258,
-          0.318
+          0.254,
+          0.314
         ],
         "expected": [
           -0.151,
           -0.129,
           -0.011,
           0.011,
-          0.258,
-          0.318
+          0.254,
+          0.314
         ],
         "rings": [
           [
-            0.258,
+            0.254,
             12,
             0.011
           ],
           [
-            0.318,
+            0.314,
             12,
             0.01
           ]
         ],
         "tri_axial_positions": [
-          0.258,
-          0.318
+          0.254,
+          0.314
         ],
         "tri_count": 24,
         "ok": true
@@ -1937,32 +1937,32 @@
           -0.138,
           -0.001,
           0.001,
-          0.318,
-          0.326
+          0.314,
+          0.322
         ],
         "expected": [
           -0.142,
           -0.138,
           -0.002,
           0.002,
-          0.318,
-          0.326
+          0.314,
+          0.322
         ],
         "rings": [
           [
-            0.318,
+            0.314,
             6,
             0.002
           ],
           [
-            0.326,
+            0.322,
             6,
             0.001
           ]
         ],
         "tri_axial_positions": [
-          0.318,
-          0.326
+          0.314,
+          0.322
         ],
         "tri_count": 12,
         "ok": true
@@ -1973,32 +1973,32 @@
           0.151,
           -0.011,
           0.011,
-          0.258,
-          0.318
+          0.254,
+          0.314
         ],
         "expected": [
           0.129,
           0.151,
           -0.011,
           0.011,
-          0.258,
-          0.318
+          0.254,
+          0.314
         ],
         "rings": [
           [
-            0.258,
+            0.254,
             12,
             0.011
           ],
           [
-            0.318,
+            0.314,
             12,
             0.01
           ]
         ],
         "tri_axial_positions": [
-          0.258,
-          0.318
+          0.254,
+          0.314
         ],
         "tri_count": 24,
         "ok": true
@@ -2045,32 +2045,32 @@
           0.142,
           -0.001,
           0.001,
-          0.318,
-          0.326
+          0.314,
+          0.322
         ],
         "expected": [
           0.138,
           0.142,
           -0.002,
           0.002,
-          0.318,
-          0.326
+          0.314,
+          0.322
         ],
         "rings": [
           [
-            0.318,
+            0.314,
             6,
             0.002
           ],
           [
-            0.326,
+            0.322,
             6,
             0.001
           ]
         ],
         "tri_axial_positions": [
-          0.318,
-          0.326
+          0.314,
+          0.322
         ],
         "tri_count": 12,
         "ok": true
@@ -2512,12 +2512,12 @@
         "Center": {
           "cup_floor_z": 0.28,
           "cup_rim_z": 0.298,
-          "candle_base_z": 0.286,
-          "candle_top_z": 0.36,
-          "candle_above_floor": 0.006,
-          "candle_above_floor_design": 0.006,
-          "candle_below_rim": 0.012,
-          "candle_below_rim_design": 0.012,
+          "candle_base_z": 0.282,
+          "candle_top_z": 0.356,
+          "candle_above_floor": 0.002,
+          "candle_above_floor_design": 0.002,
+          "candle_below_rim": 0.016,
+          "candle_below_rim_design": 0.016,
           "puddle_z": [
             0.281,
             0.283
@@ -2530,18 +2530,18 @@
           "puddle_radius_design": 0.02,
           "cup_radius_at_puddle": 0.042,
           "puddle_wall_clearance": 0.022,
-          "candle_vs_puddle_gap": 0.003,
-          "ok": false
+          "candle_vs_puddle_gap": -0.001,
+          "ok": true
         },
         "Left": {
           "cup_floor_z": 0.252,
           "cup_rim_z": 0.27,
-          "candle_base_z": 0.258,
-          "candle_top_z": 0.318,
-          "candle_above_floor": 0.006,
-          "candle_above_floor_design": 0.006,
-          "candle_below_rim": 0.012,
-          "candle_below_rim_design": 0.012,
+          "candle_base_z": 0.254,
+          "candle_top_z": 0.314,
+          "candle_above_floor": 0.002,
+          "candle_above_floor_design": 0.002,
+          "candle_below_rim": 0.016,
+          "candle_below_rim_design": 0.016,
           "puddle_z": [
             0.253,
             0.255
@@ -2554,18 +2554,18 @@
           "puddle_radius_design": 0.02,
           "cup_radius_at_puddle": 0.042,
           "puddle_wall_clearance": 0.022,
-          "candle_vs_puddle_gap": 0.003,
-          "ok": false
+          "candle_vs_puddle_gap": -0.001,
+          "ok": true
         },
         "Right": {
           "cup_floor_z": 0.252,
           "cup_rim_z": 0.27,
-          "candle_base_z": 0.258,
-          "candle_top_z": 0.318,
-          "candle_above_floor": 0.006,
-          "candle_above_floor_design": 0.006,
-          "candle_below_rim": 0.012,
-          "candle_below_rim_design": 0.012,
+          "candle_base_z": 0.254,
+          "candle_top_z": 0.314,
+          "candle_above_floor": 0.002,
+          "candle_above_floor_design": 0.002,
+          "candle_below_rim": 0.016,
+          "candle_below_rim_design": 0.016,
           "puddle_z": [
             0.253,
             0.255
@@ -2578,22 +2578,22 @@
           "puddle_radius_design": 0.02,
           "cup_radius_at_puddle": 0.042,
           "puddle_wall_clearance": 0.022,
-          "candle_vs_puddle_gap": 0.003,
-          "ok": false
+          "candle_vs_puddle_gap": -0.001,
+          "ok": true
         }
       },
-      "ok": false
+      "ok": true
     },
     "flame_wick": {
       "stations": {
         "Center": {
-          "flame_base_z": 0.366,
-          "flame_base_design": 0.366,
-          "flame_top_z": 0.41,
-          "flame_top_design": 0.41,
-          "wick_bottom_z": 0.36,
-          "wick_top_z": 0.368,
-          "wick_top_design": 0.368,
+          "flame_base_z": 0.362,
+          "flame_base_design": 0.362,
+          "flame_top_z": 0.406,
+          "flame_top_design": 0.406,
+          "wick_bottom_z": 0.356,
+          "wick_top_z": 0.364,
+          "wick_top_design": 0.364,
           "flame_wick_overlap": 0.002,
           "flame_wick_overlap_design": 0.002,
           "flame_radius_at_wick_top": 0.0055,
@@ -2602,13 +2602,13 @@
           "ok": true
         },
         "Left": {
-          "flame_base_z": 0.324,
-          "flame_base_design": 0.324,
-          "flame_top_z": 0.368,
-          "flame_top_design": 0.368,
-          "wick_bottom_z": 0.318,
-          "wick_top_z": 0.326,
-          "wick_top_design": 0.326,
+          "flame_base_z": 0.32,
+          "flame_base_design": 0.32,
+          "flame_top_z": 0.364,
+          "flame_top_design": 0.364,
+          "wick_bottom_z": 0.314,
+          "wick_top_z": 0.322,
+          "wick_top_design": 0.322,
           "flame_wick_overlap": 0.002,
           "flame_wick_overlap_design": 0.002,
           "flame_radius_at_wick_top": 0.0055,
@@ -2617,13 +2617,13 @@
           "ok": true
         },
         "Right": {
-          "flame_base_z": 0.324,
-          "flame_base_design": 0.324,
-          "flame_top_z": 0.368,
-          "flame_top_design": 0.368,
-          "wick_bottom_z": 0.318,
-          "wick_top_z": 0.326,
-          "wick_top_design": 0.326,
+          "flame_base_z": 0.32,
+          "flame_base_design": 0.32,
+          "flame_top_z": 0.364,
+          "flame_top_design": 0.364,
+          "wick_bottom_z": 0.314,
+          "wick_top_z": 0.322,
+          "wick_top_design": 0.322,
           "flame_wick_overlap": 0.002,
           "flame_wick_overlap_design": 0.002,
           "flame_radius_at_wick_top": 0.0055,
@@ -2652,12 +2652,12 @@
           "max_radius": 0.006,
           "max_radius_design": 0.006,
           "z_range": [
-            0.336,
-            0.36
+            0.332,
+            0.356
           ],
           "z_range_design": [
-            0.336,
-            0.36
+            0.332,
+            0.356
           ],
           "ok": true
         },
@@ -2677,12 +2677,12 @@
           "max_radius": 0.006,
           "max_radius_design": 0.006,
           "z_range": [
-            0.336,
-            0.36
+            0.332,
+            0.356
           ],
           "z_range_design": [
-            0.336,
-            0.36
+            0.332,
+            0.356
           ],
           "ok": true
         },
@@ -2702,12 +2702,12 @@
           "max_radius": 0.006,
           "max_radius_design": 0.006,
           "z_range": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "z_range_design": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "ok": true
         },
@@ -2727,12 +2727,12 @@
           "max_radius": 0.006,
           "max_radius_design": 0.006,
           "z_range": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "z_range_design": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "ok": true
         },
@@ -2752,12 +2752,12 @@
           "max_radius": 0.006,
           "max_radius_design": 0.006,
           "z_range": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "z_range_design": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "ok": true
         },
@@ -2777,12 +2777,12 @@
           "max_radius": 0.006,
           "max_radius_design": 0.006,
           "z_range": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "z_range_design": [
-            0.294,
-            0.318
+            0.29,
+            0.314
           ],
           "ok": true
         }
@@ -2802,11 +2802,11 @@
         -0.108,
         0.108,
         0.0,
-        0.41
+        0.406
       ],
       "width": 0.368,
       "depth": 0.216,
-      "height": 0.41,
+      "height": 0.406,
       "note_size": [
         0.37,
         0.41,
@@ -2852,7 +2852,7 @@
     },
     "analytic_flipped_total": 0
   },
-  "structure_ok": false,
+  "structure_ok": true,
   "materials": {
     "rows": [
       {
@@ -2937,5 +2937,5 @@
     "assignment_mismatches": [],
     "empty_material_slots": 0
   },
-  "overall_pass": false
+  "overall_pass": true
 }

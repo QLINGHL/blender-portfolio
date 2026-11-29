@@ -129,10 +129,18 @@ def main():
     d.text((36, fy + 52), footer2, fill=(60, 60, 60), font=font(28))
     n_mats = len(s["materials"]["rows"])
     ok_mats = sum(1 for r in s["materials"]["rows"] if r["ok"])
-    footer3 = ("Materials: %d/%d node values match design (4 incl. glowing "
-               "flame)   |   Overall 0.37 x 0.22 x 0.41 m   |   "
-               "Defect: candle floats 0.003 above wax puddle (see checklist "
-               "section 7)" % (ok_mats, n_mats))
+    if s["overall_pass"]:
+        footer3 = ("Materials: %d/%d node values match design (4 incl. glowing "
+                   "flame)   |   Overall 0.37 x 0.22 x 0.41 m   |   "
+                   "Defect: none — candle base embedded %.4f m into wax "
+                   "puddle (077 fix)" % (ok_mats, n_mats,
+                                          -cc["Center"]["candle_vs_puddle_gap"]))
+    else:
+        footer3 = ("Materials: %d/%d node values match design (4 incl. glowing "
+                   "flame)   |   Overall 0.37 x 0.22 x 0.41 m   |   "
+                   "Defect: candle floats %.4f above wax puddle (see checklist "
+                   "section 7)" % (ok_mats, n_mats,
+                                    cc["Center"]["candle_vs_puddle_gap"]))
     d.text((36, fy + 90), footer3, fill=(60, 60, 60), font=font(28))
     sheet.save(SHEET)
     print("SHEET_WRITTEN:", SHEET, sheet.size)
