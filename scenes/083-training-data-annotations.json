@@ -1,0 +1,764 @@
+{
+  "asset": "armillary_training_data",
+  "labels": [
+    "lowpoly_alchemist",
+    "lowpoly_armillary_astrolabe",
+    "lowpoly_crystal_chandelier",
+    "lowpoly_worktable"
+  ],
+  "source_blends": [
+    "scenes/081-lowpoly-armillary.blend",
+    "scenes/078-lowpoly-chandelier.blend",
+    "scenes/049-lowpoly-alchemist.blend"
+  ],
+  "layout": "Studio scene, no walls: the 081 armillary astrolabe stands on a small wooden worktable at (0.50, -0.10), table top surface z 0.725, astrolabe top (pointer) at z ~1.195; the 078 crystal chandelier hangs in the air at (-0.55, -0.10) with its hanging ring top at z 0.838, brass chain and stem, tray with four arms and candles, five faceted crystals and a brass finial ball; the 049 alchemist stands behind the table at (0, 0.55) facing the front camera so the flask he holds in front of him stays visible. Ground plane + three-point studio lights. Views are front / front-right diagonal / right side / high from the left.",
+  "image": "renders/083-training-data-sample.png",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized 0-1 within each view's own 512x512 panel, origin top-left, y down; 'panel' gives the view's [x, y, w, h] in the 1024x1024 sheet, so a full-sheet coordinate is (panel_x + bbox_x*512)/1024",
+  "poly_counts": {
+    "groups": {
+      "alchemist": 1004,
+      "armillary": 1324,
+      "chandelier": 2820,
+      "worktable": 30
+    },
+    "per_object": {
+      "Shoe.001": 6,
+      "Shoe": 6,
+      "Shawl": 32,
+      "Robe": 48,
+      "PotionRedCork": 18,
+      "PotionRedBody": 24,
+      "PotionPurpleCork": 18,
+      "PotionPurpleBody": 24,
+      "PotionBlueCork": 18,
+      "PotionBlueBody": 24,
+      "Neck": 18,
+      "Leg.001": 36,
+      "Leg": 36,
+      "Head": 48,
+      "Hand.001": 24,
+      "Hand": 24,
+      "HairCap": 40,
+      "GoggleStrap": 64,
+      "GoggleRim.001": 48,
+      "GoggleRim": 48,
+      "GoggleLens.001": 24,
+      "GoggleLens": 24,
+      "FlaskLiquid": 32,
+      "FlaskCork": 18,
+      "Flask": 40,
+      "Eye.001": 18,
+      "Eye": 18,
+      "Cuff.001": 18,
+      "Cuff": 18,
+      "Collar": 24,
+      "Buckle": 6,
+      "Belt": 24,
+      "Beard": 40,
+      "Arm.001": 36,
+      "Arm": 36,
+      "ApronStrap.001": 6,
+      "ApronStrap": 6,
+      "ApronPocket": 6,
+      "Apron": 6,
+      "Stem.001": 36,
+      "Pointer": 24,
+      "PivotBall1": 48,
+      "PivotBall0": 48,
+      "MeridianRing": 128,
+      "Globe": 192,
+      "FinialBall.001": 48,
+      "EquatorRing": 128,
+      "EclipticRing": 128,
+      "CradleRing": 160,
+      "CradlePost1": 24,
+      "CradlePost0": 24,
+      "Continent2": 48,
+      "Continent1": 48,
+      "Continent0": 48,
+      "Base": 168,
+      "AxisRod": 24,
+      "Wick3": 18,
+      "Wick2": 18,
+      "Wick1": 18,
+      "Wick0": 18,
+      "WaxPuddle3": 36,
+      "WaxPuddle2": 36,
+      "WaxPuddle1": 36,
+      "WaxPuddle0": 36,
+      "Tray": 288,
+      "TopEye": 48,
+      "Stem": 224,
+      "HangingRing": 96,
+      "Flame3": 72,
+      "Flame2": 72,
+      "Flame1": 72,
+      "Flame0": 72,
+      "FinialTip": 24,
+      "FinialBall": 80,
+      "Cup3": 80,
+      "Cup2": 80,
+      "Cup1": 80,
+      "Cup0": 80,
+      "CrystalSmall3": 12,
+      "CrystalSmall2": 12,
+      "CrystalSmall1": 12,
+      "CrystalSmall0": 12,
+      "CrystalCapSmall3": 24,
+      "CrystalCapSmall2": 24,
+      "CrystalCapSmall1": 24,
+      "CrystalCapSmall0": 24,
+      "CrystalCapBig": 24,
+      "CrystalBig": 12,
+      "ChainLink_3": 60,
+      "ChainLink_2": 60,
+      "ChainLink_1": 60,
+      "ChainLink_0": 60,
+      "Candle3": 36,
+      "Candle2": 36,
+      "Candle1": 36,
+      "Candle0": 36,
+      "ArmJoint3": 48,
+      "ArmJoint2": 48,
+      "ArmJoint1": 48,
+      "ArmJoint0": 48,
+      "Arm3_4": 24,
+      "Arm3_3": 24,
+      "Arm3_2": 24,
+      "Arm3_1": 24,
+      "Arm3_0": 24,
+      "Arm2_4": 24,
+      "Arm2_3": 24,
+      "Arm2_2": 24,
+      "Arm2_1": 24,
+      "Arm2_0": 24,
+      "Arm1_4": 24,
+      "Arm1_3": 24,
+      "Arm1_2": 24,
+      "Arm1_1": 24,
+      "Arm1_0": 24,
+      "Arm0_4": 24,
+      "Arm0_3": 24,
+      "Arm0_2": 24,
+      "Arm0_1": 24,
+      "Arm0_0": 24,
+      "Table_Top": 6,
+      "TableLeg_0": 6,
+      "TableLeg_1": 6,
+      "TableLeg_2": 6,
+      "TableLeg_3": 6
+    }
+  },
+  "total_polys": 5178,
+  "scene_total_polys": 5179,
+  "views": [
+    {
+      "view": "front",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 9.7,
+      "panel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3614,
+        0.3539,
+        0.6938,
+        0.6926
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4323,
+            0.3539,
+            0.5677,
+            0.6664
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5,
+              0.3931
+            ],
+            "goggles_center": [
+              0.5,
+              0.3786
+            ],
+            "flask_center": [
+              0.5,
+              0.4865
+            ],
+            "flask_liquid_center": [
+              0.5,
+              0.4957
+            ],
+            "belt_bottle_red_center": [
+              0.4533,
+              0.52
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_armillary_astrolabe",
+          "bbox": [
+            0.5617,
+            0.4627,
+            0.6226,
+            0.5548
+          ],
+          "keypoints": {
+            "base_center": [
+              0.5922,
+              0.5439
+            ],
+            "globe_center": [
+              0.5929,
+              0.4977
+            ],
+            "continent0_center": [
+              0.5876,
+              0.4946
+            ],
+            "equator_ring_center": [
+              0.5929,
+              0.4977
+            ],
+            "meridian_ring_center": [
+              0.5929,
+              0.4977
+            ],
+            "finial_ball_center": [
+              0.5933,
+              0.4683
+            ],
+            "pointer_center": [
+              0.5933,
+              0.4655
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_crystal_chandelier",
+          "bbox": [
+            0.3614,
+            0.52,
+            0.438,
+            0.6685
+          ],
+          "keypoints": {
+            "hanging_ring_center": [
+              0.3984,
+              0.5296
+            ],
+            "chain_link_1_center": [
+              0.3987,
+              0.5537
+            ],
+            "tray_center": [
+              0.3999,
+              0.6255
+            ],
+            "crystal_big_center": [
+              0.4002,
+              0.6436
+            ],
+            "crystal_small0_center": [
+              0.4227,
+              0.6307
+            ],
+            "finial_ball_center": [
+              0.4004,
+              0.6602
+            ],
+            "cup0_center": [
+              0.4307,
+              0.6152
+            ],
+            "flame0_center": [
+              0.4306,
+              0.6034
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5175,
+            0.5375,
+            0.6938,
+            0.6926
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.6013,
+              0.5531
+            ],
+            "table_center": [
+              0.6005,
+              0.6031
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "diag",
+      "azimuth_deg": 44.1,
+      "elevation_deg": 19.2,
+      "panel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3838,
+        0.362,
+        0.6328,
+        0.7222
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.455,
+            0.362,
+            0.6033,
+            0.6524
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5446,
+              0.3986
+            ],
+            "goggles_center": [
+              0.5264,
+              0.3883
+            ],
+            "flask_center": [
+              0.4909,
+              0.4892
+            ],
+            "flask_liquid_center": [
+              0.4909,
+              0.4973
+            ],
+            "belt_bottle_red_center": [
+              0.4627,
+              0.5083
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_armillary_astrolabe",
+          "bbox": [
+            0.5035,
+            0.4896,
+            0.5606,
+            0.5772
+          ],
+          "keypoints": {
+            "base_center": [
+              0.5321,
+              0.5625
+            ],
+            "globe_center": [
+              0.5325,
+              0.5213
+            ],
+            "continent0_center": [
+              0.5194,
+              0.5182
+            ],
+            "equator_ring_center": [
+              0.5325,
+              0.5213
+            ],
+            "meridian_ring_center": [
+              0.5325,
+              0.5213
+            ],
+            "finial_ball_center": [
+              0.5328,
+              0.4947
+            ],
+            "pointer_center": [
+              0.5328,
+              0.4922
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_crystal_chandelier",
+          "bbox": [
+            0.3838,
+            0.4995,
+            0.442,
+            0.6192
+          ],
+          "keypoints": {
+            "hanging_ring_center": [
+              0.4107,
+              0.5073
+            ],
+            "chain_link_1_center": [
+              0.4113,
+              0.5269
+            ],
+            "tray_center": [
+              0.4129,
+              0.5848
+            ],
+            "crystal_big_center": [
+              0.4133,
+              0.5992
+            ],
+            "crystal_small0_center": [
+              0.4383,
+              0.5935
+            ],
+            "finial_ball_center": [
+              0.4137,
+              0.6124
+            ],
+            "cup0_center": [
+              0.4303,
+              0.5838
+            ],
+            "flame0_center": [
+              0.4301,
+              0.5742
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4468,
+            0.536,
+            0.6328,
+            0.7222
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5384,
+              0.573
+            ],
+            "table_center": [
+              0.5379,
+              0.6172
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "azimuth_deg": 90.0,
+      "elevation_deg": 9.5,
+      "panel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3876,
+        0.3602,
+        0.6368,
+        0.7174
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.467,
+            0.3602,
+            0.6368,
+            0.6696
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5706,
+              0.4007
+            ],
+            "goggles_center": [
+              0.5411,
+              0.3839
+            ],
+            "flask_center": [
+              0.4861,
+              0.4846
+            ],
+            "flask_liquid_center": [
+              0.4861,
+              0.4935
+            ],
+            "belt_bottle_red_center": [
+              0.4883,
+              0.5095
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_armillary_astrolabe",
+          "bbox": [
+            0.4222,
+            0.4697,
+            0.4841,
+            0.5634
+          ],
+          "keypoints": {
+            "base_center": [
+              0.4531,
+              0.5521
+            ],
+            "globe_center": [
+              0.4528,
+              0.5053
+            ],
+            "continent0_center": [
+              0.4393,
+              0.4988
+            ],
+            "equator_ring_center": [
+              0.4528,
+              0.5053
+            ],
+            "meridian_ring_center": [
+              0.4528,
+              0.5053
+            ],
+            "finial_ball_center": [
+              0.4526,
+              0.4754
+            ],
+            "pointer_center": [
+              0.4526,
+              0.4726
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_crystal_chandelier",
+          "bbox": [
+            0.4273,
+            0.4961,
+            0.4937,
+            0.6255
+          ],
+          "keypoints": {
+            "hanging_ring_center": [
+              0.46,
+              0.5045
+            ],
+            "chain_link_1_center": [
+              0.4602,
+              0.5254
+            ],
+            "tray_center": [
+              0.4605,
+              0.588
+            ],
+            "crystal_big_center": [
+              0.4606,
+              0.6038
+            ],
+            "crystal_small0_center": [
+              0.4786,
+              0.6025
+            ],
+            "finial_ball_center": [
+              0.4607,
+              0.6183
+            ],
+            "cup0_center": [
+              0.4595,
+              0.5855
+            ],
+            "flame0_center": [
+              0.4594,
+              0.5749
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.3876,
+            0.5419,
+            0.5102,
+            0.7174
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.4528,
+              0.5636
+            ],
+            "table_center": [
+              0.4532,
+              0.6149
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "high",
+      "azimuth_deg": 297.9,
+      "elevation_deg": 41.7,
+      "panel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3895,
+        0.3813,
+        0.6293,
+        0.6589
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.3895,
+            0.3813,
+            0.5326,
+            0.6165
+          ],
+          "keypoints": {
+            "head_center": [
+              0.4465,
+              0.4168
+            ],
+            "goggles_center": [
+              0.4685,
+              0.4125
+            ],
+            "flask_center": [
+              0.5105,
+              0.4938
+            ],
+            "flask_liquid_center": [
+              0.5104,
+              0.4995
+            ],
+            "belt_bottle_red_center": [
+              0.4911,
+              0.5373
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_armillary_astrolabe",
+          "bbox": [
+            0.5405,
+            0.4421,
+            0.5865,
+            0.5077
+          ],
+          "keypoints": {
+            "base_center": [
+              0.5635,
+              0.4905
+            ],
+            "globe_center": [
+              0.5649,
+              0.4633
+            ],
+            "continent0_center": [
+              0.5725,
+              0.466
+            ],
+            "equator_ring_center": [
+              0.5649,
+              0.4633
+            ],
+            "meridian_ring_center": [
+              0.5649,
+              0.4633
+            ],
+            "finial_ball_center": [
+              0.5658,
+              0.4455
+            ],
+            "pointer_center": [
+              0.5659,
+              0.4438
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_crystal_chandelier",
+          "bbox": [
+            0.4667,
+            0.569,
+            0.5228,
+            0.6589
+          ],
+          "keypoints": {
+            "hanging_ring_center": [
+              0.4944,
+              0.5756
+            ],
+            "chain_link_1_center": [
+              0.4944,
+              0.5898
+            ],
+            "tray_center": [
+              0.4946,
+              0.6308
+            ],
+            "crystal_big_center": [
+              0.4947,
+              0.6408
+            ],
+            "crystal_small0_center": [
+              0.4878,
+              0.6199
+            ],
+            "finial_ball_center": [
+              0.4947,
+              0.6499
+            ],
+            "cup0_center": [
+              0.5062,
+              0.6087
+            ],
+            "flame0_center": [
+              0.5063,
+              0.6021
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5004,
+            0.4424,
+            0.6293,
+            0.6073
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5662,
+              0.4918
+            ],
+            "table_center": [
+              0.5647,
+              0.5203
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
