@@ -1,0 +1,1870 @@
+{
+  "asset": "084-lowpoly-rune-circle",
+  "parts": 36,
+  "total_faces": 1008,
+  "total_verts": 1037,
+  "tris": 120,
+  "quads": 888,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 48,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 48,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "BaseDisc": 0.391,
+    "CentreDisc": 0.433,
+    "CentreDot": 0.623,
+    "HexBar_T0_0": 0.136,
+    "HexBar_T0_1": 0.136,
+    "HexBar_T0_2": 0.136,
+    "HexBar_T1_0": 0.141,
+    "HexBar_T1_1": 0.141,
+    "HexBar_T1_2": 0.141,
+    "RingInner": 0.1,
+    "RingMiddle": 0.066,
+    "RingOuter": 0.053,
+    "RuneBar_00": 0.823,
+    "RuneBar_02": 0.823,
+    "RuneBar_04": 0.823,
+    "RuneBar_06": 0.823,
+    "RuneBar_08": 0.823,
+    "RuneBar_10": 0.823,
+    "RuneBar_12": 0.823,
+    "RuneBar_14": 0.823,
+    "RuneBar_16": 0.823,
+    "RuneBar_18": 0.823,
+    "RuneBar_20": 0.823,
+    "RuneBar_22": 0.823,
+    "RuneDiamond_01": 0.796,
+    "RuneDiamond_03": 0.796,
+    "RuneDiamond_05": 0.796,
+    "RuneDiamond_07": 0.796,
+    "RuneDiamond_09": 0.796,
+    "RuneDiamond_11": 0.796,
+    "RuneDiamond_13": 0.796,
+    "RuneDiamond_15": 0.796,
+    "RuneDiamond_17": 0.796,
+    "RuneDiamond_19": 0.796,
+    "RuneDiamond_21": 0.796,
+    "RuneDiamond_23": 0.796
+  },
+  "uv_islands": 226,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "BaseDisc",
+  "empty_material_slots": 0,
+  "structure": {
+    "base_lathe": {
+      "range": [
+        -0.6,
+        0.6,
+        -0.6,
+        0.6,
+        0.0,
+        0.012
+      ],
+      "expected": [
+        -0.6,
+        0.6,
+        -0.6,
+        0.6,
+        0.0,
+        0.012
+      ],
+      "rings": [
+        {
+          "distance": 0.0,
+          "count": 48,
+          "center": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.001
+        },
+        {
+          "distance": 0.0,
+          "count": 48,
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.6
+        },
+        {
+          "distance": 0.008,
+          "count": 48,
+          "center": [
+            0.0,
+            0.0,
+            0.008
+          ],
+          "radius": 0.6
+        },
+        {
+          "distance": 0.012,
+          "count": 48,
+          "center": [
+            -0.0,
+            0.0,
+            0.012
+          ],
+          "radius": 0.001
+        },
+        {
+          "distance": 0.012,
+          "count": 48,
+          "center": [
+            0.0,
+            -0.0,
+            0.012
+          ],
+          "radius": 0.58
+        }
+      ],
+      "ring_distances": [
+        0.0,
+        0.0,
+        0.008,
+        0.012,
+        0.012
+      ],
+      "ring_counts": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "ring_radii": [
+        0.001,
+        0.6,
+        0.6,
+        0.001,
+        0.58
+      ],
+      "design_distances": [
+        0.0,
+        0.0,
+        0.008,
+        0.012,
+        0.012
+      ],
+      "design_radii": [
+        0.001,
+        0.6,
+        0.6,
+        0.001,
+        0.58
+      ],
+      "tri_axial_positions": [
+        0.0
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "annuli": {
+      "RingOuter": {
+        "range": [
+          -0.53,
+          0.53,
+          -0.53,
+          0.53,
+          0.012,
+          0.02
+        ],
+        "expected": [
+          -0.53,
+          0.53,
+          -0.53,
+          0.53,
+          0.012,
+          0.02
+        ],
+        "rings": [
+          [
+            0.012,
+            48,
+            0.5,
+            [
+              -0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          [
+            0.012,
+            48,
+            0.53,
+            [
+              -0.0,
+              -0.0,
+              0.012
+            ]
+          ],
+          [
+            0.02,
+            48,
+            0.5,
+            [
+              -0.0,
+              0.0,
+              0.02
+            ]
+          ],
+          [
+            0.02,
+            48,
+            0.53,
+            [
+              -0.0,
+              -0.0,
+              0.02
+            ]
+          ]
+        ],
+        "ring_centres": [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0
+          ]
+        ],
+        "ok": true
+      },
+      "RingMiddle": {
+        "range": [
+          -0.41,
+          0.41,
+          -0.41,
+          0.41,
+          0.012,
+          0.02
+        ],
+        "expected": [
+          -0.41,
+          0.41,
+          -0.41,
+          0.41,
+          0.012,
+          0.02
+        ],
+        "rings": [
+          [
+            0.012,
+            40,
+            0.38,
+            [
+              -0.0,
+              -0.0,
+              0.012
+            ]
+          ],
+          [
+            0.012,
+            40,
+            0.41,
+            [
+              -0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          [
+            0.02,
+            40,
+            0.38,
+            [
+              -0.0,
+              -0.0,
+              0.02
+            ]
+          ],
+          [
+            0.02,
+            40,
+            0.41,
+            [
+              -0.0,
+              0.0,
+              0.02
+            ]
+          ]
+        ],
+        "ring_centres": [
+          [
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0
+          ]
+        ],
+        "ok": true
+      },
+      "RingInner": {
+        "range": [
+          -0.27,
+          0.27,
+          -0.27,
+          0.27,
+          0.012,
+          0.02
+        ],
+        "expected": [
+          -0.27,
+          0.27,
+          -0.27,
+          0.27,
+          0.012,
+          0.02
+        ],
+        "rings": [
+          [
+            0.012,
+            32,
+            0.24,
+            [
+              -0.0,
+              0.0,
+              0.012
+            ]
+          ],
+          [
+            0.012,
+            32,
+            0.27,
+            [
+              -0.0,
+              -0.0,
+              0.012
+            ]
+          ],
+          [
+            0.02,
+            32,
+            0.24,
+            [
+              -0.0,
+              0.0,
+              0.02
+            ]
+          ],
+          [
+            0.02,
+            32,
+            0.27,
+            [
+              -0.0,
+              -0.0,
+              0.02
+            ]
+          ]
+        ],
+        "ring_centres": [
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0
+          ]
+        ],
+        "ok": true
+      }
+    },
+    "hex_bars": {
+      "HexBar_T0_0": {
+        "range": [
+          -0.217,
+          0.009,
+          -0.125,
+          0.245,
+          0.012,
+          0.02
+        ],
+        "expected": [
+          -0.217,
+          0.009,
+          -0.125,
+          0.245,
+          0.012,
+          0.02
+        ],
+        "end_centres": [
+          [
+            0.0,
+            0.24
+          ],
+          [
+            -0.2078,
+            -0.12
+          ]
+        ],
+        "end_radii": [
+          0.24,
+          0.24
+        ],
+        "end_radii_design": [
+          0.24,
+          0.24
+        ],
+        "bar_length": 0.4157,
+        "bar_length_design": 0.4157,
+        "top_z": 0.02,
+        "top_z_design": 0.02,
+        "bottom_z": 0.012,
+        "bottom_z_design": 0.012,
+        "ok": true
+      },
+      "HexBar_T0_1": {
+        "range": [
+          -0.208,
+          0.208,
+          -0.13,
+          -0.11,
+          0.012,
+          0.02
+        ],
+        "expected": [
+          -0.208,
+          0.208,
+          -0.13,
+          -0.11,
+          0.012,
+          0.02
+        ],
+        "end_centres": [
+          [
+            -0.2078,
+            -0.12
+          ],
+          [
+            0.2078,
+            -0.12
+          ]
+        ],
+        "end_radii": [
+          0.24,
+          0.24
+        ],
+        "end_radii_design": [
+          0.24,
+          0.24
+        ],
+        "bar_length": 0.4156,
+        "bar_length_design": 0.4157,
+        "top_z": 0.02,
+        "top_z_design": 0.02,
+        "bottom_z": 0.012,
+        "bottom_z_design": 0.012,
+        "ok": true
+      },
+      "HexBar_T0_2": {
+        "range": [
+          -0.009,
+          0.217,
+          -0.125,
+          0.245,
+          0.012,
+          0.02
+        ],
+        "expected": [
+          -0.009,
+          0.217,
+          -0.125,
+          0.245,
+          0.012,
+          0.02
+        ],
+        "end_centres": [
+          [
+            0.2078,
+            -0.12
+          ],
+          [
+            0.0,
+            0.24
+          ]
+        ],
+        "end_radii": [
+          0.24,
+          0.24
+        ],
+        "end_radii_design": [
+          0.24,
+          0.24
+        ],
+        "bar_length": 0.4157,
+        "bar_length_design": 0.4157,
+        "top_z": 0.02,
+        "top_z_design": 0.02,
+        "bottom_z": 0.012,
+        "bottom_z_design": 0.012,
+        "ok": true
+      },
+      "HexBar_T1_0": {
+        "range": [
+          -0.009,
+          0.217,
+          -0.245,
+          0.125,
+          0.012,
+          0.021
+        ],
+        "expected": [
+          -0.009,
+          0.217,
+          -0.245,
+          0.125,
+          0.012,
+          0.021
+        ],
+        "end_centres": [
+          [
+            0.0,
+            -0.24
+          ],
+          [
+            0.2078,
+            0.12
+          ]
+        ],
+        "end_radii": [
+          0.24,
+          0.24
+        ],
+        "end_radii_design": [
+          0.24,
+          0.24
+        ],
+        "bar_length": 0.4157,
+        "bar_length_design": 0.4157,
+        "top_z": 0.021,
+        "top_z_design": 0.021,
+        "bottom_z": 0.012,
+        "bottom_z_design": 0.012,
+        "ok": true
+      },
+      "HexBar_T1_1": {
+        "range": [
+          -0.208,
+          0.208,
+          0.11,
+          0.13,
+          0.012,
+          0.021
+        ],
+        "expected": [
+          -0.208,
+          0.208,
+          0.11,
+          0.13,
+          0.012,
+          0.021
+        ],
+        "end_centres": [
+          [
+            0.2078,
+            0.12
+          ],
+          [
+            -0.2078,
+            0.12
+          ]
+        ],
+        "end_radii": [
+          0.24,
+          0.24
+        ],
+        "end_radii_design": [
+          0.24,
+          0.24
+        ],
+        "bar_length": 0.4156,
+        "bar_length_design": 0.4157,
+        "top_z": 0.021,
+        "top_z_design": 0.021,
+        "bottom_z": 0.012,
+        "bottom_z_design": 0.012,
+        "ok": true
+      },
+      "HexBar_T1_2": {
+        "range": [
+          -0.217,
+          0.009,
+          -0.245,
+          0.125,
+          0.012,
+          0.021
+        ],
+        "expected": [
+          -0.217,
+          0.009,
+          -0.245,
+          0.125,
+          0.012,
+          0.021
+        ],
+        "end_centres": [
+          [
+            -0.2078,
+            0.12
+          ],
+          [
+            0.0,
+            -0.24
+          ]
+        ],
+        "end_radii": [
+          0.24,
+          0.24
+        ],
+        "end_radii_design": [
+          0.24,
+          0.24
+        ],
+        "bar_length": 0.4157,
+        "bar_length_design": 0.4157,
+        "top_z": 0.021,
+        "top_z_design": 0.021,
+        "bottom_z": 0.012,
+        "bottom_z_design": 0.012,
+        "ok": true
+      }
+    },
+    "hex_crossings": {
+      "count": 6,
+      "count_design": 6,
+      "crossing_points": [
+        [
+          -0.0693,
+          0.12
+        ],
+        [
+          -0.1386,
+          -0.0
+        ],
+        [
+          0.0693,
+          -0.12
+        ],
+        [
+          -0.0693,
+          -0.12
+        ],
+        [
+          0.1386,
+          -0.0
+        ],
+        [
+          0.0693,
+          0.12
+        ]
+      ],
+      "crossing_radii": [
+        0.1386,
+        0.1386,
+        0.1386,
+        0.1386,
+        0.1386,
+        0.1386
+      ],
+      "crossing_radius_design": 0.1386,
+      "triA_top_z": 0.02,
+      "triB_top_z": 0.021,
+      "top_step": 0.001,
+      "top_step_design": 0.001,
+      "ok": true
+    },
+    "runes": {
+      "RuneBar_00": {
+        "range": [
+          0.43,
+          0.48,
+          -0.007,
+          0.007,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.455,
+          0.0
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 0.0,
+        "angle_design": 0.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_01": {
+        "range": [
+          0.423,
+          0.456,
+          0.101,
+          0.135,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.4395,
+          0.1178
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 15.0,
+        "angle_design": 15.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_02": {
+        "range": [
+          0.369,
+          0.419,
+          0.209,
+          0.246,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.394,
+          0.2275
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 30.0,
+        "angle_design": 30.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_03": {
+        "range": [
+          0.309,
+          0.334,
+          0.309,
+          0.334,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.3217,
+          0.3217
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 45.0,
+        "angle_design": 45.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_04": {
+        "range": [
+          0.209,
+          0.246,
+          0.369,
+          0.419,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.2275,
+          0.394
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 60.0,
+        "angle_design": 60.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_05": {
+        "range": [
+          0.101,
+          0.135,
+          0.423,
+          0.456,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.1178,
+          0.4395
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 75.0,
+        "angle_design": 75.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_06": {
+        "range": [
+          -0.007,
+          0.007,
+          0.43,
+          0.48,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.0,
+          0.455
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 90.0,
+        "angle_design": 90.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_07": {
+        "range": [
+          -0.135,
+          -0.101,
+          0.423,
+          0.456,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.1178,
+          0.4395
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 105.0,
+        "angle_design": 105.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_08": {
+        "range": [
+          -0.246,
+          -0.209,
+          0.369,
+          0.419,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.2275,
+          0.394
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 120.0,
+        "angle_design": 120.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_09": {
+        "range": [
+          -0.334,
+          -0.309,
+          0.309,
+          0.334,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.3217,
+          0.3217
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 135.0,
+        "angle_design": 135.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_10": {
+        "range": [
+          -0.419,
+          -0.369,
+          0.209,
+          0.246,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.394,
+          0.2275
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 150.0,
+        "angle_design": 150.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_11": {
+        "range": [
+          -0.456,
+          -0.423,
+          0.101,
+          0.135,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.4395,
+          0.1178
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 165.0,
+        "angle_design": 165.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_12": {
+        "range": [
+          -0.48,
+          -0.43,
+          -0.007,
+          0.007,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.455,
+          0.0
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 180.0,
+        "angle_design": 180.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_13": {
+        "range": [
+          -0.456,
+          -0.423,
+          -0.135,
+          -0.101,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.4395,
+          -0.1178
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 195.0,
+        "angle_design": 195.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_14": {
+        "range": [
+          -0.419,
+          -0.369,
+          -0.246,
+          -0.209,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.394,
+          -0.2275
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 210.0,
+        "angle_design": 210.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_15": {
+        "range": [
+          -0.334,
+          -0.309,
+          -0.334,
+          -0.309,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.3217,
+          -0.3217
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 225.0,
+        "angle_design": 225.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_16": {
+        "range": [
+          -0.246,
+          -0.209,
+          -0.419,
+          -0.369,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.2275,
+          -0.394
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 240.0,
+        "angle_design": 240.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_17": {
+        "range": [
+          -0.135,
+          -0.101,
+          -0.456,
+          -0.423,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          -0.1178,
+          -0.4395
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 255.0,
+        "angle_design": 255.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_18": {
+        "range": [
+          -0.007,
+          0.007,
+          -0.48,
+          -0.43,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.0,
+          -0.455
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 270.0,
+        "angle_design": 270.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_19": {
+        "range": [
+          0.101,
+          0.135,
+          -0.456,
+          -0.423,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.1178,
+          -0.4395
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 285.0,
+        "angle_design": 285.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_20": {
+        "range": [
+          0.209,
+          0.246,
+          -0.419,
+          -0.369,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.2275,
+          -0.394
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 300.0,
+        "angle_design": 300.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_21": {
+        "range": [
+          0.309,
+          0.334,
+          -0.334,
+          -0.309,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.3217,
+          -0.3217
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 315.0,
+        "angle_design": 315.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneBar_22": {
+        "range": [
+          0.369,
+          0.419,
+          -0.246,
+          -0.209,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.394,
+          -0.2275
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 330.0,
+        "angle_design": 330.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4301,
+        "radial_min_design": 0.43,
+        "radial_max": 0.4801,
+        "radial_max_design": 0.48,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      },
+      "RuneDiamond_23": {
+        "range": [
+          0.423,
+          0.456,
+          -0.135,
+          -0.101,
+          0.012,
+          0.02
+        ],
+        "centre": [
+          0.4395,
+          -0.1178
+        ],
+        "centre_radius": 0.455,
+        "centre_radius_design": 0.455,
+        "angle_deg": 345.0,
+        "angle_design": 345.0,
+        "angle_deviation": 0.0,
+        "radial_min": 0.4375,
+        "radial_min_design": 0.4375,
+        "radial_max": 0.4725,
+        "radial_max_design": 0.4725,
+        "z_min": 0.012,
+        "z_max": 0.02,
+        "z_design": [
+          0.012,
+          0.02
+        ],
+        "ok": true
+      }
+    },
+    "centre_disc": {
+      "range": [
+        -0.06,
+        0.06,
+        -0.06,
+        0.06,
+        0.012,
+        0.02
+      ],
+      "expected": [
+        -0.06,
+        0.06,
+        -0.06,
+        0.06,
+        0.012,
+        0.02
+      ],
+      "rings": [
+        [
+          0.012,
+          24,
+          0.06
+        ],
+        [
+          0.02,
+          24,
+          0.06
+        ]
+      ],
+      "tri_axial_positions": [
+        0.012,
+        0.02
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "centre_dot": {
+      "range": [
+        -0.022,
+        0.022,
+        -0.022,
+        0.022,
+        0.012,
+        0.026
+      ],
+      "expected": [
+        -0.022,
+        0.022,
+        -0.022,
+        0.022,
+        0.012,
+        0.026
+      ],
+      "rings": [
+        [
+          0.012,
+          12,
+          0.022
+        ],
+        [
+          0.026,
+          12,
+          0.022
+        ]
+      ],
+      "tri_axial_positions": [
+        0.012,
+        0.026
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "ring_gaps": {
+      "rings": {
+        "RingOuter": {
+          "r_inner_measured": 0.5,
+          "r_inner_design": 0.5,
+          "r_outer_measured": 0.53,
+          "r_outer_design": 0.53,
+          "sides": 48,
+          "ok": true
+        },
+        "RingMiddle": {
+          "r_inner_measured": 0.38,
+          "r_inner_design": 0.38,
+          "r_outer_measured": 0.41,
+          "r_outer_design": 0.41,
+          "sides": 40,
+          "ok": true
+        },
+        "RingInner": {
+          "r_inner_measured": 0.24,
+          "r_inner_design": 0.24,
+          "r_outer_measured": 0.27,
+          "r_outer_design": 0.27,
+          "sides": 32,
+          "ok": true
+        }
+      },
+      "gap_outer_middle": 0.09,
+      "gap_outer_middle_design": 0.09,
+      "gap_middle_inner": 0.11,
+      "gap_middle_inner_design": 0.11,
+      "ok": true
+    },
+    "rune_clearances": {
+      "ticks": {
+        "RuneBar_00": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_01": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_02": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_03": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_04": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_05": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_06": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_07": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_08": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_09": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_10": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_11": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_12": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_13": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_14": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_15": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_16": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_17": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_18": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_19": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_20": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_21": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        },
+        "RuneBar_22": {
+          "clear_inner": 0.0201,
+          "clear_outer": 0.0199,
+          "clear_inner_design": 0.02,
+          "clear_outer_design": 0.02,
+          "ok": true
+        },
+        "RuneDiamond_23": {
+          "clear_inner": 0.0275,
+          "clear_outer": 0.0275,
+          "clear_inner_design": 0.0275,
+          "clear_outer_design": 0.0275,
+          "ok": true
+        }
+      },
+      "ok": true
+    },
+    "centre": {
+      "centre_disc_radius": 0.06,
+      "centre_disc_radius_design": 0.06,
+      "centre_dot_radius": 0.022,
+      "centre_dot_radius_design": 0.022,
+      "inner_ring_inner_radius": 0.24,
+      "centre_gap": 0.18,
+      "centre_gap_design": 0.18,
+      "dot_top_z": 0.026,
+      "dot_top_design": 0.026,
+      "disc_top_z": 0.02,
+      "disc_top_design": 0.02,
+      "dot_protrudes_above_disc": 0.006,
+      "dot_protrudes_design": 0.006,
+      "ok": true
+    },
+    "ground_contact": {
+      "checked": 36,
+      "below_ground": {},
+      "global_min_z": 0.0,
+      "base_min_z": 0.0,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.6,
+        0.6,
+        -0.6,
+        0.6,
+        0.0,
+        0.026
+      ],
+      "width": 1.2,
+      "depth": 1.2,
+      "height": 0.026,
+      "note_size": [
+        1.2,
+        1.2,
+        0.026
+      ],
+      "ok": true
+    },
+    "lathe_winding_analytic": {
+      "BaseDisc": 0
+    },
+    "annulus_winding": {
+      "RingOuter": 0,
+      "RingMiddle": 0,
+      "RingInner": 0
+    },
+    "centroid_winding": {
+      "HexBar_T0_0": 0,
+      "HexBar_T0_1": 0,
+      "HexBar_T0_2": 0,
+      "HexBar_T1_0": 0,
+      "HexBar_T1_1": 0,
+      "HexBar_T1_2": 0,
+      "RuneBar_00": 0,
+      "RuneDiamond_01": 0,
+      "RuneBar_02": 0,
+      "RuneDiamond_03": 0,
+      "RuneBar_04": 0,
+      "RuneDiamond_05": 0,
+      "RuneBar_06": 0,
+      "RuneDiamond_07": 0,
+      "RuneBar_08": 0,
+      "RuneDiamond_09": 0,
+      "RuneBar_10": 0,
+      "RuneDiamond_11": 0,
+      "RuneBar_12": 0,
+      "RuneDiamond_13": 0,
+      "RuneBar_14": 0,
+      "RuneDiamond_15": 0,
+      "RuneBar_16": 0,
+      "RuneDiamond_17": 0,
+      "RuneBar_18": 0,
+      "RuneDiamond_19": 0,
+      "RuneBar_20": 0,
+      "RuneDiamond_21": 0,
+      "RuneBar_22": 0,
+      "RuneDiamond_23": 0,
+      "CentreDisc": 0,
+      "CentreDot": 0
+    },
+    "analytic_flipped_total": 0
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Base_Stone",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.16,
+          0.17,
+          0.22
+        ],
+        "design_color_linear": [
+          0.16,
+          0.17,
+          0.22
+        ],
+        "ok": true
+      },
+      {
+        "name": "Ring_Gold",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Hex_Arcane",
+        "found": true,
+        "metallic": 0.2,
+        "roughness": 0.4,
+        "base_color": [
+          0.15,
+          0.65,
+          0.7
+        ],
+        "design_color_linear": [
+          0.15,
+          0.65,
+          0.7
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
