@@ -1,0 +1,1131 @@
+{
+  "asset": "081-lowpoly-armillary",
+  "parts": 17,
+  "total_faces": 1324,
+  "total_verts": 1241,
+  "tris": 240,
+  "quads": 1084,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 24,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 24,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_lathe": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "AxisRod": 0.099,
+    "Base": 0.483,
+    "Continent0": 0.49,
+    "Continent1": 0.48,
+    "Continent2": 0.498,
+    "CradlePost0": 0.163,
+    "CradlePost1": 0.163,
+    "CradleRing": 0.087,
+    "EclipticRing": 0.094,
+    "EquatorRing": 0.094,
+    "FinialBall": 0.49,
+    "Globe": 0.526,
+    "MeridianRing": 0.094,
+    "PivotBall0": 0.481,
+    "PivotBall1": 0.483,
+    "Pointer": 0.426,
+    "Stem": 0.567
+  },
+  "uv_islands": 122,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "AxisRod",
+  "empty_material_slots": 0,
+  "structure": {
+    "base_lathe": {
+      "range": [
+        -0.165,
+        0.165,
+        -0.165,
+        0.165,
+        0.0,
+        0.052
+      ],
+      "expected": [
+        -0.165,
+        0.165,
+        -0.165,
+        0.165,
+        0.0,
+        0.052
+      ],
+      "rings": [
+        {
+          "distance": 0.0,
+          "count": 24,
+          "center": [
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "radius": 0.001
+        },
+        {
+          "distance": 0.0,
+          "count": 24,
+          "center": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "radius": 0.155
+        },
+        {
+          "distance": 0.012,
+          "count": 24,
+          "center": [
+            -0.0,
+            0.0,
+            0.012
+          ],
+          "radius": 0.165
+        },
+        {
+          "distance": 0.028,
+          "count": 24,
+          "center": [
+            -0.0,
+            0.0,
+            0.028
+          ],
+          "radius": 0.165
+        },
+        {
+          "distance": 0.042,
+          "count": 24,
+          "center": [
+            0.0,
+            0.0,
+            0.042
+          ],
+          "radius": 0.15
+        },
+        {
+          "distance": 0.052,
+          "count": 24,
+          "center": [
+            0.0,
+            -0.0,
+            0.052
+          ],
+          "radius": 0.001
+        },
+        {
+          "distance": 0.052,
+          "count": 24,
+          "center": [
+            0.0,
+            0.0,
+            0.052
+          ],
+          "radius": 0.145
+        }
+      ],
+      "ring_distances": [
+        0.0,
+        0.0,
+        0.012,
+        0.028,
+        0.042,
+        0.052,
+        0.052
+      ],
+      "ring_counts": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "ring_radii": [
+        0.001,
+        0.155,
+        0.165,
+        0.165,
+        0.15,
+        0.001,
+        0.145
+      ],
+      "design_distances": [
+        0.0,
+        0.0,
+        0.012,
+        0.028,
+        0.042,
+        0.052,
+        0.052
+      ],
+      "design_radii": [
+        0.001,
+        0.155,
+        0.165,
+        0.165,
+        0.15,
+        0.001,
+        0.145
+      ],
+      "tri_axial_positions": [
+        0.0
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "tapered": {
+      "Stem": {
+        "range": [
+          -0.018,
+          0.018,
+          -0.018,
+          0.018,
+          0.052,
+          0.14
+        ],
+        "expected": [
+          -0.018,
+          0.018,
+          -0.018,
+          0.018,
+          0.052,
+          0.14
+        ],
+        "rings": [
+          [
+            0.052,
+            12,
+            0.018
+          ],
+          [
+            0.14,
+            12,
+            0.012
+          ]
+        ],
+        "tri_axial_positions": [
+          0.052,
+          0.14
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Pointer": {
+        "range": [
+          -0.008,
+          0.008,
+          -0.008,
+          0.008,
+          0.44,
+          0.47
+        ],
+        "expected": [
+          -0.008,
+          0.008,
+          -0.008,
+          0.008,
+          0.44,
+          0.47
+        ],
+        "rings": [
+          [
+            0.44,
+            8,
+            0.008
+          ],
+          [
+            0.47,
+            8,
+            0.001
+          ]
+        ],
+        "tri_axial_positions": [
+          0.44,
+          0.47
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "CradlePost0": {
+        "range": [
+          -0.008,
+          0.008,
+          0.127,
+          0.143,
+          0.05,
+          0.28
+        ],
+        "expected": [
+          -0.008,
+          0.008,
+          0.127,
+          0.143,
+          0.05,
+          0.28
+        ],
+        "rings": [
+          [
+            0.05,
+            8,
+            0.008
+          ],
+          [
+            0.28,
+            8,
+            0.006
+          ]
+        ],
+        "tri_axial_positions": [
+          0.05,
+          0.28
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "CradlePost1": {
+        "range": [
+          -0.008,
+          0.008,
+          -0.143,
+          -0.127,
+          0.05,
+          0.28
+        ],
+        "expected": [
+          -0.008,
+          0.008,
+          -0.143,
+          -0.127,
+          0.05,
+          0.28
+        ],
+        "rings": [
+          [
+            0.05,
+            8,
+            0.008
+          ],
+          [
+            0.28,
+            8,
+            0.006
+          ]
+        ],
+        "tri_axial_positions": [
+          0.05,
+          0.28
+        ],
+        "tri_count": 16,
+        "ok": true
+      }
+    },
+    "axis_tube": {
+      "range": [
+        -0.006,
+        0.006,
+        -0.006,
+        0.006,
+        0.12,
+        0.44
+      ],
+      "expected": [
+        -0.006,
+        0.006,
+        -0.006,
+        0.006,
+        0.12,
+        0.44
+      ],
+      "rings": [
+        [
+          0.0,
+          8,
+          0.006
+        ],
+        [
+          0.32,
+          8,
+          0.006
+        ]
+      ],
+      "tri_axial_positions": [
+        0.0,
+        0.32
+      ],
+      "tri_count": 16,
+      "length": 0.32,
+      "ok": true
+    },
+    "spheres": {
+      "Globe": {
+        "range": [
+          -0.09,
+          0.09,
+          -0.09,
+          0.09,
+          0.19,
+          0.37
+        ],
+        "expected": [
+          -0.09,
+          0.09,
+          -0.09,
+          0.09,
+          0.19,
+          0.37
+        ],
+        "verts": 178,
+        "center_measured": [
+          0.0,
+          0.0,
+          0.28
+        ],
+        "center_design": [
+          0.0,
+          0.0,
+          0.28
+        ],
+        "mean_radius": 0.09,
+        "radius_design": 0.09,
+        "max_radius_deviation": 0.0,
+        "ok": true
+      },
+      "FinialBall": {
+        "range": [
+          -0.01,
+          0.01,
+          -0.01,
+          0.01,
+          0.43,
+          0.45
+        ],
+        "expected": [
+          -0.01,
+          0.01,
+          -0.01,
+          0.01,
+          0.43,
+          0.45
+        ],
+        "verts": 42,
+        "center_measured": [
+          0.0,
+          -0.0,
+          0.44
+        ],
+        "center_design": [
+          0,
+          0,
+          0.44
+        ],
+        "mean_radius": 0.01,
+        "radius_design": 0.01,
+        "max_radius_deviation": 0.0,
+        "ok": true
+      },
+      "PivotBall0": {
+        "range": [
+          -0.009,
+          0.009,
+          0.126,
+          0.144,
+          0.271,
+          0.289
+        ],
+        "expected": [
+          -0.009,
+          0.009,
+          0.126,
+          0.144,
+          0.271,
+          0.289
+        ],
+        "verts": 42,
+        "center_measured": [
+          0.0,
+          0.135,
+          0.28
+        ],
+        "center_design": [
+          0,
+          0.135,
+          0.28
+        ],
+        "mean_radius": 0.009,
+        "radius_design": 0.009,
+        "max_radius_deviation": 0.0,
+        "ok": true
+      },
+      "PivotBall1": {
+        "range": [
+          -0.009,
+          0.009,
+          -0.144,
+          -0.126,
+          0.271,
+          0.289
+        ],
+        "expected": [
+          -0.009,
+          0.009,
+          -0.144,
+          -0.126,
+          0.271,
+          0.289
+        ],
+        "verts": 42,
+        "center_measured": [
+          0.0,
+          -0.135,
+          0.28
+        ],
+        "center_design": [
+          0,
+          -0.135,
+          0.28
+        ],
+        "mean_radius": 0.009,
+        "radius_design": 0.009,
+        "max_radius_deviation": 0.0,
+        "ok": true
+      }
+    },
+    "tori": {
+      "EquatorRing": {
+        "range": [
+          -0.11,
+          0.11,
+          -0.11,
+          0.11,
+          0.275,
+          0.285
+        ],
+        "expected": [
+          -0.11,
+          0.11,
+          -0.11,
+          0.11,
+          0.275,
+          0.285
+        ],
+        "verts": 128,
+        "max_tube_distance_deviation": 0.0,
+        "tube_distance_design": 0.005,
+        "measured_major_radius": 0.105,
+        "major_radius_design": 0.105,
+        "ok": true
+      },
+      "MeridianRing": {
+        "range": [
+          -0.005,
+          0.005,
+          -0.11,
+          0.11,
+          0.17,
+          0.39
+        ],
+        "expected": [
+          -0.005,
+          0.005,
+          -0.11,
+          0.11,
+          0.17,
+          0.39
+        ],
+        "verts": 128,
+        "max_tube_distance_deviation": 0.0,
+        "tube_distance_design": 0.005,
+        "measured_major_radius": 0.105,
+        "major_radius_design": 0.105,
+        "ok": true
+      },
+      "EclipticRing": {
+        "range": [
+          -0.11,
+          0.11,
+          -0.101,
+          0.101,
+          0.233,
+          0.327
+        ],
+        "expected": [
+          -0.11,
+          0.11,
+          -0.101,
+          0.101,
+          0.233,
+          0.327
+        ],
+        "verts": 128,
+        "max_tube_distance_deviation": 0.0,
+        "tube_distance_design": 0.005,
+        "measured_major_radius": 0.105,
+        "major_radius_design": 0.105,
+        "ok": true
+      },
+      "CradleRing": {
+        "range": [
+          -0.006,
+          0.006,
+          -0.141,
+          0.141,
+          0.139,
+          0.421
+        ],
+        "expected": [
+          -0.006,
+          0.006,
+          -0.141,
+          0.141,
+          0.139,
+          0.421
+        ],
+        "verts": 160,
+        "max_tube_distance_deviation": 0.0,
+        "tube_distance_design": 0.006,
+        "measured_major_radius": 0.135,
+        "major_radius_design": 0.135,
+        "ok": true
+      }
+    },
+    "continents": {
+      "Continent0": {
+        "range": [
+          -0.058,
+          -0.011,
+          -0.089,
+          -0.058,
+          0.285,
+          0.334
+        ],
+        "expected": [
+          -0.059,
+          -0.01,
+          -0.089,
+          -0.057,
+          0.285,
+          0.334
+        ],
+        "verts": 42,
+        "center_measured": [
+          -0.0344,
+          -0.0732,
+          0.3093
+        ],
+        "center_design": [
+          -0.0344,
+          -0.0732,
+          0.3093
+        ],
+        "dome_top_axial": 0.0951,
+        "dome_top_design": 0.0951,
+        "bottom_axial": 0.0769,
+        "bottom_design": 0.0769,
+        "dome_protrudes": 0.0051,
+        "dome_protrudes_design": 0.0051,
+        "max_perp_radius": 0.026,
+        "max_perp_design": 0.026,
+        "rim_verts": 8,
+        "rim_distance_from_globe_center": 0.0898,
+        "rim_distance_design": 0.0898,
+        "rim_buried": 0.0002,
+        "rim_buried_design": 0.0002,
+        "ok": true
+      },
+      "Continent1": {
+        "range": [
+          0.026,
+          0.063,
+          -0.083,
+          -0.056,
+          0.234,
+          0.276
+        ],
+        "expected": [
+          0.025,
+          0.064,
+          -0.084,
+          -0.055,
+          0.234,
+          0.276
+        ],
+        "verts": 42,
+        "center_measured": [
+          0.0444,
+          -0.0693,
+          0.2551
+        ],
+        "center_design": [
+          0.0444,
+          -0.0693,
+          0.2551
+        ],
+        "dome_top_axial": 0.0937,
+        "dome_top_design": 0.0937,
+        "bottom_axial": 0.0783,
+        "bottom_design": 0.0783,
+        "dome_protrudes": 0.0037,
+        "dome_protrudes_design": 0.0037,
+        "max_perp_radius": 0.022,
+        "max_perp_design": 0.022,
+        "rim_verts": 8,
+        "rim_distance_from_globe_center": 0.0888,
+        "rim_distance_design": 0.0888,
+        "rim_buried": 0.0012,
+        "rim_buried_design": 0.0012,
+        "ok": true
+      },
+      "Continent2": {
+        "range": [
+          -0.011,
+          0.028,
+          -0.087,
+          -0.065,
+          0.302,
+          0.337
+        ],
+        "expected": [
+          -0.011,
+          0.029,
+          -0.087,
+          -0.065,
+          0.302,
+          0.338
+        ],
+        "verts": 42,
+        "center_measured": [
+          0.0086,
+          -0.0758,
+          0.3196
+        ],
+        "center_design": [
+          0.0086,
+          -0.0758,
+          0.3196
+        ],
+        "dome_top_axial": 0.093,
+        "dome_top_design": 0.093,
+        "bottom_axial": 0.079,
+        "bottom_design": 0.079,
+        "dome_protrudes": 0.003,
+        "dome_protrudes_design": 0.003,
+        "max_perp_radius": 0.02,
+        "max_perp_design": 0.02,
+        "rim_verts": 8,
+        "rim_distance_from_globe_center": 0.0883,
+        "rim_distance_design": 0.0883,
+        "rim_buried": 0.0017,
+        "rim_buried_design": 0.0017,
+        "ok": true
+      }
+    },
+    "globe_ring_gaps": {
+      "rings": {
+        "EquatorRing": {
+          "inner_edge_distance": 0.1,
+          "globe_radius_measured": 0.09,
+          "gap": 0.01,
+          "gap_design": 0.01,
+          "ok": true
+        },
+        "MeridianRing": {
+          "inner_edge_distance": 0.1,
+          "globe_radius_measured": 0.09,
+          "gap": 0.01,
+          "gap_design": 0.01,
+          "ok": true
+        },
+        "EclipticRing": {
+          "inner_edge_distance": 0.1,
+          "globe_radius_measured": 0.09,
+          "gap": 0.01,
+          "gap_design": 0.01,
+          "ok": true
+        },
+        "CradleRing": {
+          "inner_edge_distance": 0.129,
+          "globe_radius_measured": 0.09,
+          "gap": 0.039,
+          "gap_design": 0.039,
+          "ok": true
+        }
+      },
+      "ok": true
+    },
+    "ring_pairs": {
+      "meridian_major_measured": 0.105,
+      "cradle_major_measured": 0.135,
+      "meridian_cradle_centreline_gap": 0.03,
+      "meridian_cradle_centreline_design": 0.03,
+      "meridian_cradle_tube_gap": 0.019,
+      "meridian_cradle_tube_gap_design": 0.019,
+      "equator_cradle_closest_centreline": 0.03,
+      "equator_cradle_closest_design": 0.03,
+      "equator_cradle_closest_points": [
+        [
+          0.0,
+          0.105,
+          0.28
+        ],
+        [
+          0.0,
+          0.135,
+          0.28
+        ]
+      ],
+      "equator_ecliptic_min_centreline": 0.0,
+      "equator_ecliptic_crossing": [
+        [
+          -0.105,
+          0.0,
+          0.28
+        ],
+        [
+          -0.105,
+          0.0,
+          0.28
+        ]
+      ],
+      "meridian_ecliptic_min_centreline": 0.0,
+      "meridian_ecliptic_crossing": [
+        [
+          0.0,
+          0.0963,
+          0.3219
+        ],
+        [
+          0.0,
+          0.0963,
+          0.3219
+        ]
+      ],
+      "equator_meridian_min_centreline": 0.0,
+      "equator_meridian_crossing": [
+        [
+          0.0,
+          0.105,
+          0.28
+        ],
+        [
+          0.0,
+          0.105,
+          0.28
+        ]
+      ],
+      "ok": true
+    },
+    "axis_socket": {
+      "axis_bottom_z": 0.12,
+      "axis_bottom_design": 0.12,
+      "stem_top_z": 0.14,
+      "stem_top_design": 0.14,
+      "socket_overlap": 0.02,
+      "socket_overlap_design": 0.02,
+      "stem_radius_at_axis_bottom": 0.0134,
+      "stem_radius_at_axis_bottom_design": 0.0134,
+      "axis_radius": 0.006,
+      "axis_inside_stem": true,
+      "ok": true
+    },
+    "axis_crossings": {
+      "axis_z_range": [
+        0.12,
+        0.44
+      ],
+      "axis_z_design": [
+        0.12,
+        0.44
+      ],
+      "crossings": {
+        "meridian_low": {
+          "point": [
+            0,
+            0,
+            0.175
+          ],
+          "min_distance_to_ring_centreline": 0.0,
+          "nearest_circle_point": [
+            0.0,
+            -0.0,
+            0.175
+          ],
+          "covered_by_axis": true
+        },
+        "meridian_high": {
+          "point": [
+            0,
+            0,
+            0.385
+          ],
+          "min_distance_to_ring_centreline": 0.0,
+          "nearest_circle_point": [
+            0.0,
+            0.0,
+            0.385
+          ],
+          "covered_by_axis": true
+        },
+        "cradle_low": {
+          "point": [
+            0,
+            0,
+            0.145
+          ],
+          "min_distance_to_ring_centreline": 0.0,
+          "nearest_circle_point": [
+            0.0,
+            -0.0,
+            0.145
+          ],
+          "covered_by_axis": true
+        },
+        "cradle_high": {
+          "point": [
+            0,
+            0,
+            0.415
+          ],
+          "min_distance_to_ring_centreline": 0.0,
+          "nearest_circle_point": [
+            0.0,
+            0.0,
+            0.415
+          ],
+          "covered_by_axis": true
+        }
+      },
+      "ok": true
+    },
+    "posts_pivots": {
+      "posts": {
+        "0": {
+          "post_bottom_z": 0.05,
+          "post_bottom_design": 0.05,
+          "base_top_z": 0.052,
+          "base_top_design": 0.052,
+          "post_embed_into_base": 0.002,
+          "post_embed_design": 0.002,
+          "post_top_z": 0.28,
+          "post_top_design": 0.28,
+          "post_top_radius": 0.006,
+          "post_top_radius_design": 0.006,
+          "cradle_tube_minor": 0.006,
+          "pivot_center": [
+            0.0,
+            0.135,
+            0.28
+          ],
+          "pivot_center_design": [
+            0.0,
+            0.135,
+            0.28
+          ],
+          "pivot_centre_circle_radius": 0.135,
+          "pivot_centre_circle_design": 0.135,
+          "pivot_radius": 0.009,
+          "pivot_radius_design": 0.009,
+          "pivot_poke_out_of_tube": 0.003,
+          "pivot_poke_design": 0.003,
+          "ok": true
+        },
+        "1": {
+          "post_bottom_z": 0.05,
+          "post_bottom_design": 0.05,
+          "base_top_z": 0.052,
+          "base_top_design": 0.052,
+          "post_embed_into_base": 0.002,
+          "post_embed_design": 0.002,
+          "post_top_z": 0.28,
+          "post_top_design": 0.28,
+          "post_top_radius": 0.006,
+          "post_top_radius_design": 0.006,
+          "cradle_tube_minor": 0.006,
+          "pivot_center": [
+            0.0,
+            -0.135,
+            0.28
+          ],
+          "pivot_center_design": [
+            0.0,
+            -0.135,
+            0.28
+          ],
+          "pivot_centre_circle_radius": 0.135,
+          "pivot_centre_circle_design": 0.135,
+          "pivot_radius": 0.009,
+          "pivot_radius_design": 0.009,
+          "pivot_poke_out_of_tube": 0.003,
+          "pivot_poke_design": 0.003,
+          "ok": true
+        }
+      },
+      "ok": true
+    },
+    "finial_pointer": {
+      "finial_center": [
+        0.0,
+        -0.0,
+        0.44
+      ],
+      "finial_center_design": [
+        0.0,
+        0.0,
+        0.44
+      ],
+      "finial_radius": 0.01,
+      "finial_radius_design": 0.01,
+      "pointer_bottom_z": 0.44,
+      "pointer_bottom_design": 0.44,
+      "pointer_top_z": 0.47,
+      "pointer_top_design": 0.47,
+      "pointer_base_radius": 0.008,
+      "pointer_base_radius_design": 0.008,
+      "pointer_base_max_dist_from_finial_center": 0.008,
+      "pointer_base_inside_finial": true,
+      "ok": true
+    },
+    "ground_contact": {
+      "checked": 17,
+      "below_ground": {},
+      "global_min_z": 0.0,
+      "base_min_z": 0.0,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.165,
+        0.165,
+        -0.165,
+        0.165,
+        0.0,
+        0.47
+      ],
+      "width": 0.33,
+      "depth": 0.33,
+      "height": 0.47,
+      "note_size": [
+        0.33,
+        0.47,
+        0.33
+      ],
+      "ok": true
+    },
+    "lathe_winding_analytic": {
+      "Base": 0
+    },
+    "torus_winding": {
+      "EquatorRing": 0,
+      "MeridianRing": 0,
+      "EclipticRing": 0,
+      "CradleRing": 0
+    },
+    "centroid_winding": {
+      "Stem": 0,
+      "Globe": 0,
+      "Continent0": 0,
+      "Continent1": 0,
+      "Continent2": 0,
+      "AxisRod": 0,
+      "FinialBall": 0,
+      "Pointer": 0,
+      "CradlePost0": 0,
+      "PivotBall0": 0,
+      "CradlePost1": 0,
+      "PivotBall1": 0
+    },
+    "analytic_flipped_total": 0
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Frame_Brass",
+        "found": true,
+        "metallic": 0.7,
+        "roughness": 0.35,
+        "base_color": [
+          0.55,
+          0.4,
+          0.15
+        ],
+        "design_color_linear": [
+          0.55,
+          0.4,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Base_Wood",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.8,
+        "base_color": [
+          0.25,
+          0.16,
+          0.09
+        ],
+        "design_color_linear": [
+          0.25,
+          0.16,
+          0.09
+        ],
+        "ok": true
+      },
+      {
+        "name": "Globe_Blue",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.5,
+        "base_color": [
+          0.16,
+          0.32,
+          0.58
+        ],
+        "design_color_linear": [
+          0.16,
+          0.32,
+          0.58
+        ],
+        "ok": true
+      },
+      {
+        "name": "Continent_Tan",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.7,
+        "base_color": [
+          0.55,
+          0.6,
+          0.3
+        ],
+        "design_color_linear": [
+          0.55,
+          0.6,
+          0.3
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
