@@ -1,0 +1,544 @@
+{
+  "asset": "rune_circle_training_data",
+  "labels": [
+    "lowpoly_alchemist",
+    "lowpoly_rune_circle",
+    "lowpoly_worktable"
+  ],
+  "source_blends": [
+    "scenes/084-lowpoly-rune-circle.blend",
+    "scenes/049-lowpoly-alchemist.blend"
+  ],
+  "layout": "Studio scene, no walls: the 084 rune circle lies flat on the ground in front of the table at (0, -1.10), 1.20 m across, z 0-0.026, clear of the table footprint (y -0.40..0.20) and of the alchemist's feet; the small wooden worktable stands at (0.55, -0.10), top surface z 0.725; the 049 alchemist stands behind the table at (0, 0.55) facing the front camera so the flask he holds in front of him stays visible. Ground plane + three-point studio lights. Views are front / front-right diagonal / right side / high from the left.",
+  "image": "renders/086-training-data-sample.png",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized 0-1 within each view's own 512x512 panel, origin top-left, y down; 'panel' gives the view's [x, y, w, h] in the 1024x1024 sheet, so a full-sheet coordinate is (panel_x + bbox_x*512)/1024",
+  "poly_counts": {
+    "groups": {
+      "alchemist": 1004,
+      "rune_circle": 1008,
+      "worktable": 30
+    },
+    "per_object": {
+      "Shoe.001": 6,
+      "Shoe": 6,
+      "Shawl": 32,
+      "Robe": 48,
+      "PotionRedCork": 18,
+      "PotionRedBody": 24,
+      "PotionPurpleCork": 18,
+      "PotionPurpleBody": 24,
+      "PotionBlueCork": 18,
+      "PotionBlueBody": 24,
+      "Neck": 18,
+      "Leg.001": 36,
+      "Leg": 36,
+      "Head": 48,
+      "Hand.001": 24,
+      "Hand": 24,
+      "HairCap": 40,
+      "GoggleStrap": 64,
+      "GoggleRim.001": 48,
+      "GoggleRim": 48,
+      "GoggleLens.001": 24,
+      "GoggleLens": 24,
+      "FlaskLiquid": 32,
+      "FlaskCork": 18,
+      "Flask": 40,
+      "Eye.001": 18,
+      "Eye": 18,
+      "Cuff.001": 18,
+      "Cuff": 18,
+      "Collar": 24,
+      "Buckle": 6,
+      "Belt": 24,
+      "Beard": 40,
+      "Arm.001": 36,
+      "Arm": 36,
+      "ApronStrap.001": 6,
+      "ApronStrap": 6,
+      "ApronPocket": 6,
+      "Apron": 6,
+      "RuneDiamond_23": 6,
+      "RuneDiamond_21": 6,
+      "RuneDiamond_19": 6,
+      "RuneDiamond_17": 6,
+      "RuneDiamond_15": 6,
+      "RuneDiamond_13": 6,
+      "RuneDiamond_11": 6,
+      "RuneDiamond_09": 6,
+      "RuneDiamond_07": 6,
+      "RuneDiamond_05": 6,
+      "RuneDiamond_03": 6,
+      "RuneDiamond_01": 6,
+      "RuneBar_22": 6,
+      "RuneBar_20": 6,
+      "RuneBar_18": 6,
+      "RuneBar_16": 6,
+      "RuneBar_14": 6,
+      "RuneBar_12": 6,
+      "RuneBar_10": 6,
+      "RuneBar_08": 6,
+      "RuneBar_06": 6,
+      "RuneBar_04": 6,
+      "RuneBar_02": 6,
+      "RuneBar_00": 6,
+      "RingOuter": 192,
+      "RingMiddle": 160,
+      "RingInner": 128,
+      "HexBar_T1_2": 6,
+      "HexBar_T1_1": 6,
+      "HexBar_T1_0": 6,
+      "HexBar_T0_2": 6,
+      "HexBar_T0_1": 6,
+      "HexBar_T0_0": 6,
+      "CentreDot": 36,
+      "CentreDisc": 72,
+      "BaseDisc": 240,
+      "Table_Top": 6,
+      "TableLeg_0": 6,
+      "TableLeg_1": 6,
+      "TableLeg_2": 6,
+      "TableLeg_3": 6
+    }
+  },
+  "total_polys": 2042,
+  "scene_total_polys": 2043,
+  "views": [
+    {
+      "view": "front",
+      "azimuth_deg": 359.0,
+      "elevation_deg": 10.8,
+      "panel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3521,
+        0.3314,
+        0.6742,
+        0.7795
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4129,
+            0.3314,
+            0.5485,
+            0.6442
+          ],
+          "keypoints": {
+            "head_center": [
+              0.4806,
+              0.3707
+            ],
+            "goggles_center": [
+              0.4806,
+              0.3562
+            ],
+            "flask_center": [
+              0.4809,
+              0.4644
+            ],
+            "flask_liquid_center": [
+              0.4809,
+              0.4736
+            ],
+            "belt_bottle_red_center": [
+              0.4343,
+              0.4981
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.3521,
+            0.6776,
+            0.6109,
+            0.7795
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.4817,
+              0.7223
+            ],
+            "ring_outer_center": [
+              0.4817,
+              0.7204
+            ],
+            "ring_inner_center": [
+              0.4817,
+              0.7204
+            ],
+            "hexagram_center": [
+              0.4817,
+              0.7203
+            ],
+            "centre_dot_center": [
+              0.4817,
+              0.7198
+            ],
+            "rune_bar_00_center": [
+              0.5791,
+              0.7197
+            ],
+            "rune_diamond_01_center": [
+              0.5737,
+              0.7103
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4986,
+            0.5148,
+            0.6742,
+            0.6699
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5822,
+              0.5306
+            ],
+            "table_center": [
+              0.5815,
+              0.5805
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "diag",
+      "azimuth_deg": 46.0,
+      "elevation_deg": 20.6,
+      "panel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.2747,
+        0.3342,
+        0.6678,
+        0.7366
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4904,
+            0.3342,
+            0.6397,
+            0.6247
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5814,
+              0.3711
+            ],
+            "goggles_center": [
+              0.5633,
+              0.3605
+            ],
+            "flask_center": [
+              0.5264,
+              0.4615
+            ],
+            "flask_liquid_center": [
+              0.5263,
+              0.4696
+            ],
+            "belt_bottle_red_center": [
+              0.498,
+              0.4803
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.2747,
+            0.6294,
+            0.4859,
+            0.7366
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.3811,
+              0.6779
+            ],
+            "ring_outer_center": [
+              0.3811,
+              0.6764
+            ],
+            "ring_inner_center": [
+              0.3811,
+              0.6764
+            ],
+            "hexagram_center": [
+              0.3811,
+              0.6764
+            ],
+            "centre_dot_center": [
+              0.3811,
+              0.6759
+            ],
+            "rune_bar_00_center": [
+              0.4331,
+              0.7065
+            ],
+            "rune_diamond_01_center": [
+              0.4474,
+              0.6976
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4816,
+            0.5087,
+            0.6678,
+            0.6948
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.573,
+              0.5459
+            ],
+            "table_center": [
+              0.5719,
+              0.59
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "azimuth_deg": 90.0,
+      "elevation_deg": 10.1,
+      "panel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.2517,
+        0.3484,
+        0.709,
+        0.7054
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5365,
+            0.3484,
+            0.709,
+            0.6577
+          ],
+          "keypoints": {
+            "head_center": [
+              0.6414,
+              0.389
+            ],
+            "goggles_center": [
+              0.612,
+              0.3722
+            ],
+            "flask_center": [
+              0.5558,
+              0.473
+            ],
+            "flask_liquid_center": [
+              0.5557,
+              0.4819
+            ],
+            "belt_bottle_red_center": [
+              0.5551,
+              0.4979
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.2517,
+            0.6176,
+            0.4576,
+            0.6814
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.3558,
+              0.6463
+            ],
+            "ring_outer_center": [
+              0.3558,
+              0.6447
+            ],
+            "ring_inner_center": [
+              0.3558,
+              0.6447
+            ],
+            "hexagram_center": [
+              0.3558,
+              0.6447
+            ],
+            "centre_dot_center": [
+              0.3558,
+              0.6442
+            ],
+            "rune_bar_00_center": [
+              0.3452,
+              0.6698
+            ],
+            "rune_diamond_01_center": [
+              0.367,
+              0.6689
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4694,
+            0.5303,
+            0.5919,
+            0.7054
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5283,
+              0.552
+            ],
+            "table_center": [
+              0.5281,
+              0.6032
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "high",
+      "azimuth_deg": 293.8,
+      "elevation_deg": 42.5,
+      "panel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3262,
+        0.3713,
+        0.6902,
+        0.7046
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.3262,
+            0.3713,
+            0.4726,
+            0.6042
+          ],
+          "keypoints": {
+            "head_center": [
+              0.3826,
+              0.4067
+            ],
+            "goggles_center": [
+              0.4045,
+              0.4015
+            ],
+            "flask_center": [
+              0.4506,
+              0.481
+            ],
+            "flask_liquid_center": [
+              0.4508,
+              0.4867
+            ],
+            "belt_bottle_red_center": [
+              0.4333,
+              0.5254
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.5195,
+            0.5733,
+            0.6902,
+            0.7046
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.6045,
+              0.6351
+            ],
+            "ring_outer_center": [
+              0.6046,
+              0.6342
+            ],
+            "ring_inner_center": [
+              0.6046,
+              0.6342
+            ],
+            "hexagram_center": [
+              0.6046,
+              0.6341
+            ],
+            "centre_dot_center": [
+              0.6046,
+              0.6339
+            ],
+            "rune_bar_00_center": [
+              0.6257,
+              0.5907
+            ],
+            "rune_diamond_01_center": [
+              0.6098,
+              0.5874
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4414,
+            0.4275,
+            0.5675,
+            0.5912
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5061,
+              0.4763
+            ],
+            "table_center": [
+              0.506,
+              0.5048
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
