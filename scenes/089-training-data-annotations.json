@@ -1,0 +1,715 @@
+{
+  "asset": "telescope_training_data",
+  "labels": [
+    "lowpoly_alchemist",
+    "lowpoly_telescope",
+    "lowpoly_rune_circle",
+    "lowpoly_worktable"
+  ],
+  "source_blends": [
+    "scenes/087-lowpoly-telescope.blend",
+    "scenes/084-lowpoly-rune-circle.blend",
+    "scenes/049-lowpoly-alchemist.blend"
+  ],
+  "layout": "Studio scene, no walls: the 087 telescope stands on the ground left of the table at (-0.90, 0.20), 0.468 x 0.597 x 1.007 m, feet at z 0, clear of the rune circle (x gap 0.066), the table and the alchemist; the 084 rune circle lies flat on the ground in front of the table at (0, -1.10), 1.20 m across, z 0-0.026; the small wooden worktable stands at (0.55, -0.10), top surface z 0.725; the 049 alchemist stands behind the table at (0, 0.55) facing the front camera so the flask he holds in front of him stays visible. Ground plane + three-point studio lights. Views are front / front-right diagonal / right side / high from the left.",
+  "image": "renders/089-training-data-sample.png",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized 0-1 within each view's own 512x512 panel, origin top-left, y down; 'panel' gives the view's [x, y, w, h] in the 1024x1024 sheet, so a full-sheet coordinate is (panel_x + bbox_x*512)/1024",
+  "poly_counts": {
+    "groups": {
+      "alchemist": 1004,
+      "telescope": 2156,
+      "rune_circle": 1008,
+      "worktable": 30
+    },
+    "per_object": {
+      "Shoe.001": 6,
+      "Shoe": 6,
+      "Shawl": 32,
+      "Robe": 48,
+      "PotionRedCork": 18,
+      "PotionRedBody": 24,
+      "PotionPurpleCork": 18,
+      "PotionPurpleBody": 24,
+      "PotionBlueCork": 18,
+      "PotionBlueBody": 24,
+      "Neck": 18,
+      "Leg.001": 36,
+      "Leg": 36,
+      "Head": 48,
+      "Hand.001": 24,
+      "Hand": 24,
+      "HairCap": 40,
+      "GoggleStrap": 64,
+      "GoggleRim.001": 48,
+      "GoggleRim": 48,
+      "GoggleLens.001": 24,
+      "GoggleLens": 24,
+      "FlaskLiquid": 32,
+      "FlaskCork": 18,
+      "Flask": 40,
+      "Eye.001": 18,
+      "Eye": 18,
+      "Cuff.001": 18,
+      "Cuff": 18,
+      "Collar": 24,
+      "Buckle": 6,
+      "Belt": 24,
+      "Beard": 40,
+      "Arm.001": 36,
+      "Arm": 36,
+      "ApronStrap.001": 6,
+      "ApronStrap": 6,
+      "ApronPocket": 6,
+      "Apron": 6,
+      "YokeArm_R": 36,
+      "YokeArm_L": 36,
+      "Tube": 224,
+      "PivotAxle": 48,
+      "ObjectiveRim": 256,
+      "ObjectiveLens": 72,
+      "LegCollar_2": 30,
+      "LegCollar_1": 30,
+      "LegCollar_0": 30,
+      "Leg_2": 30,
+      "Leg_1": 30,
+      "Leg_0": 30,
+      "Hub": 60,
+      "FootPad_2": 48,
+      "FootPad_1": 48,
+      "FootPad_0": 48,
+      "FocusRing_1": 192,
+      "FocusRing_0": 192,
+      "EyepieceTube": 48,
+      "Eyecup": 32,
+      "ColumnCollar": 192,
+      "Column": 60,
+      "Band_1": 96,
+      "Band_0": 96,
+      "AxleKnob_R": 48,
+      "AxleKnob_L": 48,
+      "AdjustShaft": 36,
+      "AdjustDisc": 60,
+      "RuneDiamond_23": 6,
+      "RuneDiamond_21": 6,
+      "RuneDiamond_19": 6,
+      "RuneDiamond_17": 6,
+      "RuneDiamond_15": 6,
+      "RuneDiamond_13": 6,
+      "RuneDiamond_11": 6,
+      "RuneDiamond_09": 6,
+      "RuneDiamond_07": 6,
+      "RuneDiamond_05": 6,
+      "RuneDiamond_03": 6,
+      "RuneDiamond_01": 6,
+      "RuneBar_22": 6,
+      "RuneBar_20": 6,
+      "RuneBar_18": 6,
+      "RuneBar_16": 6,
+      "RuneBar_14": 6,
+      "RuneBar_12": 6,
+      "RuneBar_10": 6,
+      "RuneBar_08": 6,
+      "RuneBar_06": 6,
+      "RuneBar_04": 6,
+      "RuneBar_02": 6,
+      "RuneBar_00": 6,
+      "RingOuter": 192,
+      "RingMiddle": 160,
+      "RingInner": 128,
+      "HexBar_T1_2": 6,
+      "HexBar_T1_1": 6,
+      "HexBar_T1_0": 6,
+      "HexBar_T0_2": 6,
+      "HexBar_T0_1": 6,
+      "HexBar_T0_0": 6,
+      "CentreDot": 36,
+      "CentreDisc": 72,
+      "BaseDisc": 240,
+      "Table_Top": 6,
+      "TableLeg_0": 6,
+      "TableLeg_1": 6,
+      "TableLeg_2": 6,
+      "TableLeg_3": 6
+    }
+  },
+  "total_polys": 4198,
+  "scene_total_polys": 4199,
+  "views": [
+    {
+      "view": "front",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 11.0,
+      "panel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3015,
+        0.3276,
+        0.6936,
+        0.7755
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4322,
+            0.3276,
+            0.5678,
+            0.6402
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5,
+              0.367
+            ],
+            "goggles_center": [
+              0.5,
+              0.3524
+            ],
+            "flask_center": [
+              0.5,
+              0.4607
+            ],
+            "flask_liquid_center": [
+              0.5,
+              0.47
+            ],
+            "belt_bottle_red_center": [
+              0.4533,
+              0.4942
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_telescope",
+          "bbox": [
+            0.3015,
+            0.4697,
+            0.3834,
+            0.6416
+          ],
+          "keypoints": {
+            "tube_center": [
+              0.3373,
+              0.4884
+            ],
+            "objective_lens_center": [
+              0.3342,
+              0.4808
+            ],
+            "eyecup_center": [
+              0.3489,
+              0.5163
+            ],
+            "hub_center": [
+              0.3429,
+              0.545
+            ],
+            "footpad_0_center": [
+              0.3508,
+              0.6204
+            ],
+            "focus_ring_0_center": [
+              0.3405,
+              0.4959
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.3707,
+            0.6738,
+            0.6293,
+            0.7755
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.5,
+              0.7184
+            ],
+            "ring_outer_center": [
+              0.5,
+              0.7165
+            ],
+            "ring_inner_center": [
+              0.5,
+              0.7165
+            ],
+            "hexagram_center": [
+              0.5,
+              0.7164
+            ],
+            "centre_dot_center": [
+              0.5,
+              0.7159
+            ],
+            "rune_bar_00_center": [
+              0.5974,
+              0.7165
+            ],
+            "rune_diamond_01_center": [
+              0.5921,
+              0.7071
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5175,
+            0.5117,
+            0.6936,
+            0.6662
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.6012,
+              0.5273
+            ],
+            "table_center": [
+              0.6003,
+              0.5772
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "diag",
+      "azimuth_deg": 47.3,
+      "elevation_deg": 20.6,
+      "panel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.298,
+        0.3349,
+        0.692,
+        0.7353
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5146,
+            0.3349,
+            0.6647,
+            0.6256
+          ],
+          "keypoints": {
+            "head_center": [
+              0.6067,
+              0.3718
+            ],
+            "goggles_center": [
+              0.5885,
+              0.3611
+            ],
+            "flask_center": [
+              0.5508,
+              0.4621
+            ],
+            "flask_liquid_center": [
+              0.5506,
+              0.4701
+            ],
+            "belt_bottle_red_center": [
+              0.5222,
+              0.4807
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_telescope",
+          "bbox": [
+            0.4322,
+            0.4379,
+            0.503,
+            0.5836
+          ],
+          "keypoints": {
+            "tube_center": [
+              0.4523,
+              0.4526
+            ],
+            "objective_lens_center": [
+              0.4399,
+              0.4472
+            ],
+            "eyecup_center": [
+              0.4997,
+              0.4733
+            ],
+            "hub_center": [
+              0.4701,
+              0.4975
+            ],
+            "footpad_0_center": [
+              0.4959,
+              0.5579
+            ],
+            "focus_ring_0_center": [
+              0.4648,
+              0.4581
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.298,
+            0.6286,
+            0.5084,
+            0.7353
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.4039,
+              0.6769
+            ],
+            "ring_outer_center": [
+              0.4039,
+              0.6754
+            ],
+            "ring_inner_center": [
+              0.4039,
+              0.6754
+            ],
+            "hexagram_center": [
+              0.4039,
+              0.6754
+            ],
+            "centre_dot_center": [
+              0.4039,
+              0.675
+            ],
+            "rune_bar_00_center": [
+              0.4555,
+              0.706
+            ],
+            "rune_diamond_01_center": [
+              0.4698,
+              0.6974
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5053,
+            0.5095,
+            0.692,
+            0.6962
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5968,
+              0.5469
+            ],
+            "table_center": [
+              0.5953,
+              0.5911
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "azimuth_deg": 90.0,
+      "elevation_deg": 9.9,
+      "panel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.269,
+        0.3515,
+        0.727,
+        0.7085
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5539,
+            0.3515,
+            0.727,
+            0.6608
+          ],
+          "keypoints": {
+            "head_center": [
+              0.659,
+              0.3921
+            ],
+            "goggles_center": [
+              0.6297,
+              0.3752
+            ],
+            "flask_center": [
+              0.5732,
+              0.4761
+            ],
+            "flask_liquid_center": [
+              0.5731,
+              0.485
+            ],
+            "belt_bottle_red_center": [
+              0.5717,
+              0.5009
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_telescope",
+          "bbox": [
+            0.5385,
+            0.4601,
+            0.6288,
+            0.619
+          ],
+          "keypoints": {
+            "tube_center": [
+              0.5605,
+              0.4781
+            ],
+            "objective_lens_center": [
+              0.5445,
+              0.4689
+            ],
+            "eyecup_center": [
+              0.6254,
+              0.5154
+            ],
+            "hub_center": [
+              0.5832,
+              0.5317
+            ],
+            "footpad_0_center": [
+              0.618,
+              0.6085
+            ],
+            "focus_ring_0_center": [
+              0.5772,
+              0.4877
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.269,
+            0.6207,
+            0.4746,
+            0.6846
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.3728,
+              0.6494
+            ],
+            "ring_outer_center": [
+              0.3727,
+              0.6478
+            ],
+            "ring_inner_center": [
+              0.3727,
+              0.6478
+            ],
+            "hexagram_center": [
+              0.3727,
+              0.6477
+            ],
+            "centre_dot_center": [
+              0.3727,
+              0.6473
+            ],
+            "rune_bar_00_center": [
+              0.3634,
+              0.6729
+            ],
+            "rune_diamond_01_center": [
+              0.3851,
+              0.672
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4898,
+            0.5333,
+            0.6123,
+            0.7085
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5472,
+              0.555
+            ],
+            "table_center": [
+              0.5468,
+              0.6062
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "high",
+      "azimuth_deg": 293.3,
+      "elevation_deg": 43.1,
+      "panel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3178,
+        0.3586,
+        0.683,
+        0.6901
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.3178,
+            0.3586,
+            0.4647,
+            0.5913
+          ],
+          "keypoints": {
+            "head_center": [
+              0.3741,
+              0.3941
+            ],
+            "goggles_center": [
+              0.3959,
+              0.3887
+            ],
+            "flask_center": [
+              0.4427,
+              0.4681
+            ],
+            "flask_liquid_center": [
+              0.443,
+              0.4738
+            ],
+            "belt_bottle_red_center": [
+              0.4257,
+              0.5126
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_telescope",
+          "bbox": [
+            0.326,
+            0.5615,
+            0.4077,
+            0.6874
+          ],
+          "keypoints": {
+            "tube_center": [
+              0.3853,
+              0.5743
+            ],
+            "objective_lens_center": [
+              0.3998,
+              0.5725
+            ],
+            "eyecup_center": [
+              0.3296,
+              0.5812
+            ],
+            "hub_center": [
+              0.3684,
+              0.605
+            ],
+            "footpad_0_center": [
+              0.3439,
+              0.645
+            ],
+            "focus_ring_0_center": [
+              0.3707,
+              0.5761
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_rune_circle",
+          "bbox": [
+            0.5126,
+            0.5594,
+            0.683,
+            0.6901
+          ],
+          "keypoints": {
+            "base_disc_center": [
+              0.5975,
+              0.6209
+            ],
+            "ring_outer_center": [
+              0.5976,
+              0.62
+            ],
+            "ring_inner_center": [
+              0.5976,
+              0.62
+            ],
+            "hexagram_center": [
+              0.5976,
+              0.62
+            ],
+            "centre_dot_center": [
+              0.5976,
+              0.6197
+            ],
+            "rune_bar_00_center": [
+              0.6184,
+              0.5766
+            ],
+            "rune_diamond_01_center": [
+              0.6025,
+              0.5734
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4337,
+            0.4142,
+            0.5595,
+            0.5778
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.4983,
+              0.4631
+            ],
+            "table_center": [
+              0.4983,
+              0.4915
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
