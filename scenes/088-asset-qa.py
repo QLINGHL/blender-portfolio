@@ -106,8 +106,11 @@ FOCUS_Z = (0.05, 0.14)
 FOCUS_MAJOR = 0.034
 FOCUS_MINOR = 0.007
 FOCUS_SEG = (24, 8)
+# 091 fix (mirrors the 087 build script): Band_1 sits on the bell
+# flare (local z 0.22, wall r 0.042), so its radius is 0.044 to
+# protrude 0.002; Band_0 stays 0.034 on the main tube (wall r 0.032).
 BAND_Z = (-0.10, 0.22)
-BAND_R = 0.034
+BAND_R = (0.034, 0.044)
 BAND_HALF = 0.004
 BAND_SIDES = 32
 RIM_Z = 0.305
@@ -119,7 +122,11 @@ AXLE_HALF = 0.110
 KNOB_R = 0.022
 KNOB_HALF = 0.006
 KNOB_X = 0.116
-YOKE_X = 0.085
+# 091 fix (mirrors the 087 build script): yoke arms moved in from
+# +/-0.085 to +/-0.045 so the arm inner face (x 0.032) touches the
+# column (r 0.032) and embeds 0.010 into the column collar
+# (outer r 0.042).
+YOKE_X = 0.045
 YOKE_Z0, YOKE_Z1 = 0.68, 0.80
 YOKE_R = 0.013
 YOKE_SIDES = 12
@@ -712,8 +719,8 @@ def main():
     for i, z in enumerate(BAND_Z):
         bands["Band_%d" % i] = check_tube_cyl(
             "Band_%d" % i, by_name["Band_%d" % i], tuple(PIVOT),
-            tuple(TUBE_DIR), z - BAND_HALF, BAND_R, z + BAND_HALF,
-            BAND_R, BAND_SIDES)
+            tuple(TUBE_DIR), z - BAND_HALF, BAND_R[i], z + BAND_HALF,
+            BAND_R[i], BAND_SIDES)
         print("QA_TUBE_CYL Band_%d:" % i, bands["Band_%d" % i])
 
     # --- 4.3 tori: focus rings, objective rim, column collar ---
@@ -862,7 +869,7 @@ def main():
         band_r_m = b["rings"][0][2]
         band_gap_rows["Band_%d" % i] = {
             "band_radius": band_r_m,
-            "band_radius_design": BAND_R,
+            "band_radius_design": BAND_R[i],
             "tube_wall_radius": round(wall, 4),
             "tube_wall_design": round(wall, 4),
             "protrusion": round(band_r_m - wall, 4),
@@ -1130,14 +1137,21 @@ def main():
         "analytic_flipped_total": analytic_flipped}
     defects = []
     if not band_gap_rows["Band_1"]["ok"]:
+        bg1 = band_gap_rows["Band_1"]
         defects.append("Band_1 buried inside the tube bell flare "
-                       "(band r 0.034 vs tube wall r 0.042 at z 0.22, "
-                       "buried 0.008, invisible from any angle)")
+                       "(band r %.4f vs tube wall r %.4f at z %.2f, "
+                       "buried %.4f, invisible from any angle)"
+                       % (bg1["band_radius"], bg1["tube_wall_radius"],
+                          BAND_Z[1], -bg1["protrusion"]))
     if not all(v["ok"] for v in yoke_gap.values()):
+        yg0 = yoke_gap["YokeArm_L"]
         defects.append("Yoke arms not connected to the column/collar "
-                       "(arm inner face x 0.072 vs collar outer r 0.042, "
-                       "radial gap 0.030; vs column r 0.032, gap 0.040; "
-                       "the fork hangs on the pivot axle only)")
+                       "(arm inner face x %.4f vs collar outer r %.4f, "
+                       "radial gap %.4f; vs column r %.4f, gap %.4f; "
+                       "the fork hangs on the pivot axle only)"
+                       % (yg0["arm_inner_radial"],
+                          yg0["collar_outer_radius"], yg0["gap_to_collar"],
+                          yg0["column_radius"], yg0["gap_to_column"]))
     structure["defects"] = defects
     structure_ok = (tube_lathe["ok"] and cup_lathe["ok"]
                     and lens_cyl["ok"] and eye_cyl["ok"]
@@ -1335,7 +1349,7 @@ def main():
             bg = band_gap_rows["Band_%d" % i]
             f.write("- Band_%d：两环（每环 32 顶点），轴向 %.3f/%.3f、半径 %.4f（设计 z %.3f/%.3f、r %.4f）；当地筒壁半径 %.4f，探出筒壁 %+.4f：%s\n" % (
                 i, b["rings"][0][0], b["rings"][1][0],
-                b["rings"][0][2], z - BAND_HALF, z + BAND_HALF, BAND_R,
+                b["rings"][0][2], z - BAND_HALF, z + BAND_HALF, BAND_R[i],
                 bg["tube_wall_radius"], bg["protrusion"],
                 verdict(bg["ok"], "埋进筒内、不可见" if not bg["ok"] else "")))
         f.write("\n### 4.3 调焦环、物镜口环与柱顶环\n\n")
@@ -1484,18 +1498,31 @@ def main():
             mats["unused_design_mats"] if mats["unused_design_mats"] else "无",
             mats["empty_material_slots"]))
         f.write("## 6. 087 笔记复核\n\n")
-        f.write("- 087 笔记间隙数字复核：物镜重叠 0.0015、顶面低 0.008、目镜筒插进 0.010、调焦环探出 0.009、枢轴埋入 0.018、轴端超出叉架 0.025、三脚架展开半径 0.240、腿长 0.542、外张角 20.5°、脚垫 z 0 落地——实测全部准确，见第 4 节。\n")
+        f.write("- 087 笔记间隙数字复核：物镜重叠 0.0015、顶面低 0.008、目镜筒插进 0.010、调焦环探出 0.009、枢轴埋入 0.018、轴端超出叉架 %.3f、三脚架展开半径 0.240、腿长 0.542、外张角 20.5°、脚垫 z 0 落地——实测全部准确，见第 4 节。\n" % ag["axle_end_beyond_yoke"])
         f.write("- 087 笔记整体尺寸有误：笔记写 0.468 × 0.605 × 1.009 m，顶点实测为 %.3f × %.3f × %.3f m——构建脚本用 bound_box 角点算包围盒，旋转后的圆环（物镜口环）角点包围盒会高估：深高估 %.3f m、高高估 %.3f m；宽 0.468 准确。建议把 087 笔记整体尺寸更正为 %.3f × %.3f × %.3f m。\n" % (
             ov["width"], ov["depth"], ov["height"],
             ov["note_size"][1] - ov["depth"],
             ov["note_size"][2] - ov["height"],
             ov["width"], ov["depth"], ov["height"]))
-        f.write("- 087 笔记未提的两处结构事实（本次实测发现）：① Band_1 在 z 0.22 处，当地筒壁半径已是 0.042（喇叭段），装饰带 r 0.034 完全埋进筒内；② 叉架臂内侧离轴 0.072，与立柱/柱顶环之间有 0.040/0.030 m 径向间隙，叉架未连到立柱上。\n\n")
+        if not defects:
+            bg1 = band_gap_rows["Band_1"]
+            yg0 = yoke_gap["YokeArm_L"]
+            f.write("- 091 修复复核：Band_1 半径已改为 %.4f（z %.2f 喇叭段当地筒壁 r %.4f，探出 %+.4f，见第 4.2 节）；叉架臂已移到 x ±%.3f（臂内侧径向 %.4f，贴立柱 r %.4f、嵌进柱顶环外径 %.4f，见第 4.5 节）——本单原先的两处缺陷已消除。\n\n" % (
+                bg1["band_radius"], BAND_Z[1], bg1["tube_wall_radius"],
+                bg1["protrusion"], YOKE_X, yg0["arm_inner_radial"],
+                yg0["column_radius"], yg0["collar_outer_radius"]))
+        else:
+            bg1 = band_gap_rows["Band_1"]
+            yg0 = yoke_gap["YokeArm_L"]
+            f.write("- 087 笔记未提的两处结构事实（本次实测发现）：① Band_1 在 z %.2f 处，当地筒壁半径已是 %.4f（喇叭段），装饰带 r %.4f 完全埋进筒内；② 叉架臂内侧离轴 %.4f，与立柱/柱顶环之间有 %.4f/%.4f m 径向间隙，叉架未连到立柱上。\n\n" % (
+                BAND_Z[1], bg1["tube_wall_radius"], bg1["band_radius"],
+                yg0["arm_inner_radial"], yg0["gap_to_column"],
+                yg0["gap_to_collar"]))
         f.write("## 7. 待修项\n\n")
         if defects:
             for j, d in enumerate(defects, 1):
                 f.write("%d. %s\n" % (j, d))
-            f.write("\n修复建议：① Band_1：把装饰带半径改到 0.044 以上（探出喇叭段筒壁 0.002），或把 Band_1 移到主筒段（z < 0.18，当地筒壁 r 0.032）；② 叉架：把叉架臂 x 从 ±0.085 改到 ±0.045 左右（臂内侧贴到柱顶环外径 0.042），或在柱顶加一个叉形支座（宽 0.17）把两臂底连到立柱上；修完重跑本质检脚本复核到 PASS，重渲美观图与线框图。\n" % ())
+            f.write("\n修复建议：① Band_1：把装饰带半径改到比当地筒壁大 0.002 以上（喇叭段筒壁 r 0.042，半径至少 0.044），或把 Band_1 移到主筒段（z < 0.18，当地筒壁 r 0.032）；② 叉架：把叉架臂向内移（臂内侧贴到柱顶环外径 0.042），或在柱顶加一个叉形支座把两臂底连到立柱上；修完重跑本质检脚本复核到 PASS，重渲美观图与线框图。\n" % ())
         else:
             f.write("无。\n")
     print("CHECKLIST_WRITTEN:", CHECKLIST)

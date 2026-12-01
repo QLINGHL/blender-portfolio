@@ -247,8 +247,12 @@ FOCUS_MAJOR = 0.034   # tube r 0.032 + 0.002
 FOCUS_MINOR = 0.007
 FOCUS_SEG = (24, 8)
 # Decorative bands: thin cylinders around the tube.
+# 091 fix: Band_1 sits on the bell flare (local z 0.22, wall r 0.042),
+# so its radius is 0.044 to protrude 0.002; Band_0 stays 0.034 on the
+# main tube (wall r 0.032, protrudes 0.002). Before the fix both were
+# 0.034 and Band_1 was buried 0.008 inside the flare (088 defect 1).
 BAND_Z = (-0.10, 0.22)
-BAND_R = 0.034
+BAND_R = (0.034, 0.044)
 BAND_HALF = 0.004
 BAND_SIDES = 32
 # Objective rim ring: torus at the bell mouth.
@@ -262,8 +266,12 @@ AXLE_HALF = 0.110
 KNOB_R = 0.022
 KNOB_HALF = 0.006
 KNOB_X = 0.116
-# Yoke arms: from column top to the pivot, at x = +/-0.085.
-YOKE_X = 0.085
+# Yoke arms: from column top to the pivot, at x = +/-0.045.
+# 091 fix: arms moved in from +/-0.085 so the arm inner face
+# (x 0.032) touches the column (r 0.032) and embeds 0.010 into the
+# column collar (outer r 0.042); before the fix the arms hung on the
+# pivot axle only, 0.030 clear of the collar (088 defect 2).
+YOKE_X = 0.045
 YOKE_Z0, YOKE_Z1 = 0.68, 0.80
 YOKE_R = 0.013
 YOKE_SIDES = 12
@@ -370,7 +378,7 @@ def main():
     # --- decorative bands ---
     for i, z in enumerate(BAND_Z):
         band = tapered_cyl_z("Band_%d" % i, z - BAND_HALF, z + BAND_HALF,
-                             BAND_R, BAND_R, BAND_SIDES, dark_brass)
+                             BAND_R[i], BAND_R[i], BAND_SIDES, dark_brass)
         band.location = PIVOT
         band.rotation_euler = (math.radians(TILT_DEG), 0.0, 0.0)
         parts.append(band)
@@ -589,9 +597,10 @@ def main():
                 "小半径 %.3f，局部 z %.2f / %.2f，探出筒壁 %.3f\n"
                 % (FOCUS_MAJOR, FOCUS_MINOR, FOCUS_Z[0], FOCUS_Z[1],
                    FOCUS_MAJOR + FOCUS_MINOR - 0.032))
-        f.write("- 装饰带 ×2（Band_0/1）：圆柱 r %.3f、厚 %.3f，"
-                "局部 z %.2f / %.2f\n"
-                % (BAND_R, BAND_HALF * 2, BAND_Z[0], BAND_Z[1]))
+        f.write("- 装饰带 ×2（Band_0/1）：圆柱，Band_0 r %.3f、"
+                "Band_1 r %.3f、厚 %.3f，局部 z %.2f / %.2f\n"
+                % (BAND_R[0], BAND_R[1], BAND_HALF * 2,
+                   BAND_Z[0], BAND_Z[1]))
         f.write("- 物镜口环（ObjectiveRim）：圆环，大半径 %.3f、"
                 "小半径 %.3f，局部 z %.3f\n"
                 % (RIM_MAJOR, RIM_MINOR, RIM_Z))

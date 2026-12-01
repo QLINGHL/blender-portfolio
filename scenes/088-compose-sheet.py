@@ -121,7 +121,7 @@ def main():
     ov = st["overall"]
     footer2 = ("Lens nested %.4f, recess %.4f   |   Focus rings protrude %.4f   |   "
                "Legs spread %.3f, splay %.2f deg   |   "
-               "Band_1 buried %+.4f   |   Yoke gap %.4f" % (
+               "Band_1 protrudes %+.4f   |   Yoke gap %.4f" % (
                    lg["lens_nested_overlap"], lg["lens_recess"],
                    st["focus_gaps"]["FocusRing_0"]["protrusion"],
                    st["leg_rows"]["Leg_0"]["foot_radial"],
@@ -137,11 +137,13 @@ def main():
                        ok_mats, n_mats,
                        ov["width"], ov["depth"], ov["height"]))
     else:
+        defect_txt = "; ".join(st["structure"]["defects"]) \
+            if st["structure"]["defects"] else "see checklist section 7"
         footer3 = ("Materials: %d/%d node values match design (5 incl. glass Alpha 0.45)   |   "
                    "Overall %.3f x %.3f x %.3f m   |   "
-                   "Defect: Band_1 buried, yoke arms unconnected — see checklist section 7" % (
+                   "Defect: %s" % (
                        ok_mats, n_mats,
-                       ov["width"], ov["depth"], ov["height"]))
+                       ov["width"], ov["depth"], ov["height"], defect_txt))
     d.text((36, fy + 90), footer3, fill=(60, 60, 60), font=font(28))
     sheet.save(SHEET)
     print("SHEET_WRITTEN:", SHEET, sheet.size)
