@@ -1,0 +1,1438 @@
+{
+  "asset": "087-lowpoly-telescope",
+  "parts": 28,
+  "total_faces": 2156,
+  "total_verts": 1861,
+  "tris": 744,
+  "quads": 1412,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 64,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 64,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "AdjustDisc": 0.56,
+    "AdjustShaft": 0.767,
+    "AxleKnob_L": 0.577,
+    "AxleKnob_R": 0.577,
+    "Band_0": 0.466,
+    "Band_1": 0.466,
+    "Column": 0.637,
+    "ColumnCollar": 0.358,
+    "Eyecup": 0.502,
+    "EyepieceTube": 0.676,
+    "FocusRing_0": 0.325,
+    "FocusRing_1": 0.325,
+    "FootPad_0": 0.548,
+    "FootPad_1": 0.548,
+    "FootPad_2": 0.548,
+    "Hub": 0.679,
+    "LegCollar_0": 0.574,
+    "LegCollar_1": 0.574,
+    "LegCollar_2": 0.574,
+    "Leg_0": 0.139,
+    "Leg_1": 0.139,
+    "Leg_2": 0.139,
+    "ObjectiveLens": 0.423,
+    "ObjectiveRim": 0.188,
+    "PivotAxle": 0.374,
+    "Tube": 0.379,
+    "YokeArm_L": 0.673,
+    "YokeArm_R": 0.673
+  },
+  "uv_islands": 181,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "AdjustDisc",
+  "empty_material_slots": 0,
+  "structure": {
+    "tube_lathe": {
+      "range": [
+        -0.058,
+        0.058,
+        -0.297,
+        0.215,
+        0.657,
+        1.005
+      ],
+      "expected": [
+        -0.058,
+        0.058,
+        -0.297,
+        0.215,
+        0.657,
+        1.005
+      ],
+      "rings": [
+        {
+          "distance": -0.23,
+          "count": 32,
+          "center": [
+            0.0,
+            0.199,
+            0.685
+          ],
+          "radius": 0.032
+        },
+        {
+          "distance": 0.18,
+          "count": 32,
+          "center": [
+            -0.0,
+            -0.156,
+            0.89
+          ],
+          "radius": 0.032
+        },
+        {
+          "distance": 0.2,
+          "count": 32,
+          "center": [
+            0.0,
+            -0.173,
+            0.9
+          ],
+          "radius": 0.042
+        },
+        {
+          "distance": 0.24,
+          "count": 32,
+          "center": [
+            0.0,
+            -0.208,
+            0.92
+          ],
+          "radius": 0.042
+        },
+        {
+          "distance": 0.26,
+          "count": 32,
+          "center": [
+            0.0,
+            -0.225,
+            0.93
+          ],
+          "radius": 0.055
+        },
+        {
+          "distance": 0.29,
+          "count": 32,
+          "center": [
+            0.0,
+            -0.251,
+            0.945
+          ],
+          "radius": 0.058
+        },
+        {
+          "distance": 0.31,
+          "count": 32,
+          "center": [
+            -0.0,
+            -0.268,
+            0.955
+          ],
+          "radius": 0.058
+        }
+      ],
+      "ring_distances": [
+        -0.23,
+        0.18,
+        0.2,
+        0.24,
+        0.26,
+        0.29,
+        0.31
+      ],
+      "ring_counts": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "ring_radii": [
+        0.032,
+        0.032,
+        0.042,
+        0.042,
+        0.055,
+        0.058,
+        0.058
+      ],
+      "design_distances": [
+        -0.23,
+        0.18,
+        0.2,
+        0.24,
+        0.26,
+        0.29,
+        0.31
+      ],
+      "design_radii": [
+        0.032,
+        0.032,
+        0.042,
+        0.042,
+        0.055,
+        0.058,
+        0.058
+      ],
+      "tri_axial_positions": [
+        -0.23
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "eyecup_lathe": {
+      "range": [
+        -0.03,
+        0.03,
+        0.253,
+        0.299,
+        0.617,
+        0.671
+      ],
+      "expected": [
+        -0.03,
+        0.03,
+        0.253,
+        0.299,
+        0.617,
+        0.671
+      ],
+      "rings": [
+        {
+          "distance": -0.335,
+          "count": 16,
+          "center": [
+            0.0,
+            0.29,
+            0.633
+          ],
+          "radius": 0.018
+        },
+        {
+          "distance": -0.315,
+          "count": 16,
+          "center": [
+            0.0,
+            0.273,
+            0.642
+          ],
+          "radius": 0.03
+        },
+        {
+          "distance": -0.31,
+          "count": 16,
+          "center": [
+            0.0,
+            0.268,
+            0.645
+          ],
+          "radius": 0.03
+        }
+      ],
+      "ring_distances": [
+        -0.335,
+        -0.315,
+        -0.31
+      ],
+      "ring_counts": [
+        16,
+        16,
+        16
+      ],
+      "ring_radii": [
+        0.018,
+        0.03,
+        0.03
+      ],
+      "design_distances": [
+        -0.335,
+        -0.315,
+        -0.31
+      ],
+      "design_radii": [
+        0.018,
+        0.03,
+        0.03
+      ],
+      "tri_axial_positions": [],
+      "tri_count": 0,
+      "ok": true
+    },
+    "lens_cyl": {
+      "range": [
+        -0.056,
+        0.056,
+        -0.29,
+        -0.228,
+        0.899,
+        1.0
+      ],
+      "expected": [
+        -0.056,
+        0.056,
+        -0.29,
+        -0.228,
+        0.899,
+        1.0
+      ],
+      "rings": [
+        [
+          0.296,
+          24,
+          0.0565
+        ],
+        [
+          0.302,
+          24,
+          0.0565
+        ]
+      ],
+      "tri_axial_positions": [
+        0.296,
+        0.302
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "eyepiece_cyl": {
+      "range": [
+        -0.018,
+        0.018,
+        0.182,
+        0.277,
+        0.629,
+        0.706
+      ],
+      "expected": [
+        -0.018,
+        0.018,
+        0.182,
+        0.277,
+        0.629,
+        0.706
+      ],
+      "rings": [
+        [
+          -0.31,
+          16,
+          0.018
+        ],
+        [
+          -0.22,
+          16,
+          0.018
+        ]
+      ],
+      "tri_axial_positions": [
+        -0.31,
+        -0.22
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "bands": {
+      "Band_0": {
+        "range": [
+          -0.034,
+          0.034,
+          0.066,
+          0.107,
+          0.719,
+          0.781
+        ],
+        "expected": [
+          -0.034,
+          0.034,
+          0.066,
+          0.107,
+          0.719,
+          0.781
+        ],
+        "rings": [
+          [
+            -0.104,
+            32,
+            0.034
+          ],
+          [
+            -0.096,
+            32,
+            0.034
+          ]
+        ],
+        "tri_axial_positions": [
+          -0.104,
+          -0.096
+        ],
+        "tri_count": 64,
+        "ok": true
+      },
+      "Band_1": {
+        "range": [
+          -0.034,
+          0.034,
+          -0.211,
+          -0.17,
+          0.879,
+          0.941
+        ],
+        "expected": [
+          -0.034,
+          0.034,
+          -0.211,
+          -0.17,
+          0.879,
+          0.941
+        ],
+        "rings": [
+          [
+            0.216,
+            32,
+            0.034
+          ],
+          [
+            0.224,
+            32,
+            0.034
+          ]
+        ],
+        "tri_axial_positions": [
+          0.216,
+          0.224
+        ],
+        "tri_count": 64,
+        "ok": true
+      }
+    },
+    "tori": {
+      "FocusRing_0": {
+        "verts": 192,
+        "verts_design": 192,
+        "axial_min": 0.043,
+        "axial_max": 0.057,
+        "axial_design": [
+          0.043,
+          0.057
+        ],
+        "radial_min": 0.027,
+        "radial_max": 0.041,
+        "radial_design": [
+          0.027,
+          0.041
+        ],
+        "ok": true
+      },
+      "FocusRing_1": {
+        "verts": 192,
+        "verts_design": 192,
+        "axial_min": 0.133,
+        "axial_max": 0.147,
+        "axial_design": [
+          0.133,
+          0.147
+        ],
+        "radial_min": 0.027,
+        "radial_max": 0.041,
+        "radial_design": [
+          0.027,
+          0.041
+        ],
+        "ok": true
+      },
+      "ObjectiveRim": {
+        "verts": 256,
+        "verts_design": 256,
+        "axial_min": 0.299,
+        "axial_max": 0.311,
+        "axial_design": [
+          0.299,
+          0.311
+        ],
+        "radial_min": 0.05,
+        "radial_max": 0.062,
+        "radial_design": [
+          0.05,
+          0.062
+        ],
+        "ok": true
+      },
+      "ColumnCollar": {
+        "verts": 192,
+        "verts_design": 192,
+        "axial_min": 0.692,
+        "axial_max": 0.708,
+        "axial_design": [
+          0.692,
+          0.708
+        ],
+        "radial_min": 0.026,
+        "radial_max": 0.042,
+        "radial_design": [
+          0.026,
+          0.042
+        ],
+        "ok": true
+      }
+    },
+    "axle": {
+      "range": [
+        -0.11,
+        0.11,
+        -0.014,
+        0.014,
+        0.786,
+        0.814
+      ],
+      "expected": [
+        -0.11,
+        0.11,
+        -0.014,
+        0.014,
+        0.786,
+        0.814
+      ],
+      "ok": true
+    },
+    "knobs": {
+      "AxleKnob_L": {
+        "range": [
+          -0.122,
+          -0.11,
+          -0.022,
+          0.022,
+          0.778,
+          0.822
+        ],
+        "expected": [
+          -0.122,
+          -0.11,
+          -0.022,
+          0.022,
+          0.778,
+          0.822
+        ],
+        "ok": true
+      },
+      "AxleKnob_R": {
+        "range": [
+          0.11,
+          0.122,
+          -0.022,
+          0.022,
+          0.778,
+          0.822
+        ],
+        "expected": [
+          0.11,
+          0.122,
+          -0.022,
+          0.022,
+          0.778,
+          0.822
+        ],
+        "ok": true
+      }
+    },
+    "yokes": {
+      "YokeArm_L": {
+        "range": [
+          -0.098,
+          -0.072,
+          -0.013,
+          0.013,
+          0.68,
+          0.8
+        ],
+        "expected": [
+          -0.098,
+          -0.072,
+          -0.013,
+          0.013,
+          0.68,
+          0.8
+        ],
+        "ok": true
+      },
+      "YokeArm_R": {
+        "range": [
+          0.072,
+          0.098,
+          -0.013,
+          0.013,
+          0.68,
+          0.8
+        ],
+        "expected": [
+          0.072,
+          0.098,
+          -0.013,
+          0.013,
+          0.68,
+          0.8
+        ],
+        "ok": true
+      }
+    },
+    "column": {
+      "range": [
+        -0.032,
+        0.032,
+        -0.032,
+        0.032,
+        0.52,
+        0.7
+      ],
+      "expected": [
+        -0.032,
+        0.032,
+        -0.032,
+        0.032,
+        0.52,
+        0.7
+      ],
+      "ok": true
+    },
+    "hub": {
+      "range": [
+        -0.055,
+        0.055,
+        -0.055,
+        0.055,
+        0.5,
+        0.56
+      ],
+      "expected": [
+        -0.055,
+        0.055,
+        -0.055,
+        0.055,
+        0.5,
+        0.56
+      ],
+      "ok": true
+    },
+    "legs": {
+      "Leg_0": {
+        "range": [
+          -0.016,
+          0.016,
+          0.036,
+          0.25,
+          0.008,
+          0.525
+        ],
+        "expected": [
+          -0.016,
+          0.016,
+          0.035,
+          0.25,
+          0.008,
+          0.526
+        ],
+        "rings": [
+          [
+            0.0,
+            10,
+            0.016
+          ],
+          [
+            0.542,
+            10,
+            0.011
+          ]
+        ],
+        "length": 0.5424,
+        "tri_axial_positions": [
+          0.0,
+          0.542
+        ],
+        "tri_count": 20,
+        "ok": true
+      },
+      "Leg_1": {
+        "range": [
+          -0.218,
+          -0.028,
+          -0.131,
+          -0.009,
+          0.008,
+          0.525
+        ],
+        "expected": [
+          -0.218,
+          -0.028,
+          -0.131,
+          -0.009,
+          0.008,
+          0.526
+        ],
+        "rings": [
+          [
+            0.0,
+            10,
+            0.016
+          ],
+          [
+            0.542,
+            10,
+            0.011
+          ]
+        ],
+        "length": 0.5424,
+        "tri_axial_positions": [
+          -0.0,
+          0.542
+        ],
+        "tri_count": 20,
+        "ok": true
+      },
+      "Leg_2": {
+        "range": [
+          0.028,
+          0.218,
+          -0.131,
+          -0.009,
+          0.008,
+          0.525
+        ],
+        "expected": [
+          0.028,
+          0.218,
+          -0.131,
+          -0.009,
+          0.008,
+          0.526
+        ],
+        "rings": [
+          [
+            0.0,
+            10,
+            0.016
+          ],
+          [
+            0.542,
+            10,
+            0.011
+          ]
+        ],
+        "length": 0.5424,
+        "tri_axial_positions": [
+          -0.0,
+          0.542
+        ],
+        "tri_count": 20,
+        "ok": true
+      }
+    },
+    "collars": {
+      "LegCollar_0": {
+        "range": [
+          -0.019,
+          0.019,
+          0.033,
+          0.077,
+          0.486,
+          0.526
+        ],
+        "expected": [
+          -0.019,
+          0.019,
+          0.032,
+          0.077,
+          0.486,
+          0.527
+        ],
+        "rings": [
+          [
+            0.0,
+            10,
+            0.019
+          ],
+          [
+            0.03,
+            10,
+            0.018
+          ]
+        ],
+        "length": 0.03,
+        "tri_axial_positions": [
+          0.0,
+          0.03
+        ],
+        "tri_count": 20,
+        "ok": true
+      },
+      "LegCollar_1": {
+        "range": [
+          -0.069,
+          -0.026,
+          -0.048,
+          -0.006,
+          0.486,
+          0.526
+        ],
+        "expected": [
+          -0.07,
+          -0.025,
+          -0.048,
+          -0.006,
+          0.486,
+          0.527
+        ],
+        "rings": [
+          [
+            -0.0,
+            10,
+            0.019
+          ],
+          [
+            0.03,
+            10,
+            0.018
+          ]
+        ],
+        "length": 0.03,
+        "tri_axial_positions": [
+          0.0,
+          0.03
+        ],
+        "tri_count": 20,
+        "ok": true
+      },
+      "LegCollar_2": {
+        "range": [
+          0.026,
+          0.069,
+          -0.048,
+          -0.006,
+          0.486,
+          0.526
+        ],
+        "expected": [
+          0.025,
+          0.07,
+          -0.048,
+          -0.006,
+          0.486,
+          0.527
+        ],
+        "rings": [
+          [
+            -0.0,
+            10,
+            0.019
+          ],
+          [
+            0.03,
+            10,
+            0.018
+          ]
+        ],
+        "length": 0.03,
+        "tri_axial_positions": [
+          0.0,
+          0.03
+        ],
+        "tri_count": 20,
+        "ok": true
+      }
+    },
+    "pads": {
+      "FootPad_0": {
+        "range": [
+          -0.026,
+          0.026,
+          0.214,
+          0.266,
+          0.0,
+          0.012
+        ],
+        "expected": [
+          -0.026,
+          0.026,
+          0.214,
+          0.266,
+          0.0,
+          0.012
+        ],
+        "rings": [
+          [
+            0.0,
+            16,
+            0.026
+          ],
+          [
+            0.012,
+            16,
+            0.026
+          ]
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "FootPad_1": {
+        "range": [
+          -0.234,
+          -0.182,
+          -0.146,
+          -0.094,
+          0.0,
+          0.012
+        ],
+        "expected": [
+          -0.234,
+          -0.182,
+          -0.146,
+          -0.094,
+          0.0,
+          0.012
+        ],
+        "rings": [
+          [
+            0.0,
+            16,
+            0.026
+          ],
+          [
+            0.012,
+            16,
+            0.026
+          ]
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "FootPad_2": {
+        "range": [
+          0.182,
+          0.234,
+          -0.146,
+          -0.094,
+          0.0,
+          0.012
+        ],
+        "expected": [
+          0.182,
+          0.234,
+          -0.146,
+          -0.094,
+          0.0,
+          0.012
+        ],
+        "rings": [
+          [
+            0.0,
+            16,
+            0.026
+          ],
+          [
+            0.012,
+            16,
+            0.026
+          ]
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 32,
+        "ok": true
+      }
+    },
+    "shaft": {
+      "range": [
+        0.032,
+        0.082,
+        -0.012,
+        0.012,
+        0.608,
+        0.632
+      ],
+      "expected": [
+        0.032,
+        0.082,
+        -0.012,
+        0.012,
+        0.608,
+        0.632
+      ],
+      "ok": true
+    },
+    "disc": {
+      "range": [
+        0.081,
+        0.091,
+        -0.02,
+        0.02,
+        0.6,
+        0.64
+      ],
+      "expected": [
+        0.081,
+        0.091,
+        -0.02,
+        0.02,
+        0.6,
+        0.64
+      ],
+      "ok": true
+    },
+    "lens_gap": {
+      "lens_radius": 0.0565,
+      "lens_radius_design": 0.0565,
+      "bell_radius": 0.058,
+      "bell_radius_design": 0.058,
+      "lens_nested_overlap": 0.0015,
+      "lens_nested_overlap_design": 0.0015,
+      "lens_top_axial": 0.302,
+      "bell_rim_axial": 0.31,
+      "lens_recess": 0.008,
+      "lens_recess_design": 0.008,
+      "ok": true
+    },
+    "eye_gap": {
+      "eyepiece_top_axial": -0.22,
+      "tube_back_axial": -0.23,
+      "insert_overlap": 0.01,
+      "insert_overlap_design": 0.01,
+      "ok": true
+    },
+    "focus_gaps": {
+      "FocusRing_0": {
+        "ring_outer_radius": 0.041,
+        "ring_outer_design": 0.041,
+        "tube_wall_radius": 0.032,
+        "protrusion": 0.009,
+        "protrusion_design": 0.009,
+        "ok": true
+      },
+      "FocusRing_1": {
+        "ring_outer_radius": 0.041,
+        "ring_outer_design": 0.041,
+        "tube_wall_radius": 0.032,
+        "protrusion": 0.009,
+        "protrusion_design": 0.009,
+        "ok": true
+      }
+    },
+    "band_gaps": {
+      "Band_0": {
+        "band_radius": 0.034,
+        "band_radius_design": 0.034,
+        "tube_wall_radius": 0.032,
+        "tube_wall_design": 0.032,
+        "protrusion": 0.002,
+        "ok": true
+      },
+      "Band_1": {
+        "band_radius": 0.034,
+        "band_radius_design": 0.034,
+        "tube_wall_radius": 0.042,
+        "tube_wall_design": 0.042,
+        "protrusion": -0.008,
+        "ok": false
+      }
+    },
+    "rim_gap": {
+      "rim_radial_min": 0.05,
+      "rim_radial_max": 0.062,
+      "bell_radius": 0.058,
+      "rim_embedded_into_bell": 0.008,
+      "rim_protrudes_above_bell": 0.004,
+      "rim_vs_lens_edge": -0.0065,
+      "ok": true
+    },
+    "axle_gap": {
+      "axle_radius": 0.014,
+      "tube_radius_at_pivot": 0.032,
+      "axle_embedded": 0.018,
+      "axle_embedded_design": 0.018,
+      "axle_half": 0.11,
+      "yoke_x": 0.085,
+      "axle_end_beyond_yoke": 0.025,
+      "axle_end_beyond_yoke_design": 0.025,
+      "knob_inner_face_x": 0.11,
+      "yoke_outer_face_x": 0.098,
+      "knob_to_yoke_gap": 0.012,
+      "ok": true
+    },
+    "yoke_gap": {
+      "YokeArm_L": {
+        "arm_inner_radial": 0.072,
+        "arm_inner_design": 0.072,
+        "column_radius": 0.032,
+        "collar_outer_radius": 0.042,
+        "gap_to_column": 0.04,
+        "gap_to_collar": 0.03,
+        "arm_bottom_z": 0.68,
+        "column_top_z": 0.7,
+        "collar_z_range": [
+          0.692,
+          0.708
+        ],
+        "ok": false
+      },
+      "YokeArm_R": {
+        "arm_inner_radial": 0.072,
+        "arm_inner_design": 0.072,
+        "column_radius": 0.032,
+        "collar_outer_radius": 0.042,
+        "gap_to_column": 0.04,
+        "gap_to_collar": 0.03,
+        "arm_bottom_z": 0.68,
+        "column_top_z": 0.7,
+        "collar_z_range": [
+          0.692,
+          0.708
+        ],
+        "ok": false
+      }
+    },
+    "leg_rows": {
+      "Leg_0": {
+        "top_ring_radius": 0.016,
+        "foot_ring_radius": 0.011,
+        "length": 0.5424,
+        "length_design": 0.5424,
+        "splay_deg": 20.51,
+        "splay_design": 20.51,
+        "foot_radial": 0.24,
+        "foot_radial_design": 0.24,
+        "top_radial": 0.05,
+        "hub_radius": 0.055,
+        "leg_top_embedded_in_hub": 0.005,
+        "ok": true
+      },
+      "Leg_1": {
+        "top_ring_radius": 0.016,
+        "foot_ring_radius": 0.011,
+        "length": 0.5424,
+        "length_design": 0.5424,
+        "splay_deg": 20.51,
+        "splay_design": 20.51,
+        "foot_radial": 0.24,
+        "foot_radial_design": 0.24,
+        "top_radial": 0.05,
+        "hub_radius": 0.055,
+        "leg_top_embedded_in_hub": 0.005,
+        "ok": true
+      },
+      "Leg_2": {
+        "top_ring_radius": 0.016,
+        "foot_ring_radius": 0.011,
+        "length": 0.5424,
+        "length_design": 0.5424,
+        "splay_deg": 20.51,
+        "splay_design": 20.51,
+        "foot_radial": 0.24,
+        "foot_radial_design": 0.24,
+        "top_radial": 0.05,
+        "hub_radius": 0.055,
+        "leg_top_embedded_in_hub": 0.005,
+        "ok": true
+      }
+    },
+    "collar_rows": {
+      "LegCollar_0": {
+        "collar_radius": 0.019,
+        "collar_radius_design": 0.019,
+        "leg_top_radius": 0.016,
+        "collar_protrudes": 0.003,
+        "collar_length": 0.03,
+        "collar_length_design": 0.03,
+        "ok": true
+      },
+      "LegCollar_1": {
+        "collar_radius": 0.019,
+        "collar_radius_design": 0.019,
+        "leg_top_radius": 0.016,
+        "collar_protrudes": 0.003,
+        "collar_length": 0.03,
+        "collar_length_design": 0.03,
+        "ok": true
+      },
+      "LegCollar_2": {
+        "collar_radius": 0.019,
+        "collar_radius_design": 0.019,
+        "leg_top_radius": 0.016,
+        "collar_protrudes": 0.003,
+        "collar_length": 0.03,
+        "collar_length_design": 0.03,
+        "ok": true
+      }
+    },
+    "pad_rows": {
+      "FootPad_0": {
+        "pad_radius": 0.026,
+        "pad_radius_design": 0.026,
+        "pad_z": [
+          0.0,
+          0.012
+        ],
+        "leg_foot_z": 0.012,
+        "pad_top_meets_leg_foot": 0.0,
+        "ok": true
+      },
+      "FootPad_1": {
+        "pad_radius": 0.026,
+        "pad_radius_design": 0.026,
+        "pad_z": [
+          0.0,
+          0.012
+        ],
+        "leg_foot_z": 0.012,
+        "pad_top_meets_leg_foot": 0.0,
+        "ok": true
+      },
+      "FootPad_2": {
+        "pad_radius": 0.026,
+        "pad_radius_design": 0.026,
+        "pad_z": [
+          0.0,
+          0.012
+        ],
+        "leg_foot_z": 0.012,
+        "pad_top_meets_leg_foot": 0.0,
+        "ok": true
+      }
+    },
+    "shaft_gap": {
+      "shaft_x0": 0.032,
+      "column_radius": 0.032,
+      "shaft_starts_at_column_surface": -0.0,
+      "disc_x0": 0.081,
+      "shaft_x1": 0.082,
+      "disc_overlaps_shaft": 0.001,
+      "ok": true
+    },
+    "ground_contact": {
+      "checked": 28,
+      "below_ground": {},
+      "global_min_z": 0.0,
+      "foot_pad_min_z": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.234,
+        0.234,
+        -0.298,
+        0.299,
+        0.0,
+        1.007
+      ],
+      "width": 0.468,
+      "depth": 0.597,
+      "height": 1.007,
+      "expected_size": [
+        0.468,
+        0.597,
+        1.007
+      ],
+      "note_size": [
+        0.468,
+        0.605,
+        1.009
+      ],
+      "ok": true
+    },
+    "tube_ends": {
+      "objective_end": [
+        0.0,
+        -0.268,
+        0.955
+      ],
+      "objective_end_design": [
+        0.0,
+        -0.268,
+        0.955
+      ],
+      "eyepiece_end": [
+        0.0,
+        0.29,
+        0.632
+      ],
+      "eyepiece_end_design": [
+        0.0,
+        0.29,
+        0.632
+      ],
+      "ok": true
+    },
+    "lathe_winding_analytic": {
+      "Tube": 0,
+      "Eyecup": 0
+    },
+    "torus_winding": {
+      "FocusRing_0": 0,
+      "FocusRing_1": 0,
+      "ObjectiveRim": 0,
+      "ColumnCollar": 0
+    },
+    "centroid_winding": {
+      "ObjectiveLens": 0,
+      "EyepieceTube": 0,
+      "Band_0": 0,
+      "Band_1": 0,
+      "PivotAxle": 0,
+      "AxleKnob_L": 0,
+      "AxleKnob_R": 0,
+      "YokeArm_L": 0,
+      "YokeArm_R": 0,
+      "Column": 0,
+      "Hub": 0,
+      "Leg_0": 0,
+      "LegCollar_0": 0,
+      "FootPad_0": 0,
+      "Leg_1": 0,
+      "LegCollar_1": 0,
+      "FootPad_1": 0,
+      "Leg_2": 0,
+      "LegCollar_2": 0,
+      "FootPad_2": 0,
+      "AdjustShaft": 0,
+      "AdjustDisc": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": [
+      "Band_1 buried inside the tube bell flare (band r 0.034 vs tube wall r 0.042 at z 0.22, buried 0.008, invisible from any angle)",
+      "Yoke arms not connected to the column/collar (arm inner face x 0.072 vs collar outer r 0.042, radial gap 0.030; vs column r 0.032, gap 0.040; the fork hangs on the pivot axle only)"
+    ]
+  },
+  "structure_ok": false,
+  "materials": {
+    "rows": [
+      {
+        "name": "Tube_Brass",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Dark_Brass",
+        "found": true,
+        "metallic": 0.7,
+        "roughness": 0.35,
+        "base_color": [
+          0.55,
+          0.4,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.4,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Tripod_Wood",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.8,
+        "base_color": [
+          0.25,
+          0.15,
+          0.08
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.25,
+          0.15,
+          0.08
+        ],
+        "ok": true
+      },
+      {
+        "name": "Foot_WoodDark",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.16,
+          0.1,
+          0.05
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.16,
+          0.1,
+          0.05
+        ],
+        "ok": true
+      },
+      {
+        "name": "Lens_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.15,
+        "base_color": [
+          0.65,
+          0.8,
+          0.88
+        ],
+        "alpha": 0.45,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.65,
+          0.8,
+          0.88
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": false
+}
