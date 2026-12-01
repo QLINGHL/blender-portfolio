@@ -1,0 +1,946 @@
+{
+  "asset": "092-lowpoly-quill-inkwell",
+  "parts": 13,
+  "total_faces": 850,
+  "total_verts": 769,
+  "tris": 240,
+  "quads": 610,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 32,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 32,
+  "boundary_edges": 32,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 32,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Collar": 0.229,
+    "InkBlot": 0.392,
+    "InkStroke_0": 0.151,
+    "InkStroke_1": 0.216,
+    "InkStroke_2": 0.178,
+    "InkSurface": 0.397,
+    "Inkwell": 0.601,
+    "Parchment": 0.63,
+    "QuillNib": 0.402,
+    "QuillShaft": 0.074,
+    "QuillVane": 0.394,
+    "WaxSeal": 0.455,
+    "WaxSealTop": 0.454
+  },
+  "uv_islands": 78,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Collar",
+  "empty_material_slots": 0,
+  "structure": {
+    "inkwell_lathe": {
+      "range": [
+        -0.17,
+        -0.03,
+        -0.09,
+        0.05,
+        0.0,
+        0.082
+      ],
+      "expected": [
+        -0.17,
+        -0.03,
+        -0.09,
+        0.05,
+        0.0,
+        0.082
+      ],
+      "rings": [
+        {
+          "distance": 0.0,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.0
+          ],
+          "radius": 0.055
+        },
+        {
+          "distance": 0.008,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.008
+          ],
+          "radius": 0.068
+        },
+        {
+          "distance": 0.02,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.02
+          ],
+          "radius": 0.07
+        },
+        {
+          "distance": 0.045,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.045
+          ],
+          "radius": 0.062
+        },
+        {
+          "distance": 0.06,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.06
+          ],
+          "radius": 0.045
+        },
+        {
+          "distance": 0.075,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.075
+          ],
+          "radius": 0.042
+        },
+        {
+          "distance": 0.082,
+          "count": 32,
+          "center": [
+            -0.1,
+            -0.02,
+            0.082
+          ],
+          "radius": 0.045
+        }
+      ],
+      "ring_distances": [
+        0.0,
+        0.008,
+        0.02,
+        0.045,
+        0.06,
+        0.075,
+        0.082
+      ],
+      "ring_counts": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "ring_radii": [
+        0.055,
+        0.068,
+        0.07,
+        0.062,
+        0.045,
+        0.042,
+        0.045
+      ],
+      "design_distances": [
+        0.0,
+        0.008,
+        0.02,
+        0.045,
+        0.06,
+        0.075,
+        0.082
+      ],
+      "design_radii": [
+        0.055,
+        0.068,
+        0.07,
+        0.062,
+        0.045,
+        0.042,
+        0.045
+      ],
+      "tri_axial_positions": [
+        0.0
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "ink_surface": {
+      "range": [
+        -0.138,
+        -0.062,
+        -0.058,
+        0.018,
+        0.058,
+        0.058
+      ],
+      "expected": [
+        -0.138,
+        -0.062,
+        -0.058,
+        0.018,
+        0.058,
+        0.058
+      ],
+      "rings": [
+        [
+          0.0575,
+          24,
+          0.038
+        ],
+        [
+          0.0585,
+          24,
+          0.038
+        ]
+      ],
+      "tri_axial_positions": [
+        0.058,
+        0.059
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "collar": {
+      "verts": 256,
+      "verts_design": 256,
+      "axial_min": 0.072,
+      "axial_max": 0.084,
+      "axial_design": [
+        0.072,
+        0.084
+      ],
+      "radial_min": 0.038,
+      "radial_max": 0.05,
+      "radial_design": [
+        0.038,
+        0.05
+      ],
+      "ok": true
+    },
+    "parchment": {
+      "range": [
+        -0.093,
+        0.253,
+        -0.095,
+        0.195,
+        0.0,
+        0.004
+      ],
+      "expected": [
+        -0.093,
+        0.253,
+        -0.095,
+        0.195,
+        0.0,
+        0.004
+      ],
+      "ok": true
+    },
+    "strokes": {
+      "InkStroke_0": {
+        "range": [
+          -0.04,
+          0.058,
+          0.067,
+          0.099,
+          0.004,
+          0.005
+        ],
+        "expected": [
+          -0.04,
+          0.058,
+          0.067,
+          0.099,
+          0.004,
+          0.005
+        ],
+        "ok": true
+      },
+      "InkStroke_1": {
+        "range": [
+          0.011,
+          0.08,
+          0.05,
+          0.074,
+          0.004,
+          0.005
+        ],
+        "expected": [
+          0.011,
+          0.08,
+          0.05,
+          0.074,
+          0.004,
+          0.005
+        ],
+        "ok": true
+      },
+      "InkStroke_2": {
+        "range": [
+          -0.008,
+          0.076,
+          0.014,
+          0.041,
+          0.004,
+          0.005
+        ],
+        "expected": [
+          -0.008,
+          0.076,
+          0.014,
+          0.041,
+          0.004,
+          0.005
+        ],
+        "ok": true
+      }
+    },
+    "blot": {
+      "range": [
+        0.11,
+        0.134,
+        -0.003,
+        0.021,
+        0.004,
+        0.005
+      ],
+      "expected": [
+        0.11,
+        0.134,
+        -0.003,
+        0.021,
+        0.004,
+        0.005
+      ],
+      "rings": [
+        [
+          0.004,
+          16,
+          0.012
+        ],
+        [
+          0.0055,
+          16,
+          0.0096
+        ]
+      ],
+      "tri_axial_positions": [
+        0.004,
+        0.005
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "seal": {
+      "range": [
+        0.172,
+        0.212,
+        -0.002,
+        0.038,
+        0.004,
+        0.008
+      ],
+      "expected": [
+        0.172,
+        0.212,
+        -0.002,
+        0.038,
+        0.004,
+        0.008
+      ],
+      "rings": [
+        [
+          0.004,
+          24,
+          0.02
+        ],
+        [
+          0.008,
+          24,
+          0.02
+        ]
+      ],
+      "tri_axial_positions": [
+        0.004,
+        0.008
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "seal_top": {
+      "range": [
+        0.184,
+        0.2,
+        0.01,
+        0.026,
+        0.008,
+        0.009
+      ],
+      "expected": [
+        0.184,
+        0.2,
+        0.01,
+        0.026,
+        0.008,
+        0.009
+      ],
+      "rings": [
+        [
+          0.008,
+          16,
+          0.008
+        ],
+        [
+          0.0095,
+          16,
+          0.008
+        ]
+      ],
+      "tri_axial_positions": [
+        0.008,
+        0.009
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "nib": {
+      "range": [
+        -0.021,
+        0.002,
+        -0.011,
+        0.009,
+        0.004,
+        0.015
+      ],
+      "expected": [
+        -0.021,
+        0.002,
+        -0.011,
+        0.009,
+        0.004,
+        0.015
+      ],
+      "rings": [
+        [
+          0.0,
+          8,
+          0.0012
+        ],
+        [
+          0.025,
+          8,
+          0.0045
+        ]
+      ],
+      "length": 0.025,
+      "tri_axial_positions": [
+        -0.0,
+        0.025
+      ],
+      "tri_count": 16,
+      "ok": true
+    },
+    "shaft": {
+      "range": [
+        -0.008,
+        0.222,
+        -0.001,
+        0.194,
+        0.005,
+        0.075
+      ],
+      "expected": [
+        -0.008,
+        0.222,
+        -0.001,
+        0.194,
+        0.005,
+        0.075
+      ],
+      "rings": [
+        [
+          0.0,
+          10,
+          0.0045
+        ],
+        [
+          0.3,
+          10,
+          0.0035
+        ]
+      ],
+      "length": 0.3,
+      "tri_axial_positions": [
+        0.0,
+        0.3
+      ],
+      "tri_count": 20,
+      "ok": true
+    },
+    "vane": {
+      "range": [
+        0.055,
+        0.224,
+        0.053,
+        0.194,
+        0.025,
+        0.074
+      ],
+      "expected": [
+        0.055,
+        0.224,
+        0.053,
+        0.194,
+        0.025,
+        0.074
+      ],
+      "ok": true
+    },
+    "feather_tip": [
+      0.2235,
+      0.1943,
+      0.0726
+    ],
+    "feather_tip_design": [
+      0.224,
+      0.194,
+      0.073
+    ],
+    "ink_gap": {
+      "ink_surface_radius": 0.038,
+      "ink_surface_radius_design": 0.038,
+      "wall_radius_at_z0": 0.0478,
+      "wall_radius_at_z1": 0.0467,
+      "wall_radius_note_used": 0.042,
+      "clearance_at_disc_height": 0.0087,
+      "clearance_note_claimed": 0.004,
+      "ok": true
+    },
+    "collar_gap": {
+      "collar_inner_radius": 0.038,
+      "collar_inner_design": 0.038,
+      "neck_radius_at_collar_z": 0.0433,
+      "collar_embed": 0.0053,
+      "collar_embed_design": 0.0053,
+      "collar_z_range": [
+        0.072,
+        0.084
+      ],
+      "ink_surface_z_range": [
+        0.0575,
+        0.0585
+      ],
+      "ok": true
+    },
+    "paper_contacts": {
+      "InkStroke_0": {
+        "bottom_z": 0.004,
+        "top_z": 0.005,
+        "parchment_top_z": 0.004,
+        "gap_to_parchment": 0.0,
+        "ok": true
+      },
+      "InkStroke_1": {
+        "bottom_z": 0.004,
+        "top_z": 0.005,
+        "parchment_top_z": 0.004,
+        "gap_to_parchment": 0.0,
+        "ok": true
+      },
+      "InkStroke_2": {
+        "bottom_z": 0.004,
+        "top_z": 0.005,
+        "parchment_top_z": 0.004,
+        "gap_to_parchment": 0.0,
+        "ok": true
+      },
+      "InkBlot": {
+        "bottom_z": 0.004,
+        "top_z": 0.005,
+        "parchment_top_z": 0.004,
+        "gap_to_parchment": 0.0,
+        "ok": true
+      },
+      "WaxSeal": {
+        "bottom_z": 0.004,
+        "top_z": 0.008,
+        "parchment_top_z": 0.004,
+        "gap_to_parchment": 0.0,
+        "ok": true
+      },
+      "WaxSealTop": {
+        "bottom_z": 0.008,
+        "top_z": 0.009,
+        "seal_top_z": 0.008,
+        "gap_to_seal": 0.0,
+        "ok": true
+      }
+    },
+    "nib_tip_gap": {
+      "nib_tip_axis": [
+        -0.02,
+        -0.01,
+        0.005
+      ],
+      "nib_tip_axis_design": [
+        -0.02,
+        -0.01,
+        0.005
+      ],
+      "parchment_local": [
+        -0.1121,
+        -0.0321
+      ],
+      "inside_footprint": true,
+      "axis_above_parchment": 0.001,
+      "axis_above_design": 0.001,
+      "nib_min_z_inside_footprint": 0.0038,
+      "nib_lowest_vs_parchment": -0.0002,
+      "ok": false
+    },
+    "shaft_clearance": {
+      "InkStroke_0": {
+        "min_clearance": 0.0342,
+        "at_t": 0.344,
+        "axis_distance": 0.0384,
+        "cone_radius_there": 0.0042,
+        "ok": true
+      },
+      "InkStroke_1": {
+        "min_clearance": 0.019,
+        "at_t": 0.248,
+        "axis_distance": 0.0232,
+        "cone_radius_there": 0.0043,
+        "ok": true
+      },
+      "InkStroke_2": {
+        "min_clearance": 0.0058,
+        "at_t": 0.018,
+        "axis_distance": 0.0102,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      },
+      "InkBlot": {
+        "min_clearance": 0.0669,
+        "at_t": 0.326,
+        "axis_distance": 0.0711,
+        "cone_radius_there": 0.0042,
+        "ok": true
+      },
+      "WaxSeal": {
+        "min_clearance": 0.097,
+        "at_t": 0.518,
+        "axis_distance": 0.101,
+        "cone_radius_there": 0.004,
+        "ok": true
+      },
+      "WaxSealTop": {
+        "min_clearance": 0.108,
+        "at_t": 0.523,
+        "axis_distance": 0.112,
+        "cone_radius_there": 0.004,
+        "ok": true
+      }
+    },
+    "nib_clearance": {
+      "InkStroke_0": {
+        "min_clearance": 0.0673,
+        "at_t": 1.0,
+        "axis_distance": 0.0718,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      },
+      "InkStroke_1": {
+        "min_clearance": 0.0418,
+        "at_t": 1.0,
+        "axis_distance": 0.0463,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      },
+      "InkStroke_2": {
+        "min_clearance": 0.0057,
+        "at_t": 1.0,
+        "axis_distance": 0.0102,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      },
+      "InkBlot": {
+        "min_clearance": 0.1092,
+        "at_t": 1.0,
+        "axis_distance": 0.1137,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      },
+      "WaxSeal": {
+        "min_clearance": 0.1693,
+        "at_t": 1.0,
+        "axis_distance": 0.1738,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      },
+      "WaxSealTop": {
+        "min_clearance": 0.1813,
+        "at_t": 1.0,
+        "axis_distance": 0.1858,
+        "cone_radius_there": 0.0045,
+        "ok": true
+      }
+    },
+    "vane_gap": {
+      "vane_min_z": 0.0248,
+      "paper_top_z": 0.0055,
+      "clearance": 0.0193,
+      "ok": true
+    },
+    "junction": {
+      "shaft_bottom_ring_radius": 0.0045,
+      "nib_radius_at_y0.02": 0.0038,
+      "shaft_proud_of_nib": 0.0007,
+      "shaft_radius_range": [
+        0.0045,
+        0.0035
+      ],
+      "vane_half_thickness": 0.001,
+      "shaft_inside_vane_slab": true,
+      "ok": true
+    },
+    "ground_contact": {
+      "checked": 13,
+      "below_ground": {},
+      "global_min_z": 0.0,
+      "inkwell_min_z": 0.0,
+      "parchment_min_z": 0.0,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.17,
+        0.253,
+        -0.095,
+        0.195,
+        0.0,
+        0.084
+      ],
+      "width": 0.423,
+      "depth": 0.29,
+      "height": 0.084,
+      "expected_size": [
+        0.423,
+        0.29,
+        0.084
+      ],
+      "note_size": [
+        0.423,
+        0.29,
+        0.084
+      ],
+      "ok": true
+    },
+    "lathe_winding_analytic": {
+      "Inkwell": 0
+    },
+    "torus_winding": {
+      "Collar": 0
+    },
+    "centroid_winding": {
+      "InkSurface": 0,
+      "Parchment": 0,
+      "InkStroke_0": 0,
+      "InkStroke_1": 0,
+      "InkStroke_2": 0,
+      "InkBlot": 0,
+      "WaxSeal": 0,
+      "WaxSealTop": 0,
+      "QuillNib": 0,
+      "QuillShaft": 0,
+      "QuillVane": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": [
+      "Inkwell bottom cap fan is fully degenerate: 32 of its 32 fan triangles have zero area (all three verts at the origin), and 32 duplicate verts sit at the origin (profile point (0.0, 0.0) x 32 + cap centre); the cap fan adds nothing -- the k=0 side quads already close the bottom as a flat disc",
+      "Quill nib tip ring dips below the parchment top: nib axis point is 0.0010 above the paper (design 0.001) but the lowest nib vertex inside the parchment footprint is at z 0.0038, i.e. 0.0002 BELOW the paper top (z 0.004)"
+    ]
+  },
+  "structure_ok": false,
+  "materials": {
+    "rows": [
+      {
+        "name": "Inkwell_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.15,
+        "base_color": [
+          0.1,
+          0.14,
+          0.2
+        ],
+        "alpha": 0.55,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.1,
+          0.14,
+          0.2
+        ],
+        "ok": true
+      },
+      {
+        "name": "Collar_Brass",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Ink_Black",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.3,
+        "base_color": [
+          0.05,
+          0.05,
+          0.08
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.05,
+          0.05,
+          0.08
+        ],
+        "ok": true
+      },
+      {
+        "name": "Feather_Cream",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.8,
+        "base_color": [
+          0.93,
+          0.9,
+          0.8
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.93,
+          0.9,
+          0.8
+        ],
+        "ok": true
+      },
+      {
+        "name": "Shaft_Tan",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.7,
+        "base_color": [
+          0.85,
+          0.78,
+          0.6
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.78,
+          0.6
+        ],
+        "ok": true
+      },
+      {
+        "name": "Parchment",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.9,
+        "base_color": [
+          0.9,
+          0.85,
+          0.7
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.9,
+          0.85,
+          0.7
+        ],
+        "ok": true
+      },
+      {
+        "name": "Wax_Red",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.5,
+        "base_color": [
+          0.55,
+          0.1,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.1,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Wax_DarkRed",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.5,
+        "base_color": [
+          0.42,
+          0.07,
+          0.07
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.42,
+          0.07,
+          0.07
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": false
+}
