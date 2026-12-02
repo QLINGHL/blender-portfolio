@@ -1,16 +1,16 @@
 {
   "asset": "090-lowpoly-compass",
   "parts": 47,
-  "total_faces": 1582,
-  "total_verts": 1384,
+  "total_faces": 1470,
+  "total_verts": 1272,
   "tris": 580,
-  "quads": 1002,
+  "quads": 890,
   "ngons": 0,
   "ngons_ok": true,
-  "duplicate_verts": 112,
+  "duplicate_verts": 0,
   "loose_edges": 0,
   "nonmanifold_edges": 0,
-  "degenerate_faces": 112,
+  "degenerate_faces": 0,
   "boundary_edges": 0,
   "boundary_edges_ok": true,
   "open_boundary_edges": 0,
@@ -735,8 +735,8 @@
     "bezel_gap": {
       "center_measured": [
         -0.0,
-        -0.0,
-        0.237
+        -0.0283,
+        0.2238
       ],
       "center_design": [
         0.0,
@@ -745,28 +745,28 @@
       ],
       "displacement": [
         -0.0,
-        0.0283,
-        0.0132
+        0.0,
+        0.0
       ],
-      "displacement_length": 0.0313,
-      "along_axis_shift": -0.0132,
-      "axial_station_measured": 0.0238,
+      "displacement_length": 0.0,
+      "along_axis_shift": 0.0,
+      "axial_station_measured": 0.037,
       "axial_station_design": 0.037,
-      "off_axis": 0.0283,
+      "off_axis": 0.0,
       "off_axis_design": 0.0,
-      "axial_min": 0.0128,
-      "axial_max": 0.0348,
+      "axial_min": 0.026,
+      "axial_max": 0.048,
       "axial_design": [
         0.026,
         0.048
       ],
-      "radial_max_from_case_axis": 0.2393,
+      "radial_max_from_case_axis": 0.211,
       "radial_max_design": 0.211,
-      "overhang_beyond_case_rim": 0.0193,
+      "overhang_beyond_case_rim": -0.009,
       "case_top_axial": 0.03,
-      "bezel_bottom_vs_case_top": -0.0172,
-      "bezel_top_vs_glass_bottom": 0.0112,
-      "ok": false
+      "bezel_bottom_vs_case_top": -0.004,
+      "bezel_top_vs_glass_bottom": -0.002,
+      "ok": true
     },
     "tick_rows": {
       "Tick_00": {
@@ -1873,7 +1873,7 @@
     "lowest_rim": {
       "case_min_z": 0.037,
       "case_min_z_design": 0.0366,
-      "case_min_z_note_claimed": 0.031,
+      "case_min_z_note_claimed": 0.037,
       "ok": true
     },
     "ground_contact": {
@@ -1888,23 +1888,23 @@
       "bbox": [
         -0.253,
         0.253,
-        -0.166,
+        -0.168,
         0.147,
         0.0,
-        0.401
+        0.391
       ],
       "width": 0.506,
-      "depth": 0.313,
-      "height": 0.401,
+      "depth": 0.315,
+      "height": 0.391,
       "expected_size": [
         0.506,
-        0.313,
-        0.401
+        0.315,
+        0.391
       ],
       "note_size": [
         0.506,
-        0.313,
-        0.401
+        0.315,
+        0.391
       ],
       "ok": true
     },
@@ -1962,13 +1962,9 @@
       "SideKnob_R": 0
     },
     "analytic_flipped_total": 0,
-    "defects": [
-      "Case bottom cap fan is fully degenerate: 48 of its 48 fan triangles have zero area (all three verts at the pivot point), and 48 duplicate verts sit at the pivot (profile point (0.0, 0.0) x 48 + cap centre); the cap fan adds nothing -- the k=0 side quads already close the bottom as a flat disc",
-      "StandBase cap fans are fully degenerate: 64 of its 64 fan triangles have zero area (bottom 32 + top 32, all three verts at the axis point), and 64 duplicate verts sit on the axis (profile points (0.0, 0.0) and (0.0, 0.018) x 32 each + 2 cap centres); both cap fans add nothing -- the k=0 and k=4 side quads already close the bottom and top as flat discs",
-      "Bezel is off-centre: its centre is at (-0.0, -0.0, 0.237), 0.0313 from the design centre (0.0, -0.0283, 0.2238) (0.0283 off the case axis, 0.0132 low along the axis); the tube reaches 0.2393 from the case axis, 0.0193 beyond the case rim (r 0.22), and its top (axial 0.0348) stays 0.0112 below the glass bottom (axial 0.0460), so the bezel no longer retains the glass cover; root cause: the 090 build script sets bezel.location=(0, 0, 0.037) after creating the torus at the origin and then tilt-bakes only the mesh vertices, so the location offset never went through the tilt"
-    ]
+    "defects": []
   },
-  "structure_ok": false,
+  "structure_ok": true,
   "materials": {
     "rows": [
       {
@@ -2129,5 +2125,5 @@
     "assignment_mismatches": [],
     "empty_material_slots": 0
   },
-  "overall_pass": false
+  "overall_pass": true
 }

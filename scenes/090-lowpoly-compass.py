@@ -261,7 +261,12 @@ PIVOT = Vector((0.0, 0.0, 0.20))
 TILT_R = Euler((math.radians(TILT_DEG), 0.0, 0.0)).to_matrix()
 
 # Case: lathe disc, r 0.22, 0.030 thick.
-CASE_PROFILE = [(0.0, 0.0), (0.20, 0.0), (0.22, 0.008),
+# 096 fix: the profile used to start at (0.0, 0.0), which made the
+# bottom cap fan 48 degenerate triangles (all three verts at the axis
+# point) plus 48 duplicate verts at the pivot; the k=0 side quads
+# already close the bottom as a flat disc, so with the r=0 point
+# dropped the cap fan is a proper disc from r 0.20.
+CASE_PROFILE = [(0.20, 0.0), (0.22, 0.008),
                 (0.22, 0.026), (0.19, 0.030)]
 CASE_SIDES = 48
 # Dial: ivory disc on the case top.
@@ -301,8 +306,12 @@ HINGE_SIZE = (0.07, 0.016, 0.024)
 CLASP_CENTER = (0.0, 0.222, 0.012)
 CLASP_SIZE = (0.05, 0.014, 0.024)
 # Desk stand (world coords): lathe base + stem + crossbar + arms.
-BASE_PROFILE = [(0.0, 0.0), (0.12, 0.0), (0.13, 0.006),
-                (0.13, 0.014), (0.10, 0.018), (0.0, 0.018)]
+# 096 fix: the base profile used to start and end at r=0, which made
+# both cap fans 64 degenerate triangles + 64 duplicate verts on the
+# axis; the k=0 and k=3 side quads already close both ends as flat
+# discs, so with the r=0 points dropped both cap fans are proper.
+BASE_PROFILE = [(0.12, 0.0), (0.13, 0.006),
+                (0.13, 0.014), (0.10, 0.018)]
 BASE_SIDES = 32
 STEM_R = 0.018
 STEM_Z0, STEM_Z1 = 0.018, 0.15
@@ -419,9 +428,12 @@ def main():
     compass_parts.append(cover)
 
     # --- bezel ring (torus) ---
+    # 096 fix (095 defect 3): do NOT set bezel.location -- the offset
+    # lives outside the mesh, so tilt_place never rotated it and the
+    # bezel ended up 0.0313 off-centre. The (0, 0, BEZEL_Z) offset is
+    # baked into the torus vertices after the winding check, below.
     bezel = torus_z("Bezel", BEZEL_MAJOR, BEZEL_MINOR,
                     BEZEL_SEG[0], BEZEL_SEG[1], brass)
-    bezel.location = (0, 0, BEZEL_Z)
     compass_parts.append(bezel)
     torus_parts["Bezel"] = (bezel, BEZEL_MAJOR)
 
@@ -449,6 +461,14 @@ def main():
                 and o.name not in torus_parts:
             flipped[o.name] = check_winding(o)
     print("COMPASS_WINDING_CENTROID:", flipped)
+
+    # Bake the bezel's (0, 0, BEZEL_Z) offset into the torus vertices
+    # BEFORE tilt_place (096 fix, see above): the winding check above
+    # ran in local space with the centreline at z=0, so the offset
+    # must go in after it and before the tilt.
+    for v in bezel.data.vertices:
+        v.co.z += BEZEL_Z
+    bezel.data.update()
 
     # Bake the tilt into every compass part.
     for obj in compass_parts:
@@ -535,11 +555,21 @@ def main():
     print("COMPASS_GAP sidepin_x=%.3f..%.3f case_rim_x=0.22 "
           "embed=%.3f knob_x=%.3f..%.3f"
           % (PIN2_X0, PIN2_X1, PIN2_X1 - 0.22, KNOB_X0, KNOB_X1))
-    # Lowest rim point of the tilted case (local (0,-0.22,0)).
-    low = PIVOT + TILT_R @ Vector((0.0, -0.22, 0.0))
+    # Lowest point of the tilted case (096 fix: the old code used
+    # local (0, -0.22, 0), which is not on the case -- at local z=0
+    # the case radius is only 0.20. For each profile ring the lowest
+    # vertex is at local (0, -r, z); take the min over the rings).
+    low = None
+    low_ring = None
+    for r, z in CASE_PROFILE:
+        if r <= 0:
+            continue
+        w = PIVOT + TILT_R @ Vector((0.0, -r, z))
+        if low is None or w.z < low.z:
+            low, low_ring = w, (r, z)
     print("COMPASS_GAP lowest_rim_point=(%.3f, %.3f, %.3f) "
-          "above_ground=%.3f"
-          % (low.x, low.y, low.z, low.z))
+          "ring_r=%.3f ring_z=%.3f above_ground=%.3f"
+          % (low.x, low.y, low.z, low_ring[0], low_ring[1], low.z))
 
     # Camera: auto-fit, target fill 78%. 3/4 view from the front-right
     # so the tilted dial face, needle and bezel all read.
@@ -648,9 +678,11 @@ def main():
                 "x %.3f–%.3f\n"
                 % (ARM_R, ARM_X, ARM_Z0, ARM_Z1, PIN2_R, PIN2_X0,
                    PIN2_X1, PIN2_X1 - 0.22, KNOB_R, KNOB_X0, KNOB_X1))
-        f.write("- 表壳最低点（局部 (0, -0.22, 0) 倾斜后）世界坐标 "
-                "(%.3f, %.3f, %.3f)，离地 %.3f\n"
-                % (low.x, low.y, low.z, low.z))
+        f.write("- 表壳最低点（r %.3f、z %.3f 环的底部，局部 "
+                "(0, -%.3f, %.3f) 倾斜后）世界坐标 (%.3f, %.3f, %.3f)，"
+                "离地 %.3f\n"
+                % (low_ring[0], low_ring[1], low_ring[0], low_ring[1],
+                   low.x, low.y, low.z, low.z))
         f.write("- 整体约 %.3f m 宽 × %.3f m 深 × %.3f m 高\n"
                 % (maxs.x - mins.x, maxs.y - mins.y, maxs.z - mins.z))
         f.write("\n## 面数\n\n")

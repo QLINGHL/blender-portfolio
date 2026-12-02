@@ -121,11 +121,11 @@ def main():
     nt = st["needle_tick_gap"]
     cg = st["cap_glass_gap"]
     ov = st["overall"]
-    footer2 = ("Bezel off-axis %.4f, top %.4f below glass   |   "
+    footer2 = ("Bezel off-axis %.4f, top %.4f above glass   |   "
                "Needle-tick clearance %.4f   |   "
                "Cap-glass clearance %.4f" % (
                    bg["off_axis"],
-                   bg["bezel_top_vs_glass_bottom"],
+                   -bg["bezel_top_vs_glass_bottom"],
                    nt["clearance"],
                    cg["clearance"]))
     d.text((36, fy + 52), footer2, fill=(60, 60, 60), font=font(28))

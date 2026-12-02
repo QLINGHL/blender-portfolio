@@ -53,8 +53,8 @@ PIVOT = Vector((0.0, 0.0, 0.20))
 TILT_R = Euler((math.radians(TILT_DEG), 0.0, 0.0)).to_matrix()
 AXIS = TILT_R @ Vector((0.0, 0.0, 1.0))  # (0, -0.766, 0.643)
 
-CASE_PROFILE = [(0.0, 0.0), (0.20, 0.0), (0.22, 0.008),
-                (0.22, 0.026), (0.19, 0.030)]
+CASE_PROFILE = [(0.20, 0.0), (0.22, 0.008),
+                (0.22, 0.026), (0.19, 0.030)]  # 096 fix: no r=0 point
 CASE_SIDES = 48
 DIAL_R = 0.185
 DIAL_Z0, DIAL_Z1 = 0.030, 0.033
@@ -84,8 +84,8 @@ HINGE_CENTER = (0.0, -0.222, 0.012)
 HINGE_SIZE = (0.07, 0.016, 0.024)
 CLASP_CENTER = (0.0, 0.222, 0.012)
 CLASP_SIZE = (0.05, 0.014, 0.024)
-BASE_PROFILE = [(0.0, 0.0), (0.12, 0.0), (0.13, 0.006),
-                (0.13, 0.014), (0.10, 0.018), (0.0, 0.018)]
+BASE_PROFILE = [(0.12, 0.0), (0.13, 0.006),
+                (0.13, 0.014), (0.10, 0.018)]  # 096 fix: no r=0 points
 BASE_SIDES = 32
 STEM_R = 0.018
 STEM_Z0, STEM_Z1 = 0.018, 0.15
@@ -103,11 +103,12 @@ KNOB_R = 0.013
 KNOB_X0, KNOB_X1 = 0.245, 0.253
 KNOB_SIDES = 16
 
-# face counts from the 090 note (total 1582: tris 580, quads 1002)
-EXPECTED_FACES = {"Case": 288, "Dial": 96, "NeedleNorth": 5,
+# face counts from the 090 note (total 1470: tris 580, quads 890;
+# 096 fix: Case 288 -> 240, StandBase 224 -> 160)
+EXPECTED_FACES = {"Case": 240, "Dial": 96, "NeedleNorth": 5,
                   "NeedleSouth": 5, "PivotPin": 48, "PivotCap": 48,
                   "GlassCover": 96, "Bezel": 256, "Hinge": 6,
-                  "Clasp": 6, "StandBase": 224, "StandStem": 48,
+                  "Clasp": 6, "StandBase": 160, "StandStem": 48,
                   "Crossbar": 48,
                   "YokeArm_L": 36, "YokeArm_R": 36,
                   "SidePin_L": 36, "SidePin_R": 36,
@@ -116,9 +117,9 @@ for _i in range(TICK_N):
     EXPECTED_FACES["Tick_%02d" % _i] = 6
 for _i in range(4):
     EXPECTED_FACES["Cardinal_%d" % _i] = 6
-EXPECTED_TOTAL_FACES = 1582
+EXPECTED_TOTAL_FACES = 1470
 EXPECTED_TRIS = 580
-EXPECTED_QUADS = 1002
+EXPECTED_QUADS = 890
 
 # part -> design material (from the 090 build script)
 PART_MATERIAL = {
@@ -264,7 +265,12 @@ def check_torus_winding_tilted(obj, major_r):
     space (axis Z, centre at the origin), the expected normal is the
     offset from the tube centreline, rotated back for comparison.
     NOTE: the object's location offset is NOT in the mesh data, so
-    the baked mesh is centred at PIVOT in baked space."""
+    the baked mesh is centred at PIVOT in baked space.
+    096 fix: the torus centreline circle sits at z=BEZEL_Z in the
+    un-tilted frame (the 090 build script now bakes the (0, 0,
+    BEZEL_Z) offset into the vertices before the tilt), so the
+    centreline point q must carry that z; using z=0 misjudges the
+    whole lower half of the tube (128 faces) as flipped."""
     bm = bmesh.new()
     bm.from_mesh(obj.data)
     bm.faces.ensure_lookup_table()
@@ -275,7 +281,8 @@ def check_torus_winding_tilted(obj, major_r):
         r_xy = math.hypot(l.x, l.y)
         if r_xy < 1e-6:
             continue
-        q = Vector((major_r * l.x / r_xy, major_r * l.y / r_xy, 0.0))
+        q = Vector((major_r * l.x / r_xy, major_r * l.y / r_xy,
+                    BEZEL_Z))
         exp_local = (l - q).normalized()
         exp_world = TILT_R @ exp_local
         if f.normal.normalized().dot(exp_world) < -0.001:
@@ -375,20 +382,17 @@ def main():
     axis_t = (0.0, -sin50, cos50)
 
     # --- 4.1 case lathe (tilted axis) + stand base lathe ---
-    # Case profile starts at r=0, so its first ring produces no
-    # verts; the bottom cap fan is 48 triangles at axial 0.0 and the
-    # top cap fan 48 at axial 0.030.
+    # 096 fix: both profiles now start/end at r>0, so every profile
+    # point produces a real ring and both cap fans are proper discs.
     case_lathe = check_lathe(
         "Case", by_name["Case"], CASE_PROFILE, CASE_SIDES,
         (0.0, 0.0, 0.20), axis_t, CASE_SIDES * 2, [0.0, 0.030],
-        ring_profile=CASE_PROFILE[1:])
+        ring_profile=CASE_PROFILE)
     print("QA_LATHE Case:", case_lathe)
-    # StandBase profile starts AND ends at r=0: rings only from the
-    # four middle points; cap fans are 32 tris each at axial 0.0/0.018.
     base_lathe = check_lathe(
         "StandBase", by_name["StandBase"], BASE_PROFILE, BASE_SIDES,
         (0.0, 0.0, 0.0), (0.0, 0.0, 1.0), BASE_SIDES * 2, [0.0, 0.018],
-        ring_profile=BASE_PROFILE[1:-1])
+        ring_profile=BASE_PROFILE)
     print("QA_LATHE StandBase:", base_lathe)
 
     # --- 4.2 dial / pin / cap / glass tube cylinders (tilted axis) ---
@@ -698,7 +702,7 @@ def main():
     case_min_z = world_range(by_name["Case"])[4]
     lowest = {"case_min_z": case_min_z,
               "case_min_z_design": round(lowest_design, 4),
-              "case_min_z_note_claimed": 0.031,
+              "case_min_z_note_claimed": 0.037,
               "ok": bool(abs(case_min_z - lowest_design) < 0.002)}
     print("QA_GAP lowest_rim:", lowest)
 
@@ -724,11 +728,11 @@ def main():
                "width": round(x1 - x0, 3),
                "depth": round(y1 - y0, 3),
                "height": round(z1 - z0, 3),
-               "expected_size": (0.506, 0.313, 0.401),
-               "note_size": (0.506, 0.313, 0.401),
+               "expected_size": (0.506, 0.315, 0.391),
+               "note_size": (0.506, 0.315, 0.391),
                "ok": bool(abs((x1 - x0) - 0.506) <= 0.005
-                          and abs((y1 - y0) - 0.313) <= 0.005
-                          and abs((z1 - z0) - 0.401) <= 0.005)}
+                          and abs((y1 - y0) - 0.315) <= 0.005
+                          and abs((z1 - z0) - 0.391) <= 0.005)}
     print("QA_OVERALL:", overall)
 
     mats = check_materials(parts, results)
@@ -943,7 +947,7 @@ def main():
             tot["verts"], tot["faces"], tot["tris"], tot["quads"], tot["ngons"],
             tot["duplicate_verts"], tot["loose_edges"], tot["boundary_edges"],
             tot["nonmanifold_edges"], tot["degenerate_faces"]))
-        f.write("- 面数与 090 设计表逐部件比对：%s（设计 1582 面：三角 580、四边 1002、N-gon 0；实测 %d 面：三角 %d、四边 %d、N-gon %d）\n" % (
+        f.write("- 面数与 090 设计表逐部件比对：%s（设计 1470 面：三角 580、四边 890、N-gon 0；实测 %d 面：三角 %d、四边 %d、N-gon %d）\n" % (
             verdict(faces_ok), tot["faces"], tot["tris"], tot["quads"], tot["ngons"]))
         if face_mismatch:
             f.write("  - 面数不符：%s\n" % face_mismatch)
@@ -1051,10 +1055,10 @@ def main():
             bg["center_measured"], bg["center_design"],
             bg["displacement_length"], bg["off_axis"],
             -bg["along_axis_shift"], verdict(bg["ok"])))
-        f.write("- 表圈轴向范围 %.4f–%.4f（设计 %.4f–%.4f）；表圈顶比玻璃底面低 %.4f（设计表圈顶应高出玻璃底面 0.002）；表圈管离表壳轴线最远 %.4f，超出表壳边（r 0.22）%.4f（设计 0.211、不超出）；表圈底比表壳顶面低 %.4f（设计低 0.004）：见第 7 节第 3 项\n" % (
+        f.write("- 表圈轴向范围 %.4f–%.4f（设计 %.4f–%.4f）；表圈顶比玻璃底面高 %.4f（设计表圈顶应高出玻璃底面 0.002）；表圈管离表壳轴线最远 %.4f，超出表壳边（r 0.22）%.4f（设计 0.211、不超出）；表圈底比表壳顶面低 %.4f（设计低 0.004）：见第 7 节第 3 项\n" % (
             bg["axial_min"], bg["axial_max"],
             bg["axial_design"][0], bg["axial_design"][1],
-            bg["bezel_top_vs_glass_bottom"],
+            -bg["bezel_top_vs_glass_bottom"],
             bg["radial_max_from_case_axis"],
             bg["overhang_beyond_case_rim"],
             -bg["bezel_bottom_vs_case_top"]))
@@ -1116,7 +1120,7 @@ def main():
             ground["below_ground"] if ground["below_ground"] else "无",
             verdict(ground["ok"])))
         ov = overall
-        f.write("- 整体尺寸：实测 %.3f × %.3f × %.3f m（顶点包围盒；090 笔记 0.506 × 0.313 × 0.401 m）：%s\n\n" % (
+        f.write("- 整体尺寸：实测 %.3f × %.3f × %.3f m（顶点包围盒；090 笔记 0.506 × 0.315 × 0.391 m）：%s\n\n" % (
             ov["width"], ov["depth"], ov["height"], verdict(ov["ok"])))
         f.write("## 5. 材质\n\n")
         for row in mats["rows"]:
@@ -1147,18 +1151,17 @@ def main():
             needle_tick_gap["clearance"],
             cap_glass_gap["clearance"],
             pin_rows["R"]["embed_past_rim"]))
-        f.write("- 090 笔记表壳最低点有误：笔记写“表壳最低点（局部 (0, -0.22, 0) 倾斜后）世界坐标 (0.000, -0.141, 0.031)，离地 0.031”——局部 (0, -0.22, 0) 不在表壳上，z=0 处表壳半径只有 0.20，r 0.22 的环在 z 0.008–0.026；真实最低点在 r 0.22、z 0.008 环的底部，z %.4f（设计 %.4f）。建议把 090 笔记该句更正为“表壳最低点 z %.4f，离地 %.4f”。\n" % (
-            lowest["case_min_z"], lowest["case_min_z_design"],
-            lowest["case_min_z"], lowest["case_min_z"]))
-        f.write("- 090 笔记表圈数字有误：笔记写“表圈下沿 0.026 压进表壳顶面（0.030）”——那是按局部 z 0.037 设计的；实测表圈中心在 %s，比设计中心 %s 偏了 %.4f，表圈轴向实际为 %.4f–%.4f（底比表壳顶面低 %.4f、顶比玻璃底面低 %.4f），表圈管离表壳轴线最远 %.4f、超出表壳边 %.4f。建议把 090 笔记该句更正为实测值，并修表圈摆放（见第 7 节第 3 项）。\n" % (
+        f.write("- 090 笔记表壳最低点（096 已更正）：旧笔记写“表壳最低点（局部 (0, -0.22, 0) 倾斜后）世界坐标 (0.000, -0.141, 0.031)，离地 0.031”——局部 (0, -0.22, 0) 不在表壳上，z=0 处表壳半径只有 0.20，r 0.22 的环在 z 0.008–0.026；现笔记按轮廓环解析写最低点在 r 0.22、z 0.008 环的底部，z %.4f（设计 %.4f），与实测一致。\n" % (
+            lowest["case_min_z"], lowest["case_min_z_design"]))
+        f.write("- 090 笔记表圈数字（096 已更正）：旧笔记写“表圈下沿 0.026 压进表壳顶面（0.030）”是按局部 z 0.037 设计的，但旧构建脚本的表圈中心实测偏了 0.0313，表圈顶实际比玻璃底面低 0.0112；现构建脚本把 (0, 0, 0.037) 烘进圆环顶点再倾斜，表圈中心实测 %s，与设计中心 %s 的位移为 %.4f，表圈轴向实际为 %.4f–%.4f（底比表壳顶面低 %.4f、顶比玻璃底面高 %.4f），表圈管离表壳轴线最远 %.4f、超出表壳边 %.4f，笔记数字与实测一致。\n" % (
             bezel_gap["center_measured"], bezel_gap["center_design"],
             bezel_gap["displacement_length"],
             bezel_gap["axial_min"], bezel_gap["axial_max"],
             -bezel_gap["bezel_bottom_vs_case_top"],
-            bezel_gap["bezel_top_vs_glass_bottom"],
+            -bezel_gap["bezel_top_vs_glass_bottom"],
             bezel_gap["radial_max_from_case_axis"],
             bezel_gap["overhang_beyond_case_rim"]))
-        f.write("- 090 笔记整体尺寸 0.506 × 0.313 × 0.401 m 与顶点实测 %.3f × %.3f × %.3f m 一致，无需更正（0.401 的高度由位移后的表圈顶端决定，修好表圈后高度会变回约 0.388）。\n\n" % (
+        f.write("- 090 笔记整体尺寸 0.506 × 0.315 × 0.391 m 与顶点实测 %.3f × %.3f × %.3f m 一致，无需更正（高度由表扣顶端决定 0.391，表圈顶 0.388；096 修好表圈后高度从 0.401 变回 0.391；深度 0.315 由表圈 y 向 -0.168 与表扣 +0.147 决定）。\n\n" % (
             overall["width"], overall["depth"], overall["height"]))
         f.write("## 7. 待修项\n\n")
         if defects:
