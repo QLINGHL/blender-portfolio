@@ -1,0 +1,2133 @@
+{
+  "asset": "090-lowpoly-compass",
+  "parts": 47,
+  "total_faces": 1582,
+  "total_verts": 1384,
+  "tris": 580,
+  "quads": 1002,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 112,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 112,
+  "boundary_edges": 0,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 0,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Bezel": 0.136,
+    "Cardinal_0": 0.662,
+    "Cardinal_1": 0.662,
+    "Cardinal_2": 0.662,
+    "Cardinal_3": 0.662,
+    "Case": 0.413,
+    "Clasp": 0.725,
+    "Crossbar": 0.177,
+    "Dial": 0.392,
+    "GlassCover": 0.392,
+    "Hinge": 0.698,
+    "NeedleNorth": 0.267,
+    "NeedleSouth": 0.267,
+    "PivotCap": 0.392,
+    "PivotPin": 0.706,
+    "SideKnob_L": 0.601,
+    "SideKnob_R": 0.601,
+    "SidePin_L": 0.747,
+    "SidePin_R": 0.747,
+    "StandBase": 0.407,
+    "StandStem": 0.761,
+    "Tick_00": 0.739,
+    "Tick_01": 0.739,
+    "Tick_02": 0.739,
+    "Tick_03": 0.739,
+    "Tick_04": 0.739,
+    "Tick_05": 0.739,
+    "Tick_06": 0.739,
+    "Tick_07": 0.739,
+    "Tick_08": 0.739,
+    "Tick_09": 0.739,
+    "Tick_10": 0.739,
+    "Tick_11": 0.739,
+    "Tick_12": 0.739,
+    "Tick_13": 0.739,
+    "Tick_14": 0.739,
+    "Tick_15": 0.739,
+    "Tick_16": 0.739,
+    "Tick_17": 0.739,
+    "Tick_18": 0.739,
+    "Tick_19": 0.739,
+    "Tick_20": 0.739,
+    "Tick_21": 0.739,
+    "Tick_22": 0.739,
+    "Tick_23": 0.739,
+    "YokeArm_L": 0.73,
+    "YokeArm_R": 0.73
+  },
+  "uv_islands": 279,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Bezel",
+  "empty_material_slots": 0,
+  "structure": {
+    "case_lathe": {
+      "range": [
+        -0.22,
+        0.22,
+        -0.161,
+        0.135,
+        0.037,
+        0.385
+      ],
+      "expected": [
+        -0.22,
+        0.22,
+        -0.161,
+        0.135,
+        0.037,
+        0.385
+      ],
+      "rings": [
+        {
+          "distance": 0.0,
+          "count": 48,
+          "center": [
+            0.0,
+            0.0,
+            0.2
+          ],
+          "radius": 0.2
+        },
+        {
+          "distance": 0.008,
+          "count": 48,
+          "center": [
+            -0.0,
+            -0.006,
+            0.205
+          ],
+          "radius": 0.22
+        },
+        {
+          "distance": 0.026,
+          "count": 48,
+          "center": [
+            0.0,
+            -0.02,
+            0.217
+          ],
+          "radius": 0.22
+        },
+        {
+          "distance": 0.03,
+          "count": 48,
+          "center": [
+            -0.0,
+            -0.023,
+            0.219
+          ],
+          "radius": 0.19
+        }
+      ],
+      "ring_distances": [
+        0.0,
+        0.008,
+        0.026,
+        0.03
+      ],
+      "ring_counts": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "ring_radii": [
+        0.2,
+        0.22,
+        0.22,
+        0.19
+      ],
+      "design_distances": [
+        0.0,
+        0.008,
+        0.026,
+        0.03
+      ],
+      "design_radii": [
+        0.2,
+        0.22,
+        0.22,
+        0.19
+      ],
+      "tri_axial_positions": [
+        0.0,
+        0.03
+      ],
+      "tri_count": 96,
+      "ok": true
+    },
+    "base_lathe": {
+      "range": [
+        -0.13,
+        0.13,
+        -0.13,
+        0.13,
+        0.0,
+        0.018
+      ],
+      "expected": [
+        -0.13,
+        0.13,
+        -0.13,
+        0.13,
+        0.0,
+        0.018
+      ],
+      "rings": [
+        {
+          "distance": 0.0,
+          "count": 32,
+          "center": [
+            -0.0,
+            0.0,
+            0.0
+          ],
+          "radius": 0.12
+        },
+        {
+          "distance": 0.006,
+          "count": 32,
+          "center": [
+            -0.0,
+            -0.0,
+            0.006
+          ],
+          "radius": 0.13
+        },
+        {
+          "distance": 0.014,
+          "count": 32,
+          "center": [
+            -0.0,
+            -0.0,
+            0.014
+          ],
+          "radius": 0.13
+        },
+        {
+          "distance": 0.018,
+          "count": 32,
+          "center": [
+            0.0,
+            0.0,
+            0.018
+          ],
+          "radius": 0.1
+        }
+      ],
+      "ring_distances": [
+        0.0,
+        0.006,
+        0.014,
+        0.018
+      ],
+      "ring_counts": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "ring_radii": [
+        0.12,
+        0.13,
+        0.13,
+        0.1
+      ],
+      "design_distances": [
+        0.0,
+        0.006,
+        0.014,
+        0.018
+      ],
+      "design_radii": [
+        0.12,
+        0.13,
+        0.13,
+        0.1
+      ],
+      "tri_axial_positions": [
+        0.0,
+        0.018
+      ],
+      "tri_count": 64,
+      "ok": true
+    },
+    "dial": {
+      "range": [
+        -0.185,
+        0.185,
+        -0.144,
+        0.096,
+        0.078,
+        0.363
+      ],
+      "expected": [
+        -0.185,
+        0.185,
+        -0.144,
+        0.096,
+        0.078,
+        0.363
+      ],
+      "rings": [
+        [
+          0.03,
+          32,
+          0.185
+        ],
+        [
+          0.033,
+          32,
+          0.185
+        ]
+      ],
+      "tri_axial_positions": [
+        0.03,
+        0.033
+      ],
+      "tri_count": 64,
+      "ok": true
+    },
+    "pin": {
+      "range": [
+        -0.01,
+        0.01,
+        -0.039,
+        -0.019,
+        0.214,
+        0.235
+      ],
+      "expected": [
+        -0.01,
+        0.01,
+        -0.039,
+        -0.019,
+        0.214,
+        0.235
+      ],
+      "rings": [
+        [
+          0.033,
+          16,
+          0.01
+        ],
+        [
+          0.043,
+          16,
+          0.01
+        ]
+      ],
+      "tri_axial_positions": [
+        0.033,
+        0.043
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "cap": {
+      "range": [
+        -0.007,
+        0.007,
+        -0.037,
+        -0.028,
+        0.222,
+        0.233
+      ],
+      "expected": [
+        -0.007,
+        0.007,
+        -0.037,
+        -0.028,
+        0.222,
+        0.233
+      ],
+      "rings": [
+        [
+          0.043,
+          16,
+          0.007
+        ],
+        [
+          0.0455,
+          16,
+          0.001
+        ]
+      ],
+      "tri_axial_positions": [
+        0.043,
+        0.0455
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "glass": {
+      "range": [
+        -0.195,
+        0.195,
+        -0.163,
+        0.09,
+        0.08,
+        0.381
+      ],
+      "expected": [
+        -0.195,
+        0.195,
+        -0.163,
+        0.09,
+        0.08,
+        0.381
+      ],
+      "rings": [
+        [
+          0.046,
+          32,
+          0.195
+        ],
+        [
+          0.049,
+          32,
+          0.195
+        ]
+      ],
+      "tri_axial_positions": [
+        0.046,
+        0.049
+      ],
+      "tri_count": 64,
+      "ok": true
+    },
+    "stem": {
+      "range": [
+        -0.018,
+        0.018,
+        -0.018,
+        0.018,
+        0.018,
+        0.15
+      ],
+      "expected": [
+        -0.018,
+        0.018,
+        -0.018,
+        0.018,
+        0.018,
+        0.15
+      ],
+      "rings": [
+        [
+          0.018,
+          16,
+          0.018
+        ],
+        [
+          0.15,
+          16,
+          0.018
+        ]
+      ],
+      "tri_axial_positions": [
+        0.018,
+        0.15
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "crossbar": {
+      "range": [
+        -0.225,
+        0.225,
+        -0.014,
+        0.014,
+        0.136,
+        0.164
+      ],
+      "expected": [
+        -0.225,
+        0.225,
+        -0.014,
+        0.014,
+        0.136,
+        0.164
+      ],
+      "rings": [
+        [
+          0.0,
+          16,
+          0.014
+        ],
+        [
+          0.45,
+          16,
+          0.014
+        ]
+      ],
+      "length": 0.45,
+      "tri_axial_positions": [
+        0.0,
+        0.45
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "arms": {
+      "L": {
+        "range": [
+          -0.236,
+          -0.214,
+          -0.011,
+          0.011,
+          0.15,
+          0.2
+        ],
+        "expected": [
+          -0.236,
+          -0.214,
+          -0.011,
+          0.011,
+          0.15,
+          0.2
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.011
+          ],
+          [
+            0.05,
+            12,
+            0.011
+          ]
+        ],
+        "length": 0.05,
+        "tri_axial_positions": [
+          0.0,
+          0.05
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.214,
+          0.236,
+          -0.011,
+          0.011,
+          0.15,
+          0.2
+        ],
+        "expected": [
+          0.214,
+          0.236,
+          -0.011,
+          0.011,
+          0.15,
+          0.2
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.011
+          ],
+          [
+            0.05,
+            12,
+            0.011
+          ]
+        ],
+        "length": 0.05,
+        "tri_axial_positions": [
+          0.0,
+          0.05
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "pins": {
+      "L": {
+        "range": [
+          -0.245,
+          -0.21,
+          -0.008,
+          0.008,
+          0.192,
+          0.208
+        ],
+        "expected": [
+          -0.245,
+          -0.21,
+          -0.008,
+          0.008,
+          0.192,
+          0.208
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.008
+          ],
+          [
+            0.035,
+            12,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "tri_axial_positions": [
+          0.0,
+          0.035
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.21,
+          0.245,
+          -0.008,
+          0.008,
+          0.192,
+          0.208
+        ],
+        "expected": [
+          0.21,
+          0.245,
+          -0.008,
+          0.008,
+          0.192,
+          0.208
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.008
+          ],
+          [
+            0.035,
+            12,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "tri_axial_positions": [
+          0.0,
+          0.035
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "knobs": {
+      "L": {
+        "range": [
+          -0.253,
+          -0.245,
+          -0.013,
+          0.013,
+          0.187,
+          0.213
+        ],
+        "expected": [
+          -0.253,
+          -0.245,
+          -0.013,
+          0.013,
+          0.187,
+          0.213
+        ],
+        "rings": [
+          [
+            0.0,
+            16,
+            0.013
+          ],
+          [
+            0.008,
+            16,
+            0.013
+          ]
+        ],
+        "length": 0.008,
+        "tri_axial_positions": [
+          0.0,
+          0.008
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.245,
+          0.253,
+          -0.013,
+          0.013,
+          0.187,
+          0.213
+        ],
+        "expected": [
+          0.245,
+          0.253,
+          -0.013,
+          0.013,
+          0.187,
+          0.213
+        ],
+        "rings": [
+          [
+            0.0,
+            16,
+            0.013
+          ],
+          [
+            0.008,
+            16,
+            0.013
+          ]
+        ],
+        "length": 0.008,
+        "tri_axial_positions": [
+          0.0,
+          0.008
+        ],
+        "tri_count": 32,
+        "ok": true
+      }
+    },
+    "bezel": {
+      "verts": 256,
+      "verts_design": 256,
+      "axial_min": -0.011,
+      "axial_max": 0.011,
+      "axial_design": [
+        -0.011,
+        0.011
+      ],
+      "radial_min": 0.189,
+      "radial_max": 0.211,
+      "radial_design": [
+        0.189,
+        0.211
+      ],
+      "ok": true
+    },
+    "bezel_gap": {
+      "center_measured": [
+        -0.0,
+        -0.0,
+        0.237
+      ],
+      "center_design": [
+        0.0,
+        -0.0283,
+        0.2238
+      ],
+      "displacement": [
+        -0.0,
+        0.0283,
+        0.0132
+      ],
+      "displacement_length": 0.0313,
+      "along_axis_shift": -0.0132,
+      "axial_station_measured": 0.0238,
+      "axial_station_design": 0.037,
+      "off_axis": 0.0283,
+      "off_axis_design": 0.0,
+      "axial_min": 0.0128,
+      "axial_max": 0.0348,
+      "axial_design": [
+        0.026,
+        0.048
+      ],
+      "radial_max_from_case_axis": 0.2393,
+      "radial_max_design": 0.211,
+      "overhang_beyond_case_rim": 0.0193,
+      "case_top_axial": 0.03,
+      "bezel_bottom_vs_case_top": -0.0172,
+      "bezel_top_vs_glass_bottom": 0.0112,
+      "ok": false
+    },
+    "tick_rows": {
+      "Tick_00": {
+        "center_local": [
+          0.165,
+          -0.0,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 360.0,
+        "angle_design": 0.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_01": {
+        "center_local": [
+          0.1594,
+          0.0427,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 15.0,
+        "angle_design": 15.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_02": {
+        "center_local": [
+          0.1429,
+          0.0825,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 30.0,
+        "angle_design": 30.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_03": {
+        "center_local": [
+          0.1167,
+          0.1167,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 45.0,
+        "angle_design": 45.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_04": {
+        "center_local": [
+          0.0825,
+          0.1429,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 60.0,
+        "angle_design": 60.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_05": {
+        "center_local": [
+          0.0427,
+          0.1594,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 75.0,
+        "angle_design": 75.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_06": {
+        "center_local": [
+          0.0,
+          0.165,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 90.0,
+        "angle_design": 90.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_07": {
+        "center_local": [
+          -0.0427,
+          0.1594,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 105.0,
+        "angle_design": 105.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_08": {
+        "center_local": [
+          -0.0825,
+          0.1429,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 120.0,
+        "angle_design": 120.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_09": {
+        "center_local": [
+          -0.1167,
+          0.1167,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 135.0,
+        "angle_design": 135.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_10": {
+        "center_local": [
+          -0.1429,
+          0.0825,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 150.0,
+        "angle_design": 150.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_11": {
+        "center_local": [
+          -0.1594,
+          0.0427,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 165.0,
+        "angle_design": 165.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_12": {
+        "center_local": [
+          -0.165,
+          -0.0,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 180.0,
+        "angle_design": 180.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_13": {
+        "center_local": [
+          -0.1594,
+          -0.0427,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 195.0,
+        "angle_design": 195.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_14": {
+        "center_local": [
+          -0.1429,
+          -0.0825,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 210.0,
+        "angle_design": 210.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_15": {
+        "center_local": [
+          -0.1167,
+          -0.1167,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 225.0,
+        "angle_design": 225.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_16": {
+        "center_local": [
+          -0.0825,
+          -0.1429,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 240.0,
+        "angle_design": 240.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_17": {
+        "center_local": [
+          -0.0427,
+          -0.1594,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 255.0,
+        "angle_design": 255.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_18": {
+        "center_local": [
+          0.0,
+          -0.165,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 270.0,
+        "angle_design": 270.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_19": {
+        "center_local": [
+          0.0427,
+          -0.1594,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 285.0,
+        "angle_design": 285.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_20": {
+        "center_local": [
+          0.0825,
+          -0.1429,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 300.0,
+        "angle_design": 300.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_21": {
+        "center_local": [
+          0.1167,
+          -0.1167,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 315.0,
+        "angle_design": 315.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_22": {
+        "center_local": [
+          0.1429,
+          -0.0825,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 330.0,
+        "angle_design": 330.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Tick_23": {
+        "center_local": [
+          0.1594,
+          -0.0427,
+          0.035
+        ],
+        "radius": 0.165,
+        "radius_design": 0.165,
+        "angle_deg": 345.0,
+        "angle_design": 345.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      }
+    },
+    "ticks_bbox": {
+      "Tick_00": {
+        "range": [
+          0.159,
+          0.171,
+          -0.03,
+          -0.024,
+          0.219,
+          0.226
+        ],
+        "expected": [
+          0.159,
+          0.171,
+          -0.03,
+          -0.024,
+          0.219,
+          0.226
+        ],
+        "ok": true
+      },
+      "Tick_01": {
+        "range": [
+          0.153,
+          0.166,
+          -0.003,
+          0.005,
+          0.251,
+          0.26
+        ],
+        "expected": [
+          0.153,
+          0.166,
+          -0.003,
+          0.005,
+          0.251,
+          0.26
+        ],
+        "ok": true
+      },
+      "Tick_02": {
+        "range": [
+          0.136,
+          0.149,
+          0.021,
+          0.031,
+          0.28,
+          0.291
+        ],
+        "expected": [
+          0.136,
+          0.149,
+          0.021,
+          0.031,
+          0.28,
+          0.291
+        ],
+        "ok": true
+      },
+      "Tick_03": {
+        "range": [
+          0.111,
+          0.123,
+          0.043,
+          0.054,
+          0.306,
+          0.318
+        ],
+        "expected": [
+          0.111,
+          0.123,
+          0.043,
+          0.054,
+          0.306,
+          0.318
+        ],
+        "ok": true
+      },
+      "Tick_04": {
+        "range": [
+          0.077,
+          0.088,
+          0.059,
+          0.071,
+          0.326,
+          0.338
+        ],
+        "expected": [
+          0.077,
+          0.088,
+          0.059,
+          0.071,
+          0.326,
+          0.338
+        ],
+        "ok": true
+      },
+      "Tick_05": {
+        "range": [
+          0.039,
+          0.047,
+          0.07,
+          0.081,
+          0.338,
+          0.351
+        ],
+        "expected": [
+          0.039,
+          0.047,
+          0.07,
+          0.081,
+          0.338,
+          0.351
+        ],
+        "ok": true
+      },
+      "Tick_06": {
+        "range": [
+          -0.002,
+          0.002,
+          0.074,
+          0.085,
+          0.343,
+          0.355
+        ],
+        "expected": [
+          -0.002,
+          0.002,
+          0.074,
+          0.085,
+          0.343,
+          0.355
+        ],
+        "ok": true
+      },
+      "Tick_07": {
+        "range": [
+          -0.047,
+          -0.039,
+          0.07,
+          0.081,
+          0.338,
+          0.351
+        ],
+        "expected": [
+          -0.047,
+          -0.039,
+          0.07,
+          0.081,
+          0.338,
+          0.351
+        ],
+        "ok": true
+      },
+      "Tick_08": {
+        "range": [
+          -0.088,
+          -0.077,
+          0.059,
+          0.071,
+          0.326,
+          0.338
+        ],
+        "expected": [
+          -0.088,
+          -0.077,
+          0.059,
+          0.071,
+          0.326,
+          0.338
+        ],
+        "ok": true
+      },
+      "Tick_09": {
+        "range": [
+          -0.123,
+          -0.111,
+          0.043,
+          0.054,
+          0.306,
+          0.318
+        ],
+        "expected": [
+          -0.123,
+          -0.111,
+          0.043,
+          0.054,
+          0.306,
+          0.318
+        ],
+        "ok": true
+      },
+      "Tick_10": {
+        "range": [
+          -0.149,
+          -0.136,
+          0.021,
+          0.031,
+          0.28,
+          0.291
+        ],
+        "expected": [
+          -0.149,
+          -0.136,
+          0.021,
+          0.031,
+          0.28,
+          0.291
+        ],
+        "ok": true
+      },
+      "Tick_11": {
+        "range": [
+          -0.166,
+          -0.153,
+          -0.003,
+          0.005,
+          0.251,
+          0.26
+        ],
+        "expected": [
+          -0.166,
+          -0.153,
+          -0.003,
+          0.005,
+          0.251,
+          0.26
+        ],
+        "ok": true
+      },
+      "Tick_12": {
+        "range": [
+          -0.171,
+          -0.159,
+          -0.03,
+          -0.024,
+          0.219,
+          0.226
+        ],
+        "expected": [
+          -0.171,
+          -0.159,
+          -0.03,
+          -0.024,
+          0.219,
+          0.226
+        ],
+        "ok": true
+      },
+      "Tick_13": {
+        "range": [
+          -0.166,
+          -0.153,
+          -0.058,
+          -0.05,
+          0.185,
+          0.194
+        ],
+        "expected": [
+          -0.166,
+          -0.153,
+          -0.058,
+          -0.05,
+          0.185,
+          0.194
+        ],
+        "ok": true
+      },
+      "Tick_14": {
+        "range": [
+          -0.149,
+          -0.136,
+          -0.085,
+          -0.075,
+          0.154,
+          0.165
+        ],
+        "expected": [
+          -0.149,
+          -0.136,
+          -0.085,
+          -0.075,
+          0.154,
+          0.165
+        ],
+        "ok": true
+      },
+      "Tick_15": {
+        "range": [
+          -0.123,
+          -0.111,
+          -0.107,
+          -0.096,
+          0.127,
+          0.139
+        ],
+        "expected": [
+          -0.123,
+          -0.111,
+          -0.107,
+          -0.096,
+          0.127,
+          0.139
+        ],
+        "ok": true
+      },
+      "Tick_16": {
+        "range": [
+          -0.088,
+          -0.077,
+          -0.124,
+          -0.113,
+          0.107,
+          0.119
+        ],
+        "expected": [
+          -0.088,
+          -0.077,
+          -0.124,
+          -0.113,
+          0.107,
+          0.119
+        ],
+        "ok": true
+      },
+      "Tick_17": {
+        "range": [
+          -0.047,
+          -0.039,
+          -0.135,
+          -0.124,
+          0.094,
+          0.107
+        ],
+        "expected": [
+          -0.047,
+          -0.039,
+          -0.135,
+          -0.124,
+          0.094,
+          0.107
+        ],
+        "ok": true
+      },
+      "Tick_18": {
+        "range": [
+          -0.002,
+          0.002,
+          -0.138,
+          -0.127,
+          0.09,
+          0.102
+        ],
+        "expected": [
+          -0.002,
+          0.002,
+          -0.138,
+          -0.127,
+          0.09,
+          0.102
+        ],
+        "ok": true
+      },
+      "Tick_19": {
+        "range": [
+          0.039,
+          0.047,
+          -0.135,
+          -0.124,
+          0.094,
+          0.107
+        ],
+        "expected": [
+          0.039,
+          0.047,
+          -0.135,
+          -0.124,
+          0.094,
+          0.107
+        ],
+        "ok": true
+      },
+      "Tick_20": {
+        "range": [
+          0.077,
+          0.088,
+          -0.124,
+          -0.113,
+          0.107,
+          0.119
+        ],
+        "expected": [
+          0.077,
+          0.088,
+          -0.124,
+          -0.113,
+          0.107,
+          0.119
+        ],
+        "ok": true
+      },
+      "Tick_21": {
+        "range": [
+          0.111,
+          0.123,
+          -0.107,
+          -0.096,
+          0.127,
+          0.139
+        ],
+        "expected": [
+          0.111,
+          0.123,
+          -0.107,
+          -0.096,
+          0.127,
+          0.139
+        ],
+        "ok": true
+      },
+      "Tick_22": {
+        "range": [
+          0.136,
+          0.149,
+          -0.085,
+          -0.075,
+          0.154,
+          0.165
+        ],
+        "expected": [
+          0.136,
+          0.149,
+          -0.085,
+          -0.075,
+          0.154,
+          0.165
+        ],
+        "ok": true
+      },
+      "Tick_23": {
+        "range": [
+          0.153,
+          0.166,
+          -0.058,
+          -0.05,
+          0.185,
+          0.194
+        ],
+        "expected": [
+          0.153,
+          0.166,
+          -0.058,
+          -0.05,
+          0.185,
+          0.194
+        ],
+        "ok": true
+      }
+    },
+    "card_rows": {
+      "Cardinal_0": {
+        "center_local": [
+          0.0,
+          0.125,
+          0.035
+        ],
+        "radius": 0.125,
+        "radius_design": 0.125,
+        "angle_deg": 90.0,
+        "angle_design": 90.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Cardinal_1": {
+        "center_local": [
+          0.125,
+          -0.0,
+          0.035
+        ],
+        "radius": 0.125,
+        "radius_design": 0.125,
+        "angle_deg": 360.0,
+        "angle_design": 0.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Cardinal_2": {
+        "center_local": [
+          -0.0,
+          -0.125,
+          0.035
+        ],
+        "radius": 0.125,
+        "radius_design": 0.125,
+        "angle_deg": 270.0,
+        "angle_design": 270.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      },
+      "Cardinal_3": {
+        "center_local": [
+          -0.125,
+          -0.0,
+          0.035
+        ],
+        "radius": 0.125,
+        "radius_design": 0.125,
+        "angle_deg": 180.0,
+        "angle_design": 180.0,
+        "angle_error_deg": 0.0,
+        "z_design": 0.035,
+        "ok": true
+      }
+    },
+    "card_bbox": {
+      "Cardinal_0": {
+        "range": [
+          -0.016,
+          0.016,
+          0.042,
+          0.065,
+          0.305,
+          0.331
+        ],
+        "expected": [
+          -0.016,
+          0.016,
+          0.042,
+          0.065,
+          0.305,
+          0.331
+        ],
+        "ok": true
+      },
+      "Cardinal_1": {
+        "range": [
+          0.109,
+          0.141,
+          -0.038,
+          -0.015,
+          0.209,
+          0.236
+        ],
+        "expected": [
+          0.109,
+          0.141,
+          -0.038,
+          -0.015,
+          0.209,
+          0.236
+        ],
+        "ok": true
+      },
+      "Cardinal_2": {
+        "range": [
+          -0.016,
+          0.016,
+          -0.119,
+          -0.096,
+          0.114,
+          0.14
+        ],
+        "expected": [
+          -0.016,
+          0.016,
+          -0.119,
+          -0.096,
+          0.114,
+          0.14
+        ],
+        "ok": true
+      },
+      "Cardinal_3": {
+        "range": [
+          -0.141,
+          -0.109,
+          -0.038,
+          -0.015,
+          0.209,
+          0.236
+        ],
+        "expected": [
+          -0.141,
+          -0.109,
+          -0.038,
+          -0.015,
+          0.209,
+          0.236
+        ],
+        "ok": true
+      }
+    },
+    "needle_gap": {
+      "north_tip_local": [
+        0.0634,
+        0.1359,
+        0.042
+      ],
+      "north_tip_radius": 0.15,
+      "north_tip_radius_design": 0.15,
+      "north_tip_angle_deg": 65.0,
+      "north_tip_angle_design": 65.0,
+      "south_tip_local": [
+        -0.0634,
+        -0.1359,
+        0.038
+      ],
+      "south_tip_radius": 0.15,
+      "south_tip_angle_deg": 245.0,
+      "south_tip_angle_design": 245.0,
+      "north_z": [
+        0.038,
+        0.042
+      ],
+      "south_z": [
+        0.038,
+        0.042
+      ],
+      "z_design": [
+        0.038,
+        0.042
+      ],
+      "ok": true
+    },
+    "needle_north_bbox": {
+      "range": [
+        -0.015,
+        0.063,
+        -0.037,
+        0.058,
+        0.219,
+        0.331
+      ],
+      "expected": [
+        -0.015,
+        0.063,
+        -0.037,
+        0.058,
+        0.219,
+        0.331
+      ],
+      "ok": true
+    },
+    "needle_south_bbox": {
+      "range": [
+        -0.063,
+        0.015,
+        -0.12,
+        -0.025,
+        0.12,
+        0.232
+      ],
+      "expected": [
+        -0.063,
+        0.015,
+        -0.12,
+        -0.025,
+        0.12,
+        0.232
+      ],
+      "ok": true
+    },
+    "hinge": {
+      "range": [
+        -0.035,
+        0.035,
+        -0.166,
+        -0.138,
+        0.024,
+        0.051
+      ],
+      "expected": [
+        -0.035,
+        0.035,
+        -0.166,
+        -0.138,
+        0.024,
+        0.051
+      ],
+      "ok": true
+    },
+    "clasp": {
+      "range": [
+        -0.025,
+        0.025,
+        0.12,
+        0.147,
+        0.365,
+        0.391
+      ],
+      "expected": [
+        -0.025,
+        0.025,
+        0.12,
+        0.147,
+        0.365,
+        0.391
+      ],
+      "ok": true
+    },
+    "needle_tick_gap": {
+      "needle_bottom_axial": 0.038,
+      "needle_bottom_design": 0.038,
+      "tick_top_axial": 0.037,
+      "tick_top_design": 0.037000000000000005,
+      "clearance": 0.001,
+      "clearance_design": 0.001,
+      "ok": true
+    },
+    "cap_glass_gap": {
+      "cap_top_axial": 0.0455,
+      "cap_top_design": 0.0455,
+      "glass_bottom_axial": 0.046,
+      "glass_bottom_design": 0.046,
+      "clearance": 0.0005,
+      "clearance_design": 0.0005,
+      "ok": true
+    },
+    "side_pins": {
+      "L": {
+        "x_range": [
+          -0.245,
+          -0.21
+        ],
+        "y_range": [
+          -0.008,
+          0.008
+        ],
+        "z_range": [
+          0.192,
+          0.208
+        ],
+        "x_design": [
+          -0.245,
+          -0.21
+        ],
+        "embed_past_rim": 0.025,
+        "embed_design": 0.025,
+        "ok": true
+      },
+      "R": {
+        "x_range": [
+          0.21,
+          0.245
+        ],
+        "y_range": [
+          -0.008,
+          0.008
+        ],
+        "z_range": [
+          0.192,
+          0.208
+        ],
+        "x_design": [
+          0.21,
+          0.245
+        ],
+        "embed_past_rim": 0.025,
+        "embed_design": 0.025,
+        "ok": true
+      }
+    },
+    "lowest_rim": {
+      "case_min_z": 0.037,
+      "case_min_z_design": 0.0366,
+      "case_min_z_note_claimed": 0.031,
+      "ok": true
+    },
+    "ground_contact": {
+      "checked": 47,
+      "below_ground": {},
+      "global_min_z": 0.0,
+      "stand_base_min_z": 0.0,
+      "case_min_z": 0.037,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.253,
+        0.253,
+        -0.166,
+        0.147,
+        0.0,
+        0.401
+      ],
+      "width": 0.506,
+      "depth": 0.313,
+      "height": 0.401,
+      "expected_size": [
+        0.506,
+        0.313,
+        0.401
+      ],
+      "note_size": [
+        0.506,
+        0.313,
+        0.401
+      ],
+      "ok": true
+    },
+    "lathe_winding_analytic": {
+      "Case": 0,
+      "StandBase": 0
+    },
+    "torus_winding": {
+      "Bezel": 0
+    },
+    "centroid_winding": {
+      "Dial": 0,
+      "Tick_00": 0,
+      "Tick_01": 0,
+      "Tick_02": 0,
+      "Tick_03": 0,
+      "Tick_04": 0,
+      "Tick_05": 0,
+      "Tick_06": 0,
+      "Tick_07": 0,
+      "Tick_08": 0,
+      "Tick_09": 0,
+      "Tick_10": 0,
+      "Tick_11": 0,
+      "Tick_12": 0,
+      "Tick_13": 0,
+      "Tick_14": 0,
+      "Tick_15": 0,
+      "Tick_16": 0,
+      "Tick_17": 0,
+      "Tick_18": 0,
+      "Tick_19": 0,
+      "Tick_20": 0,
+      "Tick_21": 0,
+      "Tick_22": 0,
+      "Tick_23": 0,
+      "Cardinal_0": 0,
+      "Cardinal_1": 0,
+      "Cardinal_2": 0,
+      "Cardinal_3": 0,
+      "NeedleNorth": 0,
+      "NeedleSouth": 0,
+      "PivotPin": 0,
+      "PivotCap": 0,
+      "GlassCover": 0,
+      "Hinge": 0,
+      "Clasp": 0,
+      "StandStem": 0,
+      "Crossbar": 0,
+      "YokeArm_L": 0,
+      "SidePin_L": 0,
+      "SideKnob_L": 0,
+      "YokeArm_R": 0,
+      "SidePin_R": 0,
+      "SideKnob_R": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": [
+      "Case bottom cap fan is fully degenerate: 48 of its 48 fan triangles have zero area (all three verts at the pivot point), and 48 duplicate verts sit at the pivot (profile point (0.0, 0.0) x 48 + cap centre); the cap fan adds nothing -- the k=0 side quads already close the bottom as a flat disc",
+      "StandBase cap fans are fully degenerate: 64 of its 64 fan triangles have zero area (bottom 32 + top 32, all three verts at the axis point), and 64 duplicate verts sit on the axis (profile points (0.0, 0.0) and (0.0, 0.018) x 32 each + 2 cap centres); both cap fans add nothing -- the k=0 and k=4 side quads already close the bottom and top as flat discs",
+      "Bezel is off-centre: its centre is at (-0.0, -0.0, 0.237), 0.0313 from the design centre (0.0, -0.0283, 0.2238) (0.0283 off the case axis, 0.0132 low along the axis); the tube reaches 0.2393 from the case axis, 0.0193 beyond the case rim (r 0.22), and its top (axial 0.0348) stays 0.0112 below the glass bottom (axial 0.0460), so the bezel no longer retains the glass cover; root cause: the 090 build script sets bezel.location=(0, 0, 0.037) after creating the torus at the origin and then tilt-bakes only the mesh vertices, so the location offset never went through the tilt"
+    ]
+  },
+  "structure_ok": false,
+  "materials": {
+    "rows": [
+      {
+        "name": "Case_Brass",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Dark_Brass",
+        "found": true,
+        "metallic": 0.7,
+        "roughness": 0.35,
+        "base_color": [
+          0.55,
+          0.4,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.4,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Dial_Ivory",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.7,
+        "base_color": [
+          0.92,
+          0.88,
+          0.75
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.92,
+          0.88,
+          0.75
+        ],
+        "ok": true
+      },
+      {
+        "name": "Tick_Ink",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.6,
+        "base_color": [
+          0.08,
+          0.08,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.08,
+          0.08,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Cardinal_Gold",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.3,
+        "base_color": [
+          0.9,
+          0.7,
+          0.2
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.9,
+          0.7,
+          0.2
+        ],
+        "ok": true
+      },
+      {
+        "name": "Needle_Red",
+        "found": true,
+        "metallic": 0.3,
+        "roughness": 0.4,
+        "base_color": [
+          0.75,
+          0.12,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.75,
+          0.12,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Needle_Dark",
+        "found": true,
+        "metallic": 0.3,
+        "roughness": 0.4,
+        "base_color": [
+          0.15,
+          0.18,
+          0.25
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.15,
+          0.18,
+          0.25
+        ],
+        "ok": true
+      },
+      {
+        "name": "Cover_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.15,
+        "base_color": [
+          0.75,
+          0.85,
+          0.9
+        ],
+        "alpha": 0.3,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.75,
+          0.85,
+          0.9
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": false
+}
