@@ -1,0 +1,2264 @@
+{
+  "asset": "097-lowpoly-potion-belt",
+  "parts": 34,
+  "total_faces": 1364,
+  "total_verts": 1200,
+  "tris": 464,
+  "quads": 900,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 0,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 0,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Belt": 0.223,
+    "BuckleBottom": 0.415,
+    "BuckleLeft": 0.612,
+    "BuckleRight": 0.612,
+    "BuckleTop": 0.415,
+    "Cork_Amber": 0.574,
+    "Cork_Blue": 0.574,
+    "Cork_Green": 0.574,
+    "Cork_Red": 0.574,
+    "Liquid_Amber": 0.616,
+    "Liquid_Blue": 0.616,
+    "Liquid_Green": 0.616,
+    "Liquid_Red": 0.616,
+    "PouchButton_L": 0.702,
+    "PouchButton_R": 0.702,
+    "PouchFlap_L": 0.615,
+    "PouchFlap_R": 0.615,
+    "PouchHanger_L": 0.626,
+    "PouchHanger_R": 0.626,
+    "Pouch_L": 0.628,
+    "Pouch_R": 0.628,
+    "StrapTip": 0.544,
+    "Strap_Amber": 0.612,
+    "Strap_Blue": 0.612,
+    "Strap_Green": 0.612,
+    "Strap_Red": 0.612,
+    "Stud_+25": 0.634,
+    "Stud_+55": 0.634,
+    "Stud_-25": 0.634,
+    "Stud_-55": 0.634,
+    "Vial_Amber": 0.57,
+    "Vial_Blue": 0.57,
+    "Vial_Green": 0.57,
+    "Vial_Red": 0.57
+  },
+  "uv_islands": 232,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Belt",
+  "empty_material_slots": 0,
+  "structure": {
+    "belt_sweep": {
+      "verts": 164,
+      "verts_design": 164,
+      "stations": 41,
+      "worst_station_error": 0.0,
+      "worst_station": null,
+      "range": [
+        -0.244,
+        0.244,
+        -0.035,
+        0.035,
+        0.0,
+        0.286
+      ],
+      "expected": [
+        -0.244,
+        0.244,
+        -0.035,
+        0.035,
+        0.0,
+        0.286
+      ],
+      "ok": true
+    },
+    "belt_winding": 0,
+    "vial_lathe": {
+      "Red": {
+        "range": [
+          -0.254,
+          -0.198,
+          0.041,
+          0.097,
+          0.1,
+          0.16
+        ],
+        "expected": [
+          -0.254,
+          -0.198,
+          0.041,
+          0.097,
+          0.1,
+          0.16
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.1
+            ],
+            "radius": 0.026
+          },
+          {
+            "distance": 0.004,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.104
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.038,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.138
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.046,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.146
+            ],
+            "radius": 0.02
+          },
+          {
+            "distance": 0.05,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.15
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.058,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.158
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.06,
+            "count": 16,
+            "center": [
+              -0.226,
+              0.069,
+              0.16
+            ],
+            "radius": 0.016
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "design_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "design_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.06
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "Green": {
+        "range": [
+          -0.198,
+          -0.142,
+          0.041,
+          0.097,
+          0.012,
+          0.072
+        ],
+        "expected": [
+          -0.198,
+          -0.142,
+          0.041,
+          0.097,
+          0.012,
+          0.072
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.012
+            ],
+            "radius": 0.026
+          },
+          {
+            "distance": 0.004,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.016
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.038,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.05
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.046,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.058
+            ],
+            "radius": 0.02
+          },
+          {
+            "distance": 0.05,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.062
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.058,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.07
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.06,
+            "count": 16,
+            "center": [
+              -0.17,
+              0.069,
+              0.072
+            ],
+            "radius": 0.016
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "design_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "design_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.06
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "Blue": {
+        "range": [
+          0.142,
+          0.198,
+          0.041,
+          0.097,
+          0.012,
+          0.072
+        ],
+        "expected": [
+          0.142,
+          0.198,
+          0.041,
+          0.097,
+          0.012,
+          0.072
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.012
+            ],
+            "radius": 0.026
+          },
+          {
+            "distance": 0.004,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.016
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.038,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.05
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.046,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.058
+            ],
+            "radius": 0.02
+          },
+          {
+            "distance": 0.05,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.062
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.058,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.07
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.06,
+            "count": 16,
+            "center": [
+              0.17,
+              0.069,
+              0.072
+            ],
+            "radius": 0.016
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "design_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "design_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.06
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "Amber": {
+        "range": [
+          0.198,
+          0.254,
+          0.041,
+          0.097,
+          0.1,
+          0.16
+        ],
+        "expected": [
+          0.198,
+          0.254,
+          0.041,
+          0.097,
+          0.1,
+          0.16
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.1
+            ],
+            "radius": 0.026
+          },
+          {
+            "distance": 0.004,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.104
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.038,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.138
+            ],
+            "radius": 0.028
+          },
+          {
+            "distance": 0.046,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.146
+            ],
+            "radius": 0.02
+          },
+          {
+            "distance": 0.05,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.15
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.058,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.158
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.06,
+            "count": 16,
+            "center": [
+              0.226,
+              0.069,
+              0.16
+            ],
+            "radius": 0.016
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "design_distances": [
+          0.0,
+          0.004,
+          0.038,
+          0.046,
+          0.05,
+          0.058,
+          0.06
+        ],
+        "design_radii": [
+          0.026,
+          0.028,
+          0.028,
+          0.02,
+          0.013,
+          0.013,
+          0.016
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.06
+        ],
+        "tri_count": 32,
+        "ok": true
+      }
+    },
+    "liquid_lathe": {
+      "Red": {
+        "range": [
+          -0.25,
+          -0.202,
+          0.045,
+          0.093,
+          0.102,
+          0.134
+        ],
+        "expected": [
+          -0.25,
+          -0.202,
+          0.045,
+          0.093,
+          0.102,
+          0.134
+        ],
+        "rings": [
+          {
+            "distance": 0.002,
+            "count": 12,
+            "center": [
+              -0.226,
+              0.069,
+              0.102
+            ],
+            "radius": 0.022
+          },
+          {
+            "distance": 0.006,
+            "count": 12,
+            "center": [
+              -0.226,
+              0.069,
+              0.106
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.03,
+            "count": 12,
+            "center": [
+              -0.226,
+              0.069,
+              0.13
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.034,
+            "count": 12,
+            "center": [
+              -0.226,
+              0.069,
+              0.134
+            ],
+            "radius": 0.02
+          }
+        ],
+        "ring_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "ring_counts": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "ring_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "design_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "design_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "tri_axial_positions": [
+          0.002,
+          0.034
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Green": {
+        "range": [
+          -0.194,
+          -0.146,
+          0.045,
+          0.093,
+          0.014,
+          0.046
+        ],
+        "expected": [
+          -0.194,
+          -0.146,
+          0.045,
+          0.093,
+          0.014,
+          0.046
+        ],
+        "rings": [
+          {
+            "distance": 0.002,
+            "count": 12,
+            "center": [
+              -0.17,
+              0.069,
+              0.014
+            ],
+            "radius": 0.022
+          },
+          {
+            "distance": 0.006,
+            "count": 12,
+            "center": [
+              -0.17,
+              0.069,
+              0.018
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.03,
+            "count": 12,
+            "center": [
+              -0.17,
+              0.069,
+              0.042
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.034,
+            "count": 12,
+            "center": [
+              -0.17,
+              0.069,
+              0.046
+            ],
+            "radius": 0.02
+          }
+        ],
+        "ring_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "ring_counts": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "ring_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "design_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "design_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "tri_axial_positions": [
+          0.002,
+          0.034
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Blue": {
+        "range": [
+          0.146,
+          0.194,
+          0.045,
+          0.093,
+          0.014,
+          0.046
+        ],
+        "expected": [
+          0.146,
+          0.194,
+          0.045,
+          0.093,
+          0.014,
+          0.046
+        ],
+        "rings": [
+          {
+            "distance": 0.002,
+            "count": 12,
+            "center": [
+              0.17,
+              0.069,
+              0.014
+            ],
+            "radius": 0.022
+          },
+          {
+            "distance": 0.006,
+            "count": 12,
+            "center": [
+              0.17,
+              0.069,
+              0.018
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.03,
+            "count": 12,
+            "center": [
+              0.17,
+              0.069,
+              0.042
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.034,
+            "count": 12,
+            "center": [
+              0.17,
+              0.069,
+              0.046
+            ],
+            "radius": 0.02
+          }
+        ],
+        "ring_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "ring_counts": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "ring_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "design_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "design_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "tri_axial_positions": [
+          0.002,
+          0.034
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Amber": {
+        "range": [
+          0.202,
+          0.25,
+          0.045,
+          0.093,
+          0.102,
+          0.134
+        ],
+        "expected": [
+          0.202,
+          0.25,
+          0.045,
+          0.093,
+          0.102,
+          0.134
+        ],
+        "rings": [
+          {
+            "distance": 0.002,
+            "count": 12,
+            "center": [
+              0.226,
+              0.069,
+              0.102
+            ],
+            "radius": 0.022
+          },
+          {
+            "distance": 0.006,
+            "count": 12,
+            "center": [
+              0.226,
+              0.069,
+              0.106
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.03,
+            "count": 12,
+            "center": [
+              0.226,
+              0.069,
+              0.13
+            ],
+            "radius": 0.024
+          },
+          {
+            "distance": 0.034,
+            "count": 12,
+            "center": [
+              0.226,
+              0.069,
+              0.134
+            ],
+            "radius": 0.02
+          }
+        ],
+        "ring_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "ring_counts": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "ring_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "design_distances": [
+          0.002,
+          0.006,
+          0.03,
+          0.034
+        ],
+        "design_radii": [
+          0.022,
+          0.024,
+          0.024,
+          0.02
+        ],
+        "tri_axial_positions": [
+          0.002,
+          0.034
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "cork_cyl": {
+      "Red": {
+        "range": [
+          -0.237,
+          -0.215,
+          0.058,
+          0.08,
+          0.158,
+          0.17
+        ],
+        "expected": [
+          -0.237,
+          -0.215,
+          0.058,
+          0.08,
+          0.158,
+          0.17
+        ],
+        "rings": [
+          [
+            0.1579,
+            12,
+            0.011
+          ],
+          [
+            0.1699,
+            12,
+            0.009
+          ]
+        ],
+        "tri_axial_positions": [
+          0.158,
+          0.17
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Green": {
+        "range": [
+          -0.181,
+          -0.159,
+          0.058,
+          0.08,
+          0.07,
+          0.082
+        ],
+        "expected": [
+          -0.181,
+          -0.159,
+          0.058,
+          0.08,
+          0.07,
+          0.082
+        ],
+        "rings": [
+          [
+            0.0703,
+            12,
+            0.011
+          ],
+          [
+            0.0823,
+            12,
+            0.009
+          ]
+        ],
+        "tri_axial_positions": [
+          0.07,
+          0.082
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Blue": {
+        "range": [
+          0.159,
+          0.181,
+          0.058,
+          0.08,
+          0.07,
+          0.082
+        ],
+        "expected": [
+          0.159,
+          0.181,
+          0.058,
+          0.08,
+          0.07,
+          0.082
+        ],
+        "rings": [
+          [
+            0.0703,
+            12,
+            0.011
+          ],
+          [
+            0.0823,
+            12,
+            0.009
+          ]
+        ],
+        "tri_axial_positions": [
+          0.07,
+          0.082
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Amber": {
+        "range": [
+          0.215,
+          0.237,
+          0.058,
+          0.08,
+          0.158,
+          0.17
+        ],
+        "expected": [
+          0.215,
+          0.237,
+          0.058,
+          0.08,
+          0.158,
+          0.17
+        ],
+        "rings": [
+          [
+            0.1579,
+            12,
+            0.011
+          ],
+          [
+            0.1699,
+            12,
+            0.009
+          ]
+        ],
+        "tri_axial_positions": [
+          0.158,
+          0.17
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "buckle": {
+      "BuckleTop": {
+        "range": [
+          0.273,
+          0.286,
+          -0.055,
+          0.055,
+          0.287,
+          0.299
+        ],
+        "expected": [
+          0.273,
+          0.286,
+          -0.055,
+          0.055,
+          0.287,
+          0.299
+        ],
+        "ok": true
+      },
+      "BuckleBottom": {
+        "range": [
+          0.186,
+          0.2,
+          -0.055,
+          0.055,
+          0.272,
+          0.284
+        ],
+        "expected": [
+          0.186,
+          0.2,
+          -0.055,
+          0.055,
+          0.272,
+          0.284
+        ],
+        "ok": true
+      },
+      "BuckleLeft": {
+        "range": [
+          0.198,
+          0.275,
+          0.043,
+          0.055,
+          0.274,
+          0.297
+        ],
+        "expected": [
+          0.198,
+          0.275,
+          0.043,
+          0.055,
+          0.274,
+          0.297
+        ],
+        "ok": true
+      },
+      "BuckleRight": {
+        "range": [
+          0.198,
+          0.275,
+          -0.055,
+          -0.043,
+          0.274,
+          0.297
+        ],
+        "expected": [
+          0.198,
+          0.275,
+          -0.055,
+          -0.043,
+          0.274,
+          0.297
+        ],
+        "ok": true
+      }
+    },
+    "strap_tip": {
+      "range": [
+        -0.24,
+        -0.223,
+        -0.035,
+        0.035,
+        0.283,
+        0.343
+      ],
+      "expected": [
+        -0.24,
+        -0.223,
+        -0.035,
+        0.035,
+        0.283,
+        0.343
+      ],
+      "ok": true
+    },
+    "strap_box": {
+      "Red": {
+        "range": [
+          -0.235,
+          -0.217,
+          0.034,
+          0.064,
+          0.149,
+          0.159
+        ],
+        "expected": [
+          -0.235,
+          -0.217,
+          0.035,
+          0.065,
+          0.149,
+          0.159
+        ],
+        "ok": true
+      },
+      "Green": {
+        "range": [
+          -0.179,
+          -0.161,
+          0.034,
+          0.064,
+          0.061,
+          0.071
+        ],
+        "expected": [
+          -0.179,
+          -0.161,
+          0.035,
+          0.065,
+          0.061,
+          0.071
+        ],
+        "ok": true
+      },
+      "Blue": {
+        "range": [
+          0.161,
+          0.179,
+          0.034,
+          0.064,
+          0.061,
+          0.071
+        ],
+        "expected": [
+          0.161,
+          0.179,
+          0.035,
+          0.065,
+          0.061,
+          0.071
+        ],
+        "ok": true
+      },
+      "Amber": {
+        "range": [
+          0.217,
+          0.235,
+          0.034,
+          0.064,
+          0.149,
+          0.159
+        ],
+        "expected": [
+          0.217,
+          0.235,
+          0.035,
+          0.065,
+          0.149,
+          0.159
+        ],
+        "ok": true
+      }
+    },
+    "pouch_box": {
+      "L": {
+        "range": [
+          -0.274,
+          -0.204,
+          0.035,
+          0.07,
+          0.17,
+          0.27
+        ],
+        "expected": [
+          -0.274,
+          -0.204,
+          0.035,
+          0.07,
+          0.17,
+          0.27
+        ],
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.204,
+          0.274,
+          0.035,
+          0.07,
+          0.17,
+          0.27
+        ],
+        "expected": [
+          0.204,
+          0.274,
+          0.035,
+          0.07,
+          0.17,
+          0.27
+        ],
+        "ok": true
+      }
+    },
+    "flap_box": {
+      "L": {
+        "range": [
+          -0.274,
+          -0.204,
+          0.07,
+          0.076,
+          0.225,
+          0.27
+        ],
+        "expected": [
+          -0.274,
+          -0.204,
+          0.07,
+          0.076,
+          0.225,
+          0.27
+        ],
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.204,
+          0.274,
+          0.07,
+          0.076,
+          0.225,
+          0.27
+        ],
+        "expected": [
+          0.204,
+          0.274,
+          0.07,
+          0.076,
+          0.225,
+          0.27
+        ],
+        "ok": true
+      }
+    },
+    "button_cyl": {
+      "L": {
+        "range": [
+          -0.246,
+          -0.232,
+          0.073,
+          0.079,
+          0.243,
+          0.257
+        ],
+        "expected": [
+          -0.246,
+          -0.232,
+          0.073,
+          0.079,
+          0.243,
+          0.257
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.007
+          ],
+          [
+            0.006,
+            12,
+            0.007
+          ]
+        ],
+        "length": 0.006,
+        "tri_axial_positions": [
+          0.0,
+          0.006
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.232,
+          0.246,
+          0.073,
+          0.079,
+          0.243,
+          0.257
+        ],
+        "expected": [
+          0.232,
+          0.246,
+          0.073,
+          0.079,
+          0.243,
+          0.257
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.007
+          ],
+          [
+            0.006,
+            12,
+            0.007
+          ]
+        ],
+        "length": 0.006,
+        "tri_axial_positions": [
+          0.0,
+          0.006
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "hanger_box": {
+      "L": {
+        "range": [
+          -0.264,
+          -0.214,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "expected": [
+          -0.264,
+          -0.214,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "ok": true
+      },
+      "R": {
+        "range": [
+          0.214,
+          0.264,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "expected": [
+          0.214,
+          0.264,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "ok": true
+      }
+    },
+    "stud_cyl": {
+      "-55.0": {
+        "range": [
+          -0.203,
+          -0.191,
+          0.035,
+          0.039,
+          0.1,
+          0.112
+        ],
+        "expected": [
+          -0.203,
+          -0.191,
+          0.035,
+          0.039,
+          0.1,
+          0.112
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.006
+          ],
+          [
+            0.004,
+            12,
+            0.006
+          ]
+        ],
+        "length": 0.004,
+        "tri_axial_positions": [
+          0.0,
+          0.004
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "-25.0": {
+        "range": [
+          -0.107,
+          -0.095,
+          0.035,
+          0.039,
+          0.02,
+          0.032
+        ],
+        "expected": [
+          -0.107,
+          -0.095,
+          0.035,
+          0.039,
+          0.02,
+          0.032
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.006
+          ],
+          [
+            0.004,
+            12,
+            0.006
+          ]
+        ],
+        "length": 0.004,
+        "tri_axial_positions": [
+          0.0,
+          0.004
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "25.0": {
+        "range": [
+          0.095,
+          0.107,
+          0.035,
+          0.039,
+          0.02,
+          0.032
+        ],
+        "expected": [
+          0.095,
+          0.107,
+          0.035,
+          0.039,
+          0.02,
+          0.032
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.006
+          ],
+          [
+            0.004,
+            12,
+            0.006
+          ]
+        ],
+        "length": 0.004,
+        "tri_axial_positions": [
+          0.0,
+          0.004
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "55.0": {
+        "range": [
+          0.191,
+          0.203,
+          0.035,
+          0.039,
+          0.1,
+          0.112
+        ],
+        "expected": [
+          0.191,
+          0.203,
+          0.035,
+          0.039,
+          0.1,
+          0.112
+        ],
+        "rings": [
+          [
+            0.0,
+            12,
+            0.006
+          ],
+          [
+            0.004,
+            12,
+            0.006
+          ]
+        ],
+        "length": 0.004,
+        "tri_axial_positions": [
+          0.0,
+          0.004
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "ground_contact": {
+      "checked": 34,
+      "below_ground": {},
+      "global_min_z": 0.0,
+      "belt_min_z": 0.0,
+      "belt_min_z_design": 0.0,
+      "min_vial_bottom_z": 0.012,
+      "ok": true
+    },
+    "vial_pouch": {
+      "Red": {
+        "cork_top_z": 0.1699,
+        "cork_top_design": 0.1699,
+        "body_top_z": 0.1599,
+        "body_top_design": 0.1599,
+        "pouch_bottom_z": 0.1699,
+        "pouch_bottom_design": 0.1699,
+        "cork_vs_pouch_delta": -0.0,
+        "cork_vs_pouch_design": 0.0,
+        "body_vs_pouch_gap": 0.01,
+        "body_vs_pouch_design": 0.01,
+        "ok": true
+      },
+      "Amber": {
+        "cork_top_z": 0.1699,
+        "cork_top_design": 0.1699,
+        "body_top_z": 0.1599,
+        "body_top_design": 0.1599,
+        "pouch_bottom_z": 0.1699,
+        "pouch_bottom_design": 0.1699,
+        "cork_vs_pouch_delta": -0.0,
+        "cork_vs_pouch_design": 0.0,
+        "body_vs_pouch_gap": 0.01,
+        "body_vs_pouch_design": 0.01,
+        "ok": true
+      }
+    },
+    "vial_belt": {
+      "Red": {
+        "vial_back_y": 0.041,
+        "belt_front_y": 0.035,
+        "gap": 0.006,
+        "gap_design": 0.006,
+        "ok": true
+      },
+      "Green": {
+        "vial_back_y": 0.041,
+        "belt_front_y": 0.035,
+        "gap": 0.006,
+        "gap_design": 0.006,
+        "ok": true
+      },
+      "Blue": {
+        "vial_back_y": 0.041,
+        "belt_front_y": 0.035,
+        "gap": 0.006,
+        "gap_design": 0.006,
+        "ok": true
+      },
+      "Amber": {
+        "vial_back_y": 0.041,
+        "belt_front_y": 0.035,
+        "gap": 0.006,
+        "gap_design": 0.006,
+        "ok": true
+      }
+    },
+    "strap_wedge": {
+      "Red": {
+        "strap_y_range": [
+          0.0345,
+          0.0645
+        ],
+        "strap_y_design": [
+          0.0345,
+          0.0645
+        ],
+        "neck_radius_at_strap_z": 0.013,
+        "neck_surface_y": 0.056,
+        "embed_into_neck": 0.0085,
+        "embed_note_claimed": 0.006,
+        "embed_into_belt": 0.0005,
+        "embed_into_belt_design": 0.0005,
+        "ok": true
+      },
+      "Green": {
+        "strap_y_range": [
+          0.0345,
+          0.0645
+        ],
+        "strap_y_design": [
+          0.0345,
+          0.0645
+        ],
+        "neck_radius_at_strap_z": 0.013,
+        "neck_surface_y": 0.056,
+        "embed_into_neck": 0.0085,
+        "embed_note_claimed": 0.006,
+        "embed_into_belt": 0.0005,
+        "embed_into_belt_design": 0.0005,
+        "ok": true
+      },
+      "Blue": {
+        "strap_y_range": [
+          0.0345,
+          0.0645
+        ],
+        "strap_y_design": [
+          0.0345,
+          0.0645
+        ],
+        "neck_radius_at_strap_z": 0.013,
+        "neck_surface_y": 0.056,
+        "embed_into_neck": 0.0085,
+        "embed_note_claimed": 0.006,
+        "embed_into_belt": 0.0005,
+        "embed_into_belt_design": 0.0005,
+        "ok": true
+      },
+      "Amber": {
+        "strap_y_range": [
+          0.0345,
+          0.0645
+        ],
+        "strap_y_design": [
+          0.0345,
+          0.0645
+        ],
+        "neck_radius_at_strap_z": 0.013,
+        "neck_surface_y": 0.056,
+        "embed_into_neck": 0.0085,
+        "embed_note_claimed": 0.006,
+        "embed_into_belt": 0.0005,
+        "embed_into_belt_design": 0.0005,
+        "ok": true
+      }
+    },
+    "pouch_contact": {
+      "L": {
+        "pouch_back_y": 0.035,
+        "belt_front_y": 0.035,
+        "pouch_back_gap": 0.0,
+        "flap_back_y": 0.07,
+        "pouch_front_y": 0.07,
+        "flap_back_gap": 0.0,
+        "button_y_range": [
+          0.073,
+          0.079
+        ],
+        "button_embed_into_flap": 0.003,
+        "button_proud_of_flap": 0.003,
+        "button_embed_design": 0.003,
+        "button_proud_design": 0.003,
+        "ok": true
+      },
+      "R": {
+        "pouch_back_y": 0.035,
+        "belt_front_y": 0.035,
+        "pouch_back_gap": 0.0,
+        "flap_back_y": 0.07,
+        "pouch_front_y": 0.07,
+        "flap_back_gap": 0.0,
+        "button_y_range": [
+          0.073,
+          0.079
+        ],
+        "button_embed_into_flap": 0.003,
+        "button_proud_of_flap": 0.003,
+        "button_embed_design": 0.003,
+        "button_proud_design": 0.003,
+        "ok": true
+      }
+    },
+    "hanger_gap": {
+      "L": {
+        "hanger_range": [
+          -0.264,
+          -0.214,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "hanger_range_design": [
+          -0.264,
+          -0.214,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "belt_station_corners_inside_hanger": true,
+        "pouch_top_z": 0.2699,
+        "hanger_bottom_z": 0.263,
+        "hanger_pouch_z_overlap": 0.0069,
+        "hanger_pouch_z_overlap_design": 0.007,
+        "ok": true
+      },
+      "R": {
+        "hanger_range": [
+          0.214,
+          0.264,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "hanger_range_design": [
+          0.214,
+          0.264,
+          -0.043,
+          0.043,
+          0.263,
+          0.275
+        ],
+        "belt_station_corners_inside_hanger": true,
+        "pouch_top_z": 0.2699,
+        "hanger_bottom_z": 0.263,
+        "hanger_pouch_z_overlap": 0.0069,
+        "hanger_pouch_z_overlap_design": 0.007,
+        "ok": true
+      }
+    },
+    "buckle_gap": {
+      "top_bar_inner_radial": 0.038,
+      "bottom_bar_inner_radial": -0.038,
+      "frame_inner_radial_design": 0.038,
+      "belt_outer_radial": 0.004,
+      "radial_clearance": 0.034,
+      "radial_clearance_design": 0.034,
+      "left_bar_inner_y": 0.043,
+      "right_bar_inner_y": -0.043,
+      "frame_inner_y_design": 0.043,
+      "belt_half_width": 0.035,
+      "y_clearance": 0.008,
+      "y_clearance_design": 0.008,
+      "frame_tangent_range": [
+        -0.005,
+        0.005
+      ],
+      "frame_tangent_design": [
+        -0.005,
+        0.005
+      ],
+      "frame_straddles_end_plane": true,
+      "ok": true
+    },
+    "tip_gap": {
+      "tip_tangent_range": [
+        -0.058,
+        0.002
+      ],
+      "tip_tangent_design": [
+        -0.058,
+        0.002
+      ],
+      "embed_into_belt_end": 0.002,
+      "embed_design": 0.002,
+      "tip_radial_half": 0.003,
+      "tip_radial_design": 0.003,
+      "belt_radial_half": 0.004,
+      "tip_y_half": 0.035,
+      "tip_y_design": 0.035,
+      "ok": true
+    },
+    "stud_gap": {
+      "-55.0": {
+        "stud_y_range": [
+          0.035,
+          0.039
+        ],
+        "base_gap_to_belt": 0.0,
+        "proud": 0.004,
+        "proud_design": 0.004,
+        "ok": true
+      },
+      "-25.0": {
+        "stud_y_range": [
+          0.035,
+          0.039
+        ],
+        "base_gap_to_belt": 0.0,
+        "proud": 0.004,
+        "proud_design": 0.004,
+        "ok": true
+      },
+      "25.0": {
+        "stud_y_range": [
+          0.035,
+          0.039
+        ],
+        "base_gap_to_belt": 0.0,
+        "proud": 0.004,
+        "proud_design": 0.004,
+        "ok": true
+      },
+      "55.0": {
+        "stud_y_range": [
+          0.035,
+          0.039
+        ],
+        "base_gap_to_belt": 0.0,
+        "proud": 0.004,
+        "proud_design": 0.004,
+        "ok": true
+      }
+    },
+    "overall": {
+      "bbox": [
+        -0.274,
+        0.286,
+        -0.055,
+        0.097,
+        0.0,
+        0.343
+      ],
+      "width": 0.56,
+      "depth": 0.152,
+      "height": 0.343,
+      "expected_size": [
+        0.561,
+        0.152,
+        0.343
+      ],
+      "note_size": [
+        0.561,
+        0.152,
+        0.343
+      ],
+      "ok": true
+    },
+    "lathe_winding_analytic": {
+      "Vial_Red": 0,
+      "Liquid_Red": 0,
+      "Vial_Green": 0,
+      "Liquid_Green": 0,
+      "Vial_Blue": 0,
+      "Liquid_Blue": 0,
+      "Vial_Amber": 0,
+      "Liquid_Amber": 0
+    },
+    "centroid_winding": {
+      "BuckleTop": 0,
+      "BuckleBottom": 0,
+      "BuckleLeft": 0,
+      "BuckleRight": 0,
+      "StrapTip": 0,
+      "Cork_Red": 0,
+      "Strap_Red": 0,
+      "Cork_Green": 0,
+      "Strap_Green": 0,
+      "Cork_Blue": 0,
+      "Strap_Blue": 0,
+      "Cork_Amber": 0,
+      "Strap_Amber": 0,
+      "Pouch_L": 0,
+      "PouchFlap_L": 0,
+      "PouchButton_L": 0,
+      "PouchHanger_L": 0,
+      "Pouch_R": 0,
+      "PouchFlap_R": 0,
+      "PouchButton_R": 0,
+      "PouchHanger_R": 0,
+      "Stud_-55": 0,
+      "Stud_-25": 0,
+      "Stud_+25": 0,
+      "Stud_+55": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": []
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Belt_Leather",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.45,
+          0.28,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.45,
+          0.28,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Pouch_Leather",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.3,
+          0.18,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.3,
+          0.18,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Buckle_Brass",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Cork",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.9,
+        "base_color": [
+          0.75,
+          0.6,
+          0.35
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.75,
+          0.6,
+          0.35
+        ],
+        "ok": true
+      },
+      {
+        "name": "Liquid_Red",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.3,
+        "base_color": [
+          0.75,
+          0.1,
+          0.08
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.75,
+          0.1,
+          0.08
+        ],
+        "ok": true
+      },
+      {
+        "name": "Liquid_Green",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.3,
+        "base_color": [
+          0.15,
+          0.55,
+          0.2
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.15,
+          0.55,
+          0.2
+        ],
+        "ok": true
+      },
+      {
+        "name": "Liquid_Blue",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.3,
+        "base_color": [
+          0.1,
+          0.25,
+          0.7
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.1,
+          0.25,
+          0.7
+        ],
+        "ok": true
+      },
+      {
+        "name": "Liquid_Amber",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.3,
+        "base_color": [
+          0.85,
+          0.55,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.55,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Vial_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.15,
+        "base_color": [
+          0.8,
+          0.88,
+          0.9
+        ],
+        "alpha": 0.45,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.8,
+          0.88,
+          0.9
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
