@@ -1,0 +1,698 @@
+{
+  "asset": "potion_belt_training_data",
+  "labels": [
+    "lowpoly_alchemist",
+    "lowpoly_potion_belt",
+    "lowpoly_quill_inkwell",
+    "lowpoly_worktable"
+  ],
+  "source_blends": [
+    "scenes/097-lowpoly-potion-belt.blend",
+    "scenes/092-lowpoly-quill-inkwell.blend",
+    "scenes/049-lowpoly-alchemist.blend"
+  ],
+  "layout": "Studio scene, no walls: the 097 potion belt stands on the worktable top, rotated 180 deg about Z so its decorated +Y face (vials, pouches, studs) points at the front camera, at (0.55, -0.10, 0.725), 0.560 x 0.152 x 0.343 m, arc rim on the table top, clear of the alchemist (x gap 0.02); the 092 quill & inkwell lies flat on the ground in front of the table at (0, -1.10), 0.423 x 0.290 x 0.084 m; the small wooden worktable stands at (0.55, -0.10), top surface z 0.725; the 049 alchemist stands behind the table at (0, 0.55) facing the front camera so the flask he holds in front of him stays visible. Ground plane + three-point studio lights. Views are front / front-right diagonal / right side / high from the left.",
+  "image": "renders/099-training-data-sample.png",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized 0-1 within each view's own 512x512 panel, origin top-left, y down; 'panel' gives the view's [x, y, w, h] in the 1024x1024 sheet, so a full-sheet coordinate is (panel_x + bbox_x*512)/1024",
+  "poly_counts": {
+    "groups": {
+      "alchemist": 1004,
+      "potion_belt": 1364,
+      "quill_inkwell": 818,
+      "worktable": 30
+    },
+    "per_object": {
+      "Shoe.001": 6,
+      "Shoe": 6,
+      "Shawl": 32,
+      "Robe": 48,
+      "PotionRedCork": 18,
+      "PotionRedBody": 24,
+      "PotionPurpleCork": 18,
+      "PotionPurpleBody": 24,
+      "PotionBlueCork": 18,
+      "PotionBlueBody": 24,
+      "Neck": 18,
+      "Leg.001": 36,
+      "Leg": 36,
+      "Head": 48,
+      "Hand.001": 24,
+      "Hand": 24,
+      "HairCap": 40,
+      "GoggleStrap": 64,
+      "GoggleRim.001": 48,
+      "GoggleRim": 48,
+      "GoggleLens.001": 24,
+      "GoggleLens": 24,
+      "FlaskLiquid": 32,
+      "FlaskCork": 18,
+      "Flask": 40,
+      "Eye.001": 18,
+      "Eye": 18,
+      "Cuff.001": 18,
+      "Cuff": 18,
+      "Collar.001": 24,
+      "Buckle": 6,
+      "Belt.001": 24,
+      "Beard": 40,
+      "Arm.001": 36,
+      "Arm": 36,
+      "ApronStrap.001": 6,
+      "ApronStrap": 6,
+      "ApronPocket": 6,
+      "Apron": 6,
+      "Vial_Red": 128,
+      "Vial_Green": 128,
+      "Vial_Blue": 128,
+      "Vial_Amber": 128,
+      "Stud_-55": 36,
+      "Stud_-25": 36,
+      "Stud_+55": 36,
+      "Stud_+25": 36,
+      "StrapTip": 6,
+      "Strap_Red": 6,
+      "Strap_Green": 6,
+      "Strap_Blue": 6,
+      "Strap_Amber": 6,
+      "PouchHanger_R": 6,
+      "PouchHanger_L": 6,
+      "PouchFlap_R": 6,
+      "PouchFlap_L": 6,
+      "PouchButton_R": 36,
+      "PouchButton_L": 36,
+      "Pouch_R": 6,
+      "Pouch_L": 6,
+      "Liquid_Red": 60,
+      "Liquid_Green": 60,
+      "Liquid_Blue": 60,
+      "Liquid_Amber": 60,
+      "Cork_Red": 36,
+      "Cork_Green": 36,
+      "Cork_Blue": 36,
+      "Cork_Amber": 36,
+      "BuckleTop": 6,
+      "BuckleRight": 6,
+      "BuckleLeft": 6,
+      "BuckleBottom": 6,
+      "Belt": 162,
+      "WaxSealTop": 48,
+      "WaxSeal": 72,
+      "QuillVane": 20,
+      "QuillShaft": 30,
+      "QuillNib": 24,
+      "Parchment": 6,
+      "Inkwell": 224,
+      "InkSurface": 72,
+      "InkStroke_2": 6,
+      "InkStroke_1": 6,
+      "InkStroke_0": 6,
+      "InkBlot": 48,
+      "Collar": 256,
+      "Table_Top": 6,
+      "TableLeg_0": 6,
+      "TableLeg_1": 6,
+      "TableLeg_2": 6,
+      "TableLeg_3": 6
+    }
+  },
+  "total_polys": 3216,
+  "scene_total_polys": 3217,
+  "views": [
+    {
+      "view": "front",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 11.0,
+      "panel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.4322,
+        0.3276,
+        0.6936,
+        0.7277
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4322,
+            0.3276,
+            0.5678,
+            0.6402
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5,
+              0.367
+            ],
+            "goggles_center": [
+              0.5,
+              0.3524
+            ],
+            "flask_center": [
+              0.5,
+              0.4607
+            ],
+            "flask_liquid_center": [
+              0.5,
+              0.47
+            ],
+            "belt_bottle_red_center": [
+              0.4533,
+              0.4942
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_potion_belt",
+          "bbox": [
+            0.5485,
+            0.4593,
+            0.655,
+            0.5243
+          ],
+          "keypoints": {
+            "belt_center": [
+              0.6016,
+              0.5024
+            ],
+            "buckle_center": [
+              0.5583,
+              0.4709
+            ],
+            "strap_tip_center": [
+              0.6453,
+              0.4659
+            ],
+            "vial_red_center": [
+              0.645,
+              0.5006
+            ],
+            "vial_amber_center": [
+              0.5607,
+              0.5006
+            ],
+            "pouch_L_center": [
+              0.6476,
+              0.4847
+            ],
+            "pouch_R_center": [
+              0.5581,
+              0.4847
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_quill_inkwell",
+          "bbox": [
+            0.4635,
+            0.6897,
+            0.5544,
+            0.7277
+          ],
+          "keypoints": {
+            "inkwell_center": [
+              0.4785,
+              0.713
+            ],
+            "ink_surface_center": [
+              0.4785,
+              0.7096
+            ],
+            "parchment_center": [
+              0.517,
+              0.7152
+            ],
+            "quill_nib_center": [
+              0.4977,
+              0.7183
+            ],
+            "quill_vane_center": [
+              0.5316,
+              0.6985
+            ],
+            "wax_seal_center": [
+              0.541,
+              0.717
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5175,
+            0.5117,
+            0.6936,
+            0.6662
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.6012,
+              0.5273
+            ],
+            "table_center": [
+              0.6003,
+              0.5772
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "diag",
+      "azimuth_deg": 47.3,
+      "elevation_deg": 20.6,
+      "panel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3783,
+        0.3349,
+        0.692,
+        0.6962
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5146,
+            0.3349,
+            0.6647,
+            0.6256
+          ],
+          "keypoints": {
+            "head_center": [
+              0.6067,
+              0.3718
+            ],
+            "goggles_center": [
+              0.5885,
+              0.3611
+            ],
+            "flask_center": [
+              0.5508,
+              0.4621
+            ],
+            "flask_liquid_center": [
+              0.5506,
+              0.4701
+            ],
+            "belt_bottle_red_center": [
+              0.5222,
+              0.4807
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_potion_belt",
+          "bbox": [
+            0.5543,
+            0.4794,
+            0.639,
+            0.5546
+          ],
+          "keypoints": {
+            "belt_center": [
+              0.5975,
+              0.5246
+            ],
+            "buckle_center": [
+              0.5684,
+              0.4858
+            ],
+            "strap_tip_center": [
+              0.6297,
+              0.5024
+            ],
+            "vial_red_center": [
+              0.6193,
+              0.5351
+            ],
+            "vial_amber_center": [
+              0.5609,
+              0.5133
+            ],
+            "pouch_L_center": [
+              0.6238,
+              0.5209
+            ],
+            "pouch_R_center": [
+              0.5615,
+              0.4985
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_quill_inkwell",
+          "bbox": [
+            0.3783,
+            0.6561,
+            0.4549,
+            0.6957
+          ],
+          "keypoints": {
+            "inkwell_center": [
+              0.3903,
+              0.6664
+            ],
+            "ink_surface_center": [
+              0.3902,
+              0.6638
+            ],
+            "parchment_center": [
+              0.4195,
+              0.6797
+            ],
+            "quill_nib_center": [
+              0.4025,
+              0.6761
+            ],
+            "quill_vane_center": [
+              0.4385,
+              0.6715
+            ],
+            "wax_seal_center": [
+              0.4276,
+              0.6884
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5053,
+            0.5095,
+            0.692,
+            0.6962
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5968,
+              0.5469
+            ],
+            "table_center": [
+              0.5953,
+              0.5911
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "azimuth_deg": 90.0,
+      "elevation_deg": 9.9,
+      "panel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3574,
+        0.3515,
+        0.727,
+        0.7085
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5539,
+            0.3515,
+            0.727,
+            0.6608
+          ],
+          "keypoints": {
+            "head_center": [
+              0.659,
+              0.3921
+            ],
+            "goggles_center": [
+              0.6297,
+              0.3752
+            ],
+            "flask_center": [
+              0.5732,
+              0.4761
+            ],
+            "flask_liquid_center": [
+              0.5731,
+              0.485
+            ],
+            "belt_bottle_red_center": [
+              0.5717,
+              0.5009
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_potion_belt",
+          "bbox": [
+            0.5279,
+            0.486,
+            0.5583,
+            0.5564
+          ],
+          "keypoints": {
+            "belt_center": [
+              0.5474,
+              0.5295
+            ],
+            "buckle_center": [
+              0.5458,
+              0.4899
+            ],
+            "strap_tip_center": [
+              0.5496,
+              0.4996
+            ],
+            "vial_red_center": [
+              0.5357,
+              0.5338
+            ],
+            "vial_amber_center": [
+              0.5331,
+              0.5171
+            ],
+            "pouch_L_center": [
+              0.5391,
+              0.5181
+            ],
+            "pouch_R_center": [
+              0.5361,
+              0.5017
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_quill_inkwell",
+          "bbox": [
+            0.3574,
+            0.6296,
+            0.403,
+            0.664
+          ],
+          "keypoints": {
+            "inkwell_center": [
+              0.3712,
+              0.6386
+            ],
+            "ink_surface_center": [
+              0.3711,
+              0.6359
+            ],
+            "parchment_center": [
+              0.3798,
+              0.6543
+            ],
+            "quill_nib_center": [
+              0.3726,
+              0.6485
+            ],
+            "quill_vane_center": [
+              0.3928,
+              0.6496
+            ],
+            "wax_seal_center": [
+              0.3721,
+              0.6596
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4898,
+            0.5333,
+            0.6123,
+            0.7085
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5472,
+              0.555
+            ],
+            "table_center": [
+              0.5468,
+              0.6062
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "high",
+      "azimuth_deg": 293.3,
+      "elevation_deg": 43.1,
+      "panel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3178,
+        0.3586,
+        0.6115,
+        0.6392
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.3178,
+            0.3586,
+            0.4647,
+            0.5913
+          ],
+          "keypoints": {
+            "head_center": [
+              0.3741,
+              0.3941
+            ],
+            "goggles_center": [
+              0.3959,
+              0.3887
+            ],
+            "flask_center": [
+              0.4427,
+              0.4681
+            ],
+            "flask_liquid_center": [
+              0.443,
+              0.4738
+            ],
+            "belt_bottle_red_center": [
+              0.4257,
+              0.5126
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_potion_belt",
+          "bbox": [
+            0.4744,
+            0.4036,
+            0.5232,
+            0.4786
+          ],
+          "keypoints": {
+            "belt_center": [
+              0.4983,
+              0.4485
+            ],
+            "buckle_center": [
+              0.4847,
+              0.4499
+            ],
+            "strap_tip_center": [
+              0.511,
+              0.408
+            ],
+            "vial_red_center": [
+              0.5193,
+              0.43
+            ],
+            "vial_amber_center": [
+              0.4945,
+              0.4678
+            ],
+            "pouch_L_center": [
+              0.5181,
+              0.4193
+            ],
+            "pouch_R_center": [
+              0.4915,
+              0.4594
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_quill_inkwell",
+          "bbox": [
+            0.5772,
+            0.5849,
+            0.6115,
+            0.6392
+          ],
+          "keypoints": {
+            "inkwell_center": [
+              0.5957,
+              0.6285
+            ],
+            "ink_surface_center": [
+              0.5958,
+              0.627
+            ],
+            "parchment_center": [
+              0.5946,
+              0.6113
+            ],
+            "quill_nib_center": [
+              0.5973,
+              0.6219
+            ],
+            "quill_vane_center": [
+              0.5874,
+              0.5963
+            ],
+            "wax_seal_center": [
+              0.6041,
+              0.6015
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4337,
+            0.4142,
+            0.5595,
+            0.5778
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.4983,
+              0.4631
+            ],
+            "table_center": [
+              0.4983,
+              0.4915
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
