@@ -1,16 +1,16 @@
 {
   "asset": "092-lowpoly-quill-inkwell",
   "parts": 13,
-  "total_faces": 850,
-  "total_verts": 769,
+  "total_faces": 818,
+  "total_verts": 737,
   "tris": 240,
-  "quads": 610,
+  "quads": 578,
   "ngons": 0,
   "ngons_ok": true,
-  "duplicate_verts": 32,
+  "duplicate_verts": 0,
   "loose_edges": 0,
   "nonmanifold_edges": 0,
-  "degenerate_faces": 32,
+  "degenerate_faces": 0,
   "boundary_edges": 32,
   "boundary_edges_ok": true,
   "open_boundary_edges": 32,
@@ -491,7 +491,7 @@
       ],
       "length": 0.3,
       "tri_axial_positions": [
-        0.0,
+        -0.0,
         0.3
       ],
       "tri_count": 20,
@@ -519,7 +519,7 @@
     "feather_tip": [
       0.2235,
       0.1943,
-      0.0726
+      0.0731
     ],
     "feather_tip_design": [
       0.224,
@@ -600,64 +600,64 @@
       "nib_tip_axis": [
         -0.02,
         -0.01,
-        0.005
+        0.0055
       ],
       "nib_tip_axis_design": [
         -0.02,
         -0.01,
-        0.005
+        0.0055
       ],
       "parchment_local": [
         -0.1121,
         -0.0321
       ],
       "inside_footprint": true,
-      "axis_above_parchment": 0.001,
-      "axis_above_design": 0.001,
-      "nib_min_z_inside_footprint": 0.0038,
-      "nib_lowest_vs_parchment": -0.0002,
-      "ok": false
+      "axis_above_parchment": 0.0015,
+      "axis_above_design": 0.0015,
+      "nib_min_z_inside_footprint": 0.0043,
+      "nib_lowest_vs_parchment": 0.0003,
+      "ok": true
     },
     "shaft_clearance": {
       "InkStroke_0": {
-        "min_clearance": 0.0342,
+        "min_clearance": 0.0346,
         "at_t": 0.344,
-        "axis_distance": 0.0384,
+        "axis_distance": 0.0387,
         "cone_radius_there": 0.0042,
         "ok": true
       },
       "InkStroke_1": {
-        "min_clearance": 0.019,
+        "min_clearance": 0.0194,
         "at_t": 0.248,
-        "axis_distance": 0.0232,
+        "axis_distance": 0.0236,
         "cone_radius_there": 0.0043,
         "ok": true
       },
       "InkStroke_2": {
-        "min_clearance": 0.0058,
+        "min_clearance": 0.006,
         "at_t": 0.018,
-        "axis_distance": 0.0102,
+        "axis_distance": 0.0105,
         "cone_radius_there": 0.0045,
         "ok": true
       },
       "InkBlot": {
-        "min_clearance": 0.0669,
+        "min_clearance": 0.0671,
         "at_t": 0.326,
-        "axis_distance": 0.0711,
+        "axis_distance": 0.0713,
         "cone_radius_there": 0.0042,
         "ok": true
       },
       "WaxSeal": {
-        "min_clearance": 0.097,
+        "min_clearance": 0.0972,
         "at_t": 0.518,
-        "axis_distance": 0.101,
+        "axis_distance": 0.1012,
         "cone_radius_there": 0.004,
         "ok": true
       },
       "WaxSealTop": {
-        "min_clearance": 0.108,
-        "at_t": 0.523,
-        "axis_distance": 0.112,
+        "min_clearance": 0.1081,
+        "at_t": 0.522,
+        "axis_distance": 0.1121,
         "cone_radius_there": 0.004,
         "ok": true
       }
@@ -671,23 +671,23 @@
         "ok": true
       },
       "InkStroke_1": {
-        "min_clearance": 0.0418,
+        "min_clearance": 0.0419,
         "at_t": 1.0,
-        "axis_distance": 0.0463,
+        "axis_distance": 0.0464,
         "cone_radius_there": 0.0045,
         "ok": true
       },
       "InkStroke_2": {
-        "min_clearance": 0.0057,
+        "min_clearance": 0.006,
         "at_t": 1.0,
-        "axis_distance": 0.0102,
+        "axis_distance": 0.0105,
         "cone_radius_there": 0.0045,
         "ok": true
       },
       "InkBlot": {
-        "min_clearance": 0.1092,
+        "min_clearance": 0.1093,
         "at_t": 1.0,
-        "axis_distance": 0.1137,
+        "axis_distance": 0.1138,
         "cone_radius_there": 0.0045,
         "ok": true
       },
@@ -707,9 +707,9 @@
       }
     },
     "vane_gap": {
-      "vane_min_z": 0.0248,
+      "vane_min_z": 0.0253,
       "paper_top_z": 0.0055,
-      "clearance": 0.0193,
+      "clearance": 0.0198,
       "ok": true
     },
     "junction": {
@@ -776,12 +776,9 @@
       "QuillVane": 0
     },
     "analytic_flipped_total": 0,
-    "defects": [
-      "Inkwell bottom cap fan is fully degenerate: 32 of its 32 fan triangles have zero area (all three verts at the origin), and 32 duplicate verts sit at the origin (profile point (0.0, 0.0) x 32 + cap centre); the cap fan adds nothing -- the k=0 side quads already close the bottom as a flat disc",
-      "Quill nib tip ring dips below the parchment top: nib axis point is 0.0010 above the paper (design 0.001) but the lowest nib vertex inside the parchment footprint is at z 0.0038, i.e. 0.0002 BELOW the paper top (z 0.004)"
-    ]
+    "defects": []
   },
-  "structure_ok": false,
+  "structure_ok": true,
   "materials": {
     "rows": [
       {
@@ -942,5 +939,5 @@
     "assignment_mismatches": [],
     "empty_material_slots": 0
   },
-  "overall_pass": false
+  "overall_pass": true
 }

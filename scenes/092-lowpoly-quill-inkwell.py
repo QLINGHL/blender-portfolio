@@ -264,7 +264,7 @@ def check_torus_winding(obj, major_r):
 # --- dimensions (metres) ---
 # Inkwell (world coords, centred at INK_POS).
 INK_POS = (-0.10, -0.02)
-INK_PROFILE = [(0.0, 0.0), (0.055, 0.0), (0.068, 0.008),
+INK_PROFILE = [(0.055, 0.0), (0.068, 0.008),
                (0.070, 0.020), (0.062, 0.045), (0.045, 0.060),
                (0.042, 0.075), (0.045, 0.082)]
 INK_SIDES = 32
@@ -295,7 +295,7 @@ SEAL_TOP_Z0, SEAL_TOP_Z1 = 0.008, 0.0095
 # Quill (local frame: +Y from nib tip to feather tip, origin at the
 # nib tip). Placement: tilt +12 deg about local X (feather end lifts),
 # then rotate -50 deg about Z, then translate to NIB_WORLD.
-NIB_WORLD = Vector((-0.02, -0.01, 0.005))
+NIB_WORLD = Vector((-0.02, -0.01, 0.0055))
 QUILL_RX_DEG = 12.0
 QUILL_RZ_DEG = -50.0
 SHAFT_Y0, SHAFT_Y1 = 0.02, 0.32
@@ -467,8 +467,8 @@ def main():
           "blot_top=%.4f seal_top=%.4f"
           % (PARCH_TOP, PARCH_TOP + 0.0015, PARCH_TOP + 0.0015,
              SEAL_Z1))
-    print("QUILL_GAP nib_tip=(%.3f, %.3f, %.3f) parchment_top=%.3f "
-          "tip_above=%.3f"
+    print("QUILL_GAP nib_tip=(%.3f, %.3f, %.4f) parchment_top=%.3f "
+          "tip_above=%.4f"
           % (NIB_WORLD.x, NIB_WORLD.y, NIB_WORLD.z, PARCH_TOP,
              NIB_WORLD.z - PARCH_TOP))
     feather_tip_local = Vector((0.0, 0.325, 0.0))
@@ -573,8 +573,8 @@ def main():
                    SHAFT_R0, SHAFT_R1, SHAFT_Y0, SHAFT_Y1,
                    len(VANE_POINTS)))
         f.write("- 羽毛笔摆放：局部先绕 X 轴 +%.0f°（羽梢抬起），再绕 Z 轴 "
-                "%.0f°，平移到笔尖 (%.2f, %.2f, %.3f)；笔尖高出纸面 "
-                "%.3f；羽梢世界坐标 (%.3f, %.3f, %.3f)\n"
+                "%.0f°，平移到笔尖 (%.2f, %.2f, %.4f)；笔尖高出纸面 "
+                "%.4f；羽梢世界坐标 (%.3f, %.3f, %.3f)\n"
                 % (QUILL_RX_DEG, QUILL_RZ_DEG, NIB_WORLD.x,
                    NIB_WORLD.y, NIB_WORLD.z, NIB_WORLD.z - PARCH_TOP,
                    feather_tip.x, feather_tip.y, feather_tip.z))
@@ -604,7 +604,7 @@ def main():
                 "楔入 %.4f\n"
                 % (COLLAR_MAJOR - COLLAR_MINOR, neck_r_collar, COLLAR_Z,
                    neck_r_collar - (COLLAR_MAJOR - COLLAR_MINOR)))
-        f.write("- 笔尖高出纸面 %.3f；羽梢 (%.3f, %.3f, %.3f)\n"
+        f.write("- 笔尖高出纸面 %.4f；羽梢 (%.3f, %.3f, %.3f)\n"
                 % (NIB_WORLD.z - PARCH_TOP, feather_tip.x,
                    feather_tip.y, feather_tip.z))
         f.write("- 墨迹顶 z %.4f、墨点顶 z %.4f、蜡封顶 z %.4f，"

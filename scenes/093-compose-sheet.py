@@ -123,7 +123,7 @@ def main():
     ov = st["overall"]
     footer2 = ("Ink surface clearance %.4f (note claimed 0.004)   |   "
                "Collar embeds %.4f   |   "
-               "Nib tip axis +%.4f, rim %.4f below paper" % (
+               "Nib tip axis +%.4f, rim %+.4f vs paper" % (
                    ig["clearance_at_disc_height"],
                    cg["collar_embed"],
                    nt["axis_above_parchment"],
@@ -140,8 +140,8 @@ def main():
     else:
         # Short form: the full defect sentences live in the checklist
         # section 7; the footer only has ~100 characters of room.
-        defect_txt = ("Inkwell cap fan degenerate (32 faces, 32 dup "
-                      "verts); nib rim -0.0002 below paper")
+        defect_txt = "; ".join(
+            s["structure"].get("defects", []))[:100] or "see checklist §7"
         footer3 = ("Materials: %d/%d node values match design (8 incl. glass Alpha 0.55)   |   "
                    "Overall %.3f x %.3f x %.3f m   |   "
                    "Defect: %s" % (

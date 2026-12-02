@@ -24,18 +24,19 @@ CHECKLIST = os.path.join(ROOT, "scenes", "093-asset-qa-checklist.md")
 # every mesh object in the 092 blend except the scene dressing ground
 EXCLUDE = {"Ground"}
 
-# design face counts from the 092 note:
-# total 850 faces, tris 240, quads 610, ngons 0
+# design face counts from the 092 note (094 fix: the profile's first
+# point (0.0, 0.0) was removed, so Inkwell goes 256 -> 224 faces):
+# total 818 faces, tris 240, quads 578, ngons 0
 EXPECTED_FACES = {
-    "Inkwell": 256, "InkSurface": 72, "Collar": 256,
+    "Inkwell": 224, "InkSurface": 72, "Collar": 256,
     "Parchment": 6,
     "InkStroke_0": 6, "InkStroke_1": 6, "InkStroke_2": 6,
     "InkBlot": 48, "WaxSeal": 72, "WaxSealTop": 48,
     "QuillNib": 24, "QuillShaft": 30, "QuillVane": 20,
 }
-EXPECTED_TOTAL_FACES = 850
+EXPECTED_TOTAL_FACES = 818
 EXPECTED_TRIS = 240
-EXPECTED_QUADS = 610
+EXPECTED_QUADS = 578
 
 # part -> design material (from the 092 build script)
 PART_MATERIAL = {
@@ -82,7 +83,7 @@ DESIGN_MATS = {
 
 # design geometry (copied from the 092 build script)
 INK_POS = (-0.10, -0.02)
-INK_PROFILE = [(0.0, 0.0), (0.055, 0.0), (0.068, 0.008),
+INK_PROFILE = [(0.055, 0.0), (0.068, 0.008),
                (0.070, 0.020), (0.062, 0.045), (0.045, 0.060),
                (0.042, 0.075), (0.045, 0.082)]
 INK_SIDES = 32
@@ -111,7 +112,7 @@ SEAL_TOP_R = 0.008
 SEAL_TOP_Z0, SEAL_TOP_Z1 = 0.008, 0.0095
 SEAL_TOP_SIDES = 16
 
-NIB_WORLD = Vector((-0.02, -0.01, 0.005))
+NIB_WORLD = Vector((-0.02, -0.01, 0.0055))
 QUILL_RX_DEG = 12.0
 QUILL_RZ_DEG = -50.0
 SHAFT_Y0, SHAFT_Y1 = 0.02, 0.32
@@ -375,9 +376,9 @@ def check_lathe(name, obj, profile, sides, origin, direction,
                 expected_tri_count, expected_tri_axial,
                 ring_profile=None):
     """Lathe check. `ring_profile` is the profile used for the ring
-    comparison (defaults to `profile`); for the inkwell the r=0
-    profile point produces no ring (all its verts sit on the axis),
-    so its rings are compared against profile[1:]."""
+    comparison (defaults to `profile`); before the 094 fix the
+    profile started at r=0, whose ring produced no verts, so the
+    rings were compared against profile[1:]."""
     rp = ring_profile if ring_profile is not None else profile
     rings = ring_analysis(obj, origin, direction, rho_min=0.0005)
     measured_pairs = sorted((x["distance"], x["radius"]) for x in rings)
@@ -722,13 +723,14 @@ def main():
     print("QA_FACE_MISMATCH:", face_mismatch)
     print("QA_MISSING:", missing, "QA_EXTRA:", extra)
 
-    # --- 4.1 inkwell lathe (profile starts at r=0, so the ring
-    # comparison uses profile[1:]; the bottom cap fan is 32 tris at
-    # axial 0.0; the top ring (r 0.045, z 0.082) is open by design) ---
+    # --- 4.1 inkwell lathe (094 fix: profile no longer starts at
+    # r=0, so all 7 profile points form rings; the bottom cap fan is
+    # 32 proper triangles at axial 0.0; the top ring (r 0.045,
+    # z 0.082) is open by design) ---
     ink_lathe = check_lathe(
         "Inkwell", by_name["Inkwell"], INK_PROFILE, INK_SIDES,
         (INK_POS[0], INK_POS[1], 0.0), (0, 0, 1), INK_SIDES, [0.0],
-        ring_profile=INK_PROFILE[1:])
+        ring_profile=INK_PROFILE)
     print("QA_LATHE Inkwell:", ink_lathe)
 
     # --- 4.2 ink surface disc + brass collar torus ---
@@ -867,12 +869,12 @@ def main():
     nib_tip_world = tuple(nib_p0)
     lx, ly = parch_from_world(nib_p0.x, nib_p0.y)
     nib_tip_gap = {"nib_tip_axis": tuple(round(v, 4) for v in nib_p0),
-                   "nib_tip_axis_design": (-0.02, -0.01, 0.005),
+                   "nib_tip_axis_design": (-0.02, -0.01, 0.0055),
                    "parchment_local": (round(lx, 4), round(ly, 4)),
                    "inside_footprint": bool(abs(lx) < PARCH_SIZE[0] / 2.0
                                             and abs(ly) < PARCH_SIZE[1] / 2.0),
                    "axis_above_parchment": round(nib_p0.z - PARCH_TOP, 4),
-                   "axis_above_design": 0.001}
+                   "axis_above_design": 0.0015}
     nib_inside_z = []
     for w in world_verts(by_name["QuillNib"]):
         qx, qy = parch_from_world(w.x, w.y)
@@ -884,7 +886,7 @@ def main():
         min(nib_inside_z) - PARCH_TOP, 4) if nib_inside_z else None
     nib_tip_gap["ok"] = bool(
         nib_tip_gap["inside_footprint"]
-        and abs(nib_tip_gap["axis_above_parchment"] - 0.001) < 0.001
+        and abs(nib_tip_gap["axis_above_parchment"] - 0.0015) < 0.001
         and (not nib_inside_z
              or min(nib_inside_z) >= PARCH_TOP - 0.0001))
     print("QA_GAP nib_tip:", nib_tip_gap)
@@ -1168,7 +1170,7 @@ def main():
             tot["verts"], tot["faces"], tot["tris"], tot["quads"], tot["ngons"],
             tot["duplicate_verts"], tot["loose_edges"], tot["boundary_edges"],
             tot["nonmanifold_edges"], tot["degenerate_faces"]))
-        f.write("- 面数与 092 设计表逐部件比对：%s（设计 850 面：三角 240、四边 610、N-gon 0；实测 %d 面：三角 %d、四边 %d、N-gon %d）\n" % (
+        f.write("- 面数与 092 设计表逐部件比对：%s（设计 818 面：三角 240、四边 578、N-gon 0；实测 %d 面：三角 %d、四边 %d、N-gon %d）\n" % (
             verdict(faces_ok), tot["faces"], tot["tris"], tot["quads"], tot["ngons"]))
         if face_mismatch:
             f.write("  - 面数不符：%s\n" % face_mismatch)
@@ -1217,13 +1219,13 @@ def main():
         f.write("## 4. 羽毛笔与墨水瓶结构（实测）\n\n")
         f.write("### 4.1 墨水瓶车削件\n\n")
         il = ink_lathe
-        f.write("- Inkwell：%d 环（每环 32 顶点），环轴向位置 %s，环半径 %s（设计 %s，r=0 断面无环）；底面扇形封口 32 个三角面（面中心轴向位置 0.000），顶环 z 0.082、r 0.045 开口；包围盒 x %.3f–%.3f、y %.3f–%.3f、z %.3f–%.3f（设计 %s）：%s\n" % (
+        f.write("- Inkwell：%d 环（每环 32 顶点），环轴向位置 %s，环半径 %s（设计 %s）；底面扇形封口 32 个三角面（面中心轴向位置 0.000），顶环 z 0.082、r 0.045 开口；包围盒 x %.3f–%.3f、y %.3f–%.3f、z %.3f–%.3f（设计 %s）：%s\n" % (
             len(il["rings"]), il["ring_distances"], il["ring_radii"],
             il["design_radii"],
             il["range"][0], il["range"][1], il["range"][2],
             il["range"][3], il["range"][4], il["range"][5],
             il["expected"], verdict(il["ok"])))
-        f.write("  （注：轮廓首点 (0.0, 0.0) 使 32 个环顶点与封口中心顶点全部重合在原点——见第 7 节第 1 项；底面本身由 k=0 段 32 个四边面拼成平面圆盘，几何上是闭合的。）\n")
+        f.write("  （注：094 修复已去掉轮廓首点 (0.0, 0.0)，底面封口扇形现为 proper 圆盘；原先 32 个退化面与 32 个重叠顶点已归零，底面由封口扇形闭合。）\n")
         f.write("\n### 4.2 墨水面与瓶口环\n\n")
         isf = ink_surf
         f.write("- InkSurface：两环（每环 24 顶点），轴向 %.4f/%.4f、半径 %.4f/%.4f（设计 z %.4f/%.4f、r %.3f）；上下封口各 24 个三角面；包围盒 x %.3f–%.3f、y %.3f–%.3f、z %.3f–%.3f（设计 %s）：%s\n" % (
@@ -1297,7 +1299,7 @@ def main():
             seal_top["expected"],
             verdict(seal_top["ok"] and contact_rows["WaxSealTop"]["ok"])))
         f.write("\n### 4.4 羽毛笔三件\n\n")
-        f.write("- QuillNib：锥体沿摆放轴，端点 %s→%s（设计笔尖 (-0.020, -0.010, 0.005)）；两环（每环 8 顶点），轴向 0.000/%.3f、半径 %.4f/%.4f（设计 y %.3f–%.3f、r %.4f→%.4f）；上下封口各 8 个三角面；包围盒（设计 %s）：%s\n" % (
+        f.write("- QuillNib：锥体沿摆放轴，端点 %s→%s（设计笔尖 (-0.020, -0.010, 0.0055)）；两环（每环 8 顶点），轴向 0.000/%.3f、半径 %.4f/%.4f（设计 y %.3f–%.3f、r %.4f→%.4f）；上下封口各 8 个三角面；包围盒（设计 %s）：%s\n" % (
             tuple(round(v, 3) for v in nib_p0),
             tuple(round(v, 3) for v in nib_p1),
             nib["length"], nib["rings"][0][2], nib["rings"][1][2],
@@ -1324,12 +1326,14 @@ def main():
             verdict(jc["ok"])))
         f.write("\n### 4.5 羽毛笔与纸面间隙\n\n")
         nt = nib_tip_gap
-        f.write("- 笔尖与纸面：笔尖轴点 (%.3f, %.3f, %.3f)，在纸面局部坐标 (%.3f, %.3f)（纸内）；轴点高出纸面 %.4f（设计 0.001）；但笔尖锥下缘最低点 z %.4f，比纸面低 %.4f（锥体下缘埋进纸面，见第 7 节第 2 项）：%s\n" % (
+        f.write("- 笔尖与纸面：笔尖轴点 (%.3f, %.3f, %.3f)，在纸面局部坐标 (%.3f, %.3f)（纸内）；轴点高出纸面 %.4f（设计 0.0015）；笔尖锥下缘最低点 z %.4f，与纸面差 %+.4f%s：%s\n" % (
             nt["nib_tip_axis"][0], nt["nib_tip_axis"][1],
             nt["nib_tip_axis"][2], nt["parchment_local"][0],
             nt["parchment_local"][1], nt["axis_above_parchment"],
             nt["nib_min_z_inside_footprint"],
             nt["nib_lowest_vs_parchment"],
+            "（锥体下缘埋进纸面，见第 7 节第 2 项）"
+            if not nt["ok"] else "",
             verdict(nt["ok"], "笔尖锥下缘埋进纸面" if not nt["ok"] else "")))
         for nm in ("InkStroke_0", "InkStroke_1", "InkStroke_2", "InkBlot",
                    "WaxSeal", "WaxSealTop"):
@@ -1379,7 +1383,7 @@ def main():
             mats["unused_design_mats"] if mats["unused_design_mats"] else "无",
             mats["empty_material_slots"]))
         f.write("## 6. 092 笔记复核\n\n")
-        f.write("- 092 笔记间隙数字复核：瓶口环楔入 0.0053（实测 %.4f）、笔尖轴点高出纸面 0.001（实测 %.4f）、羽梢 (0.224, 0.194, 0.073)（实测 (%.3f, %.3f, %.3f)）、墨迹/墨点顶 z 0.0055、蜡封顶 z 0.0080——除墨水面间隙外全部准确，见第 4 节。\n" % (
+        f.write("- 092 笔记间隙数字复核：瓶口环楔入 0.0053（实测 %.4f）、笔尖轴点高出纸面 0.0015（实测 %.4f）、羽梢 (0.224, 0.194, 0.073)（实测 (%.3f, %.3f, %.3f)）、墨迹/墨点顶 z 0.0055、蜡封顶 z 0.0080——除墨水面间隙外全部准确，见第 4 节。\n" % (
             collar_gap["collar_embed"],
             nib_tip_gap["axis_above_parchment"],
             feather_tip.x, feather_tip.y, feather_tip.z))
