@@ -1,0 +1,574 @@
+{
+  "asset": "103-lowpoly-magnifier",
+  "parts": 6,
+  "total_faces": 736,
+  "total_verts": 676,
+  "tris": 140,
+  "quads": 596,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 0,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 0,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "EndKnob": 0.455,
+    "Ferrule": 0.482,
+    "Handle": 0.475,
+    "Lens": 0.389,
+    "PivotPin": 0.671,
+    "Rim": 0.191
+  },
+  "uv_islands": 36,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "EndKnob",
+  "empty_material_slots": 0,
+  "structure": {
+    "lens": {
+      "range": [
+        -0.09,
+        0.09,
+        -0.09,
+        0.09,
+        -0.014,
+        0.014
+      ],
+      "expected": [
+        -0.09,
+        0.09,
+        -0.09,
+        0.09,
+        -0.014,
+        0.014
+      ],
+      "rings": [
+        {
+          "distance": -0.0139,
+          "count": 24,
+          "center": [
+            0.0,
+            0.0,
+            -0.014
+          ],
+          "radius": 0.0233
+        },
+        {
+          "distance": -0.0125,
+          "count": 24,
+          "center": [
+            -0.0,
+            -0.0,
+            -0.012
+          ],
+          "radius": 0.045
+        },
+        {
+          "distance": -0.0102,
+          "count": 24,
+          "center": [
+            0.0,
+            0.0,
+            -0.01
+          ],
+          "radius": 0.0636
+        },
+        {
+          "distance": -0.0072,
+          "count": 24,
+          "center": [
+            0.0,
+            -0.0,
+            -0.007
+          ],
+          "radius": 0.0779
+        },
+        {
+          "distance": -0.0037,
+          "count": 24,
+          "center": [
+            -0.0,
+            -0.0,
+            -0.004
+          ],
+          "radius": 0.0869
+        },
+        {
+          "distance": 0.0,
+          "count": 24,
+          "center": [
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          "radius": 0.09
+        },
+        {
+          "distance": 0.0037,
+          "count": 24,
+          "center": [
+            -0.0,
+            -0.0,
+            0.004
+          ],
+          "radius": 0.0869
+        },
+        {
+          "distance": 0.0072,
+          "count": 24,
+          "center": [
+            0.0,
+            -0.0,
+            0.007
+          ],
+          "radius": 0.0779
+        },
+        {
+          "distance": 0.0102,
+          "count": 24,
+          "center": [
+            0.0,
+            0.0,
+            0.01
+          ],
+          "radius": 0.0636
+        },
+        {
+          "distance": 0.0125,
+          "count": 24,
+          "center": [
+            -0.0,
+            -0.0,
+            0.012
+          ],
+          "radius": 0.045
+        },
+        {
+          "distance": 0.0139,
+          "count": 24,
+          "center": [
+            0.0,
+            0.0,
+            0.014
+          ],
+          "radius": 0.0233
+        }
+      ],
+      "ring_distances": [
+        -0.0139,
+        -0.0125,
+        -0.0102,
+        -0.0072,
+        -0.0037,
+        0.0,
+        0.0037,
+        0.0072,
+        0.0102,
+        0.0125,
+        0.0139
+      ],
+      "ring_radii": [
+        0.0233,
+        0.045,
+        0.0636,
+        0.0779,
+        0.0869,
+        0.09,
+        0.0869,
+        0.0779,
+        0.0636,
+        0.045,
+        0.0233
+      ],
+      "design_distances": [
+        -0.0139,
+        -0.0125,
+        -0.0102,
+        -0.0072,
+        -0.0037,
+        0.0,
+        0.0037,
+        0.0072,
+        0.0102,
+        0.0125,
+        0.0139
+      ],
+      "design_radii": [
+        0.0233,
+        0.045,
+        0.0636,
+        0.0779,
+        0.0869,
+        0.09,
+        0.0869,
+        0.0779,
+        0.0636,
+        0.045,
+        0.0233
+      ],
+      "tri_axial_positions": [
+        -0.014,
+        0.014
+      ],
+      "tri_axial_design": [
+        -0.014,
+        0.014
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "rim_torus": {
+      "verts": 320,
+      "verts_design": 320,
+      "axial_min": -0.0076,
+      "axial_max": 0.0076,
+      "axial_design": [
+        -0.008,
+        0.008
+      ],
+      "radial_min": 0.084,
+      "radial_max": 0.1,
+      "radial_design": [
+        0.084,
+        0.1
+      ],
+      "ok": true
+    },
+    "handle_cyl": {
+      "range": [
+        -0.016,
+        0.016,
+        -0.27,
+        -0.098,
+        -0.016,
+        0.016
+      ],
+      "expected": [
+        -0.016,
+        0.016,
+        -0.27,
+        -0.098,
+        -0.016,
+        0.016
+      ],
+      "rings": [
+        [
+          -0.0,
+          12,
+          0.011
+        ],
+        [
+          0.172,
+          12,
+          0.016
+        ]
+      ],
+      "length": 0.172,
+      "tri_axial_positions": [
+        0.0,
+        0.172
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "ferrule_cyl": {
+      "range": [
+        -0.016,
+        0.016,
+        -0.13,
+        -0.098,
+        -0.016,
+        0.016
+      ],
+      "expected": [
+        -0.016,
+        0.016,
+        -0.13,
+        -0.098,
+        -0.016,
+        0.016
+      ],
+      "rings": [
+        [
+          -0.0,
+          12,
+          0.016
+        ],
+        [
+          0.032,
+          12,
+          0.016
+        ]
+      ],
+      "length": 0.032,
+      "tri_axial_positions": [
+        0.0,
+        0.032
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "pin_cyl": {
+      "range": [
+        -0.01,
+        0.01,
+        -0.102,
+        -0.082,
+        -0.015,
+        0.015
+      ],
+      "expected": [
+        -0.01,
+        0.01,
+        -0.102,
+        -0.082,
+        -0.015,
+        0.015
+      ],
+      "rings": [
+        [
+          -0.015,
+          12,
+          0.01
+        ],
+        [
+          0.015,
+          12,
+          0.01
+        ]
+      ],
+      "tri_axial_positions": [
+        -0.015,
+        0.015
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "knob": {
+      "verts": 12,
+      "faces": 20,
+      "tris": 20,
+      "centre": [
+        0.0,
+        -0.276,
+        -0.0
+      ],
+      "centre_design": [
+        0.0,
+        -0.276,
+        0.0
+      ],
+      "max_radius": 0.018,
+      "min_radius": 0.018,
+      "radius_design": 0.018,
+      "ok": true
+    },
+    "lens_gap": {
+      "lens_max_r": 0.09,
+      "lens_r_design": 0.09,
+      "rim_inner_r": 0.084,
+      "rim_inner_design": 0.084,
+      "rim_outer_r": 0.1,
+      "rim_outer_design": 0.1,
+      "embed": 0.006,
+      "embed_design": 0.006,
+      "lens_equator_z": 0.0,
+      "rim_tube_z_range": [
+        -0.0076,
+        0.0076
+      ],
+      "ok": true
+    },
+    "handle_gap": {
+      "top_centre_dist_to_centreline": 0.006,
+      "tube_radius": 0.008,
+      "top_centre_inside_tube": true,
+      "top_ring_verts": 12,
+      "top_ring_max_dist_to_centreline": 0.0125,
+      "top_ring_protrusion_beyond_tube": 0.0045,
+      "ok": true
+    },
+    "ferrule_gap": {
+      "ferrule_r": 0.016,
+      "handle_r_at_top": 0.011,
+      "handle_r_at_bottom": 0.0119,
+      "protrusion_top": 0.005,
+      "protrusion_bottom": 0.0041,
+      "protrusion_design": [
+        0.005,
+        0.004
+      ],
+      "ok": true
+    },
+    "pin_gap": {
+      "pin_z_range": [
+        -0.015,
+        0.015
+      ],
+      "pin_half_length_design": 0.015,
+      "rim_tube_z_range": [
+        -0.0076,
+        0.0076
+      ],
+      "rim_tube_z_design": [
+        -0.008,
+        0.008
+      ],
+      "protrusion_each_side_vertex": 0.0074,
+      "protrusion_each_side_design": 0.007,
+      "pin_r": 0.01,
+      "pin_r_vs_tube_r": 0.002,
+      "ok": true
+    },
+    "knob_gap": {
+      "knob_top_vertex_y": -0.2607,
+      "handle_bottom_y": -0.27,
+      "overlap_vertex_measured": 0.0093,
+      "overlap_design_radius": 0.012,
+      "knob_centre_y": -0.276,
+      "knob_on_handle_axis": true,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.1,
+        0.1,
+        -0.291,
+        0.1,
+        -0.018,
+        0.018
+      ],
+      "width": 0.2,
+      "depth": 0.391,
+      "height": 0.036,
+      "expected_size": [
+        0.2,
+        0.391,
+        0.036
+      ],
+      "note_size": [
+        0.2,
+        0.391,
+        0.036
+      ],
+      "ok": true
+    },
+    "ground_note": {
+      "z_min": -0.018,
+      "z_max": 0.018,
+      "centred_on_plane": true,
+      "note": "display piece, ground is a backdrop",
+      "ok": true
+    },
+    "torus_winding": {
+      "Rim": 0
+    },
+    "centroid_winding": {
+      "Lens": 0,
+      "Handle": 0,
+      "Ferrule": 0,
+      "PivotPin": 0,
+      "EndKnob": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": []
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Magnifier_Brass",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Magnifier_BrassDark",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.45,
+        "base_color": [
+          0.55,
+          0.38,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.38,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Magnifier_Wood",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.75,
+        "base_color": [
+          0.45,
+          0.28,
+          0.14
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.45,
+          0.28,
+          0.14
+        ],
+        "ok": true
+      },
+      {
+        "name": "Magnifier_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.12,
+        "base_color": [
+          0.75,
+          0.88,
+          0.95
+        ],
+        "alpha": 0.35,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.75,
+          0.88,
+          0.95
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
