@@ -1,0 +1,668 @@
+{
+  "asset": "magnifier_training_data",
+  "labels": [
+    "lowpoly_alchemist",
+    "lowpoly_magnifier",
+    "lowpoly_incense_burner",
+    "lowpoly_worktable"
+  ],
+  "source_blends": [
+    "scenes/103-lowpoly-magnifier.blend",
+    "scenes/100-lowpoly-incense-burner.blend",
+    "scenes/049-lowpoly-alchemist.blend"
+  ],
+  "layout": "Studio scene, no walls: the 103 magnifier lies flat face-up on the worktable top at (0.55, -0.10, 0.740), 0.200 x 0.391 x 0.036 m, handle toward the front camera, clear of the alchemist (x gap 0.050); the 100 incense burner stands on the ground to the left of the table at (-0.90, 0.20), 0.288 x 0.288 x 0.416 m, clear of the table (x gap 0.856) and of the alchemist (x gap 0.356); the small wooden worktable stands at (0.55, -0.10), top surface z 0.725; the 049 alchemist stands behind the table at (0, 0.55) facing the front camera so the flask he holds in front of him stays visible. Ground plane + three-point studio lights. Views are front / front-right diagonal / right side / high from the left. The 103 source passed 104 QA with no defects; the 100 source passed 101 QA with no defects.",
+  "image": "renders/105-training-data-sample.png",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized 0-1 within each view's own 512x512 panel, origin top-left, y down; 'panel' gives the view's [x, y, w, h] in the 1024x1024 sheet, so a full-sheet coordinate is (panel_x + bbox_x*512)/1024",
+  "poly_counts": {
+    "groups": {
+      "alchemist": 1004,
+      "magnifier": 736,
+      "incense_burner": 1436,
+      "worktable": 30
+    },
+    "per_object": {
+      "Shoe.001": 6,
+      "Shoe": 6,
+      "Shawl": 32,
+      "Robe": 48,
+      "PotionRedCork": 18,
+      "PotionRedBody": 24,
+      "PotionPurpleCork": 18,
+      "PotionPurpleBody": 24,
+      "PotionBlueCork": 18,
+      "PotionBlueBody": 24,
+      "Neck": 18,
+      "Leg.001": 36,
+      "Leg": 36,
+      "Head": 48,
+      "Hand.001": 24,
+      "Hand": 24,
+      "HairCap": 40,
+      "GoggleStrap": 64,
+      "GoggleRim.001": 48,
+      "GoggleRim": 48,
+      "GoggleLens.001": 24,
+      "GoggleLens": 24,
+      "FlaskLiquid": 32,
+      "FlaskCork": 18,
+      "Flask": 40,
+      "Eye.001": 18,
+      "Eye": 18,
+      "Cuff.001": 18,
+      "Cuff": 18,
+      "Collar": 24,
+      "Buckle": 6,
+      "Belt": 24,
+      "Beard": 40,
+      "Arm.001": 36,
+      "Arm": 36,
+      "ApronStrap.001": 6,
+      "ApronStrap": 6,
+      "ApronPocket": 6,
+      "Apron": 6,
+      "Rim": 320,
+      "PivotPin": 36,
+      "Lens": 288,
+      "Handle": 36,
+      "Ferrule": 36,
+      "EndKnob": 20,
+      "Smoke": 36,
+      "Lid": 144,
+      "Leg_2": 36,
+      "Leg_1": 36,
+      "Leg_0": 36,
+      "Hole_7": 36,
+      "Hole_6": 36,
+      "Hole_5": 36,
+      "Hole_4": 36,
+      "Hole_3": 36,
+      "Hole_2": 36,
+      "Hole_1": 36,
+      "Hole_0": 36,
+      "HangRing": 128,
+      "Foot_2": 36,
+      "Foot_1": 36,
+      "Foot_0": 36,
+      "Finial": 60,
+      "Embers": 48,
+      "Coal_2": 20,
+      "Coal_1": 20,
+      "Coal_0": 20,
+      "Chain_2": 24,
+      "Chain_1": 24,
+      "Chain_0": 24,
+      "Bowl": 192,
+      "Band": 192,
+      "Table_Top": 6,
+      "TableLeg_0": 6,
+      "TableLeg_1": 6,
+      "TableLeg_2": 6,
+      "TableLeg_3": 6
+    }
+  },
+  "total_polys": 3206,
+  "scene_total_polys": 3207,
+  "views": [
+    {
+      "view": "front",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 11.0,
+      "panel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3194,
+        0.3276,
+        0.6936,
+        0.6662
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4322,
+            0.3276,
+            0.5678,
+            0.6402
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5,
+              0.367
+            ],
+            "goggles_center": [
+              0.5,
+              0.3524
+            ],
+            "flask_center": [
+              0.5,
+              0.4607
+            ],
+            "flask_liquid_center": [
+              0.5,
+              0.47
+            ],
+            "belt_bottle_red_center": [
+              0.4533,
+              0.4942
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.5829,
+            0.5152,
+            0.6198,
+            0.5346
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.6013,
+              0.5201
+            ],
+            "rim_center": [
+              0.6013,
+              0.5201
+            ],
+            "handle_center": [
+              0.6044,
+              0.5274
+            ],
+            "ferrule_center": [
+              0.6032,
+              0.5246
+            ],
+            "pivot_pin_center": [
+              0.6029,
+              0.5237
+            ],
+            "end_knob_center": [
+              0.6061,
+              0.5312
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_incense_burner",
+          "bbox": [
+            0.3194,
+            0.5643,
+            0.3694,
+            0.641
+          ],
+          "keypoints": {
+            "bowl_center": [
+              0.3446,
+              0.604
+            ],
+            "lid_center": [
+              0.344,
+              0.5848
+            ],
+            "finial_center": [
+              0.3439,
+              0.5782
+            ],
+            "hang_ring_center": [
+              0.3436,
+              0.5704
+            ],
+            "embers_center": [
+              0.3443,
+              0.5947
+            ],
+            "smoke_center": [
+              0.3501,
+              0.5778
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5175,
+            0.5117,
+            0.6936,
+            0.6662
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.6012,
+              0.5273
+            ],
+            "table_center": [
+              0.6003,
+              0.5772
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "diag",
+      "azimuth_deg": 47.3,
+      "elevation_deg": 20.6,
+      "panel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.4499,
+        0.3349,
+        0.692,
+        0.6962
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5146,
+            0.3349,
+            0.6647,
+            0.6256
+          ],
+          "keypoints": {
+            "head_center": [
+              0.6067,
+              0.3718
+            ],
+            "goggles_center": [
+              0.5885,
+              0.3611
+            ],
+            "flask_center": [
+              0.5508,
+              0.4621
+            ],
+            "flask_liquid_center": [
+              0.5506,
+              0.4701
+            ],
+            "belt_bottle_red_center": [
+              0.5222,
+              0.4807
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.5606,
+            0.533,
+            0.6145,
+            0.5564
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.597,
+              0.5405
+            ],
+            "rim_center": [
+              0.597,
+              0.5405
+            ],
+            "handle_center": [
+              0.5748,
+              0.549
+            ],
+            "ferrule_center": [
+              0.5833,
+              0.5458
+            ],
+            "pivot_pin_center": [
+              0.586,
+              0.5447
+            ],
+            "end_knob_center": [
+              0.5634,
+              0.5534
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_incense_burner",
+          "bbox": [
+            0.4499,
+            0.5128,
+            0.4911,
+            0.5737
+          ],
+          "keypoints": {
+            "bowl_center": [
+              0.4705,
+              0.5445
+            ],
+            "lid_center": [
+              0.4704,
+              0.5293
+            ],
+            "finial_center": [
+              0.4703,
+              0.524
+            ],
+            "hang_ring_center": [
+              0.4703,
+              0.5178
+            ],
+            "embers_center": [
+              0.4705,
+              0.5371
+            ],
+            "smoke_center": [
+              0.4746,
+              0.525
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5053,
+            0.5095,
+            0.692,
+            0.6962
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5968,
+              0.5469
+            ],
+            "table_center": [
+              0.5953,
+              0.5911
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "azimuth_deg": 90.0,
+      "elevation_deg": 9.9,
+      "panel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.4898,
+        0.3515,
+        0.727,
+        0.7085
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5539,
+            0.3515,
+            0.727,
+            0.6608
+          ],
+          "keypoints": {
+            "head_center": [
+              0.659,
+              0.3921
+            ],
+            "goggles_center": [
+              0.6297,
+              0.3752
+            ],
+            "flask_center": [
+              0.5732,
+              0.4761
+            ],
+            "flask_liquid_center": [
+              0.5731,
+              0.485
+            ],
+            "belt_bottle_red_center": [
+              0.5717,
+              0.5009
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.4922,
+            0.5425,
+            0.5661,
+            0.553
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.5472,
+              0.5477
+            ],
+            "rim_center": [
+              0.5472,
+              0.5477
+            ],
+            "handle_center": [
+              0.5125,
+              0.5477
+            ],
+            "ferrule_center": [
+              0.5257,
+              0.5477
+            ],
+            "pivot_pin_center": [
+              0.5299,
+              0.5477
+            ],
+            "end_knob_center": [
+              0.4951,
+              0.5477
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_incense_burner",
+          "bbox": [
+            0.5609,
+            0.5485,
+            0.6042,
+            0.6142
+          ],
+          "keypoints": {
+            "bowl_center": [
+              0.5825,
+              0.5833
+            ],
+            "lid_center": [
+              0.5827,
+              0.5665
+            ],
+            "finial_center": [
+              0.5828,
+              0.5607
+            ],
+            "hang_ring_center": [
+              0.5829,
+              0.5539
+            ],
+            "embers_center": [
+              0.5826,
+              0.5752
+            ],
+            "smoke_center": [
+              0.5845,
+              0.5618
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4898,
+            0.5333,
+            0.6123,
+            0.7085
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5472,
+              0.555
+            ],
+            "table_center": [
+              0.5468,
+              0.6062
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "high",
+      "azimuth_deg": 293.3,
+      "elevation_deg": 43.1,
+      "panel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3178,
+        0.3586,
+        0.5595,
+        0.6666
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.3178,
+            0.3586,
+            0.4647,
+            0.5913
+          ],
+          "keypoints": {
+            "head_center": [
+              0.3741,
+              0.3941
+            ],
+            "goggles_center": [
+              0.3959,
+              0.3887
+            ],
+            "flask_center": [
+              0.4427,
+              0.4681
+            ],
+            "flask_liquid_center": [
+              0.443,
+              0.4738
+            ],
+            "belt_bottle_red_center": [
+              0.4257,
+              0.5126
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.4844,
+            0.4495,
+            0.5361,
+            0.4712
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.4983,
+              0.4589
+            ],
+            "rim_center": [
+              0.4983,
+              0.4589
+            ],
+            "handle_center": [
+              0.5219,
+              0.4656
+            ],
+            "ferrule_center": [
+              0.5129,
+              0.463
+            ],
+            "pivot_pin_center": [
+              0.51,
+              0.4622
+            ],
+            "end_knob_center": [
+              0.5338,
+              0.4689
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_incense_burner",
+          "bbox": [
+            0.351,
+            0.6148,
+            0.3938,
+            0.6666
+          ],
+          "keypoints": {
+            "bowl_center": [
+              0.3726,
+              0.6395
+            ],
+            "lid_center": [
+              0.3712,
+              0.6285
+            ],
+            "finial_center": [
+              0.3708,
+              0.6246
+            ],
+            "hang_ring_center": [
+              0.3702,
+              0.62
+            ],
+            "embers_center": [
+              0.3719,
+              0.6342
+            ],
+            "smoke_center": [
+              0.3721,
+              0.6205
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4337,
+            0.4142,
+            0.5595,
+            0.5778
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.4983,
+              0.4631
+            ],
+            "table_center": [
+              0.4983,
+              0.4915
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
