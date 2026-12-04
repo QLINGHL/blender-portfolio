@@ -1,0 +1,1017 @@
+{
+  "asset": "106-lowpoly-retort-stand",
+  "parts": 15,
+  "total_faces": 806,
+  "total_verts": 686,
+  "tris": 296,
+  "quads": 510,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 0,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 0,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Base": 0.651,
+    "Bosshead": 0.724,
+    "Burner": 0.649,
+    "BurnerNeck": 0.59,
+    "ClampArm": 0.416,
+    "Cork": 0.632,
+    "FinialBall": 0.455,
+    "Flame": 0.35,
+    "Flask": 0.435,
+    "Liquid": 0.574,
+    "Ring": 0.276,
+    "Rod": 0.115,
+    "ScrewKnob": 0.616,
+    "Thumbscrew": 0.523,
+    "Wick": 0.476
+  },
+  "uv_islands": 95,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Base",
+  "empty_material_slots": 0,
+  "structure": {
+    "base": {
+      "range": [
+        -0.15,
+        0.15,
+        -0.09,
+        0.09,
+        0.0,
+        0.025
+      ],
+      "expected": [
+        -0.15,
+        0.15,
+        -0.09,
+        0.09,
+        0.0,
+        0.025
+      ],
+      "ok": true
+    },
+    "rod_cyl": {
+      "range": [
+        -0.121,
+        -0.099,
+        -0.011,
+        0.011,
+        0.025,
+        0.575
+      ],
+      "expected": [
+        -0.121,
+        -0.099,
+        -0.011,
+        0.011,
+        0.025,
+        0.575
+      ],
+      "rings": [
+        [
+          0.025,
+          12,
+          0.011
+        ],
+        [
+          0.575,
+          12,
+          0.011
+        ]
+      ],
+      "tri_axial_positions": [
+        0.025,
+        0.575
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "finial": {
+      "verts": 12,
+      "faces": 20,
+      "tris": 20,
+      "centre": [
+        -0.11,
+        0.0,
+        0.578
+      ],
+      "centre_design": [
+        -0.11,
+        0.0,
+        0.578
+      ],
+      "max_radius": 0.016,
+      "min_radius": 0.016,
+      "radius_design": 0.016,
+      "ok": true
+    },
+    "boss": {
+      "range": [
+        -0.127,
+        -0.093,
+        -0.014,
+        0.014,
+        0.336,
+        0.364
+      ],
+      "expected": [
+        -0.127,
+        -0.093,
+        -0.014,
+        0.014,
+        0.33599999999999997,
+        0.364
+      ],
+      "ok": true
+    },
+    "screw_cyl": {
+      "range": [
+        -0.143,
+        -0.127,
+        -0.007,
+        0.007,
+        0.343,
+        0.357
+      ],
+      "expected": [
+        -0.143,
+        -0.127,
+        -0.007,
+        0.007,
+        0.343,
+        0.357
+      ],
+      "rings": [
+        [
+          0.0,
+          10,
+          0.007
+        ],
+        [
+          0.016,
+          10,
+          0.007
+        ]
+      ],
+      "length": 0.016,
+      "tri_axial_positions": [
+        0.0,
+        0.016
+      ],
+      "tri_count": 20,
+      "ok": true
+    },
+    "knob_cyl": {
+      "range": [
+        -0.151,
+        -0.143,
+        -0.013,
+        0.013,
+        0.337,
+        0.363
+      ],
+      "expected": [
+        -0.151,
+        -0.143,
+        -0.013,
+        0.013,
+        0.337,
+        0.363
+      ],
+      "rings": [
+        [
+          0.0,
+          12,
+          0.013
+        ],
+        [
+          0.008,
+          12,
+          0.013
+        ]
+      ],
+      "length": 0.008,
+      "tri_axial_positions": [
+        0.0,
+        0.008
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "arm_cyl": {
+      "range": [
+        -0.095,
+        -0.018,
+        -0.006,
+        0.006,
+        0.345,
+        0.355
+      ],
+      "expected": [
+        -0.095,
+        -0.018,
+        -0.005,
+        0.005,
+        0.345,
+        0.355
+      ],
+      "rings": [
+        [
+          0.0,
+          10,
+          0.0055
+        ],
+        [
+          0.077,
+          10,
+          0.0055
+        ]
+      ],
+      "length": 0.077,
+      "tri_axial_positions": [
+        0.0,
+        0.077
+      ],
+      "tri_count": 20,
+      "ok": true
+    },
+    "ring_torus": {
+      "verts": 192,
+      "verts_design": 192,
+      "axial_min": 0.344,
+      "axial_max": 0.356,
+      "axial_design": [
+        0.344,
+        0.356
+      ],
+      "radial_min": 0.03,
+      "radial_max": 0.042,
+      "radial_design": [
+        0.03,
+        0.042
+      ],
+      "ok": true
+    },
+    "flask_lathe": {
+      "range": [
+        -0.03,
+        0.07,
+        -0.05,
+        0.05,
+        0.28,
+        0.452
+      ],
+      "expected": [
+        -0.03,
+        0.07,
+        -0.05,
+        0.05,
+        0.28,
+        0.452
+      ],
+      "rings": [
+        {
+          "distance": 0.28,
+          "count": 24,
+          "center": [
+            0.02,
+            0.0,
+            0.28
+          ],
+          "radius": 0.02
+        },
+        {
+          "distance": 0.28,
+          "count": 24,
+          "center": [
+            0.02,
+            0.0,
+            0.28
+          ],
+          "radius": 0.048
+        },
+        {
+          "distance": 0.285,
+          "count": 24,
+          "center": [
+            0.02,
+            0.0,
+            0.285
+          ],
+          "radius": 0.05
+        },
+        {
+          "distance": 0.33,
+          "count": 24,
+          "center": [
+            0.02,
+            -0.0,
+            0.33
+          ],
+          "radius": 0.046
+        },
+        {
+          "distance": 0.38,
+          "count": 24,
+          "center": [
+            0.02,
+            0.0,
+            0.38
+          ],
+          "radius": 0.03
+        },
+        {
+          "distance": 0.405,
+          "count": 24,
+          "center": [
+            0.02,
+            -0.0,
+            0.405
+          ],
+          "radius": 0.018
+        },
+        {
+          "distance": 0.41,
+          "count": 24,
+          "center": [
+            0.02,
+            -0.0,
+            0.41
+          ],
+          "radius": 0.016
+        },
+        {
+          "distance": 0.45,
+          "count": 24,
+          "center": [
+            0.02,
+            -0.0,
+            0.45
+          ],
+          "radius": 0.016
+        },
+        {
+          "distance": 0.452,
+          "count": 24,
+          "center": [
+            0.02,
+            -0.0,
+            0.452
+          ],
+          "radius": 0.018
+        }
+      ],
+      "ring_distances": [
+        0.28,
+        0.28,
+        0.285,
+        0.33,
+        0.38,
+        0.405,
+        0.41,
+        0.45,
+        0.452
+      ],
+      "ring_counts": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "ring_radii": [
+        0.02,
+        0.048,
+        0.05,
+        0.046,
+        0.03,
+        0.018,
+        0.016,
+        0.016,
+        0.018
+      ],
+      "design_distances": [
+        0.28,
+        0.28,
+        0.285,
+        0.33,
+        0.38,
+        0.405,
+        0.41,
+        0.45,
+        0.452
+      ],
+      "design_radii": [
+        0.02,
+        0.048,
+        0.05,
+        0.046,
+        0.03,
+        0.018,
+        0.016,
+        0.016,
+        0.018
+      ],
+      "tri_axial_positions": [
+        0.28,
+        0.452
+      ],
+      "tri_count": 48,
+      "ok": true
+    },
+    "liquid_cyl": {
+      "range": [
+        -0.022,
+        0.062,
+        -0.042,
+        0.042,
+        0.285,
+        0.33
+      ],
+      "expected": [
+        -0.022,
+        0.062,
+        -0.042,
+        0.042,
+        0.285,
+        0.33
+      ],
+      "rings": [
+        [
+          0.285,
+          12,
+          0.042
+        ],
+        [
+          0.33,
+          12,
+          0.034
+        ]
+      ],
+      "tri_axial_positions": [
+        0.285,
+        0.33
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "cork_cyl": {
+      "range": [
+        0.002,
+        0.038,
+        -0.018,
+        0.018,
+        0.448,
+        0.47
+      ],
+      "expected": [
+        0.002,
+        0.037,
+        -0.018,
+        0.018,
+        0.448,
+        0.47
+      ],
+      "rings": [
+        [
+          0.448,
+          12,
+          0.0175
+        ],
+        [
+          0.47,
+          12,
+          0.0175
+        ]
+      ],
+      "tri_axial_positions": [
+        0.448,
+        0.47
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "burner_cyl": {
+      "range": [
+        -0.01,
+        0.05,
+        -0.03,
+        0.03,
+        0.025,
+        0.095
+      ],
+      "expected": [
+        -0.01,
+        0.05,
+        -0.03,
+        0.03,
+        0.025,
+        0.095
+      ],
+      "rings": [
+        [
+          0.025,
+          16,
+          0.03
+        ],
+        [
+          0.095,
+          16,
+          0.03
+        ]
+      ],
+      "tri_axial_positions": [
+        0.025,
+        0.095
+      ],
+      "tri_count": 32,
+      "ok": true
+    },
+    "neck_cyl": {
+      "range": [
+        0.008,
+        0.032,
+        -0.011,
+        0.011,
+        0.095,
+        0.115
+      ],
+      "expected": [
+        0.008,
+        0.032,
+        -0.012,
+        0.012,
+        0.095,
+        0.115
+      ],
+      "rings": [
+        [
+          0.095,
+          10,
+          0.012
+        ],
+        [
+          0.115,
+          10,
+          0.012
+        ]
+      ],
+      "tri_axial_positions": [
+        0.095,
+        0.115
+      ],
+      "tri_count": 20,
+      "ok": true
+    },
+    "wick_cyl": {
+      "range": [
+        0.015,
+        0.025,
+        -0.005,
+        0.005,
+        0.115,
+        0.125
+      ],
+      "expected": [
+        0.015,
+        0.025,
+        -0.005,
+        0.005,
+        0.115,
+        0.125
+      ],
+      "rings": [
+        [
+          0.115,
+          8,
+          0.005
+        ],
+        [
+          0.125,
+          8,
+          0.005
+        ]
+      ],
+      "tri_axial_positions": [
+        0.115,
+        0.125
+      ],
+      "tri_count": 16,
+      "ok": true
+    },
+    "flame_cyl": {
+      "range": [
+        0.008,
+        0.032,
+        -0.012,
+        0.012,
+        0.125,
+        0.19
+      ],
+      "expected": [
+        0.008,
+        0.032,
+        -0.012,
+        0.012,
+        0.125,
+        0.19
+      ],
+      "rings": [
+        [
+          0.125,
+          12,
+          0.012
+        ],
+        [
+          0.19,
+          12,
+          0.001
+        ]
+      ],
+      "tri_axial_positions": [
+        0.125,
+        0.19
+      ],
+      "tri_count": 24,
+      "ok": true
+    },
+    "ring_gap": {
+      "flask_r_at_ring": 0.0396,
+      "flask_r_at_ring_design": 0.0396,
+      "ring_inner_r": 0.03,
+      "ring_inner_design": 0.03,
+      "ring_outer_r": 0.042,
+      "embed": 0.0096,
+      "embed_design": 0.0096,
+      "flask_rings_used": [
+        0.046,
+        0.03
+      ],
+      "ok": true
+    },
+    "rod_gap": {
+      "rod_axis_x": -0.11,
+      "bosshead_x_range": [
+        -0.127,
+        -0.093
+      ],
+      "bosshead_y_range": [
+        -0.014,
+        0.014
+      ],
+      "rod_r": 0.011,
+      "rod_r_design": 0.011,
+      "bosshead_half_x": 0.017,
+      "bosshead_half_y": 0.014,
+      "rod_inside_bosshead_x": true,
+      "rod_inside_bosshead_y": true,
+      "rod_z_through_bosshead": true,
+      "ok": true
+    },
+    "arm_gap": {
+      "arm_end_x": -0.018,
+      "arm_end_design": -0.018,
+      "arm_start_x": -0.095,
+      "arm_start_design": -0.095,
+      "ring_tube_x_range_at_arm": [
+        -0.022,
+        -0.01
+      ],
+      "arm_end_inside_tube": true,
+      "arm_r": 0.0055,
+      "arm_r_design": 0.0055,
+      "ok": true
+    },
+    "screw_gap": {
+      "bosshead_face_x": -0.127,
+      "screw_x_range": [
+        -0.143,
+        -0.127
+      ],
+      "screw_x_design": [
+        -0.143,
+        -0.127
+      ],
+      "protrusion": 0.016,
+      "protrusion_design": 0.016,
+      "knob_x_range": [
+        -0.151,
+        -0.143
+      ],
+      "knob_x_design": [
+        -0.151,
+        -0.143
+      ],
+      "knob_starts_at_screw_end": true,
+      "knob_r": 0.013,
+      "knob_r_design": 0.013,
+      "ok": true
+    },
+    "cork_gap": {
+      "cork_r": 0.0175,
+      "cork_r_design": 0.0175,
+      "neck_r": 0.016,
+      "protrusion_radial": 0.0015,
+      "protrusion_design": 0.0015,
+      "cork_z_range": [
+        0.448,
+        0.47
+      ],
+      "cork_z_design": [
+        0.448,
+        0.47
+      ],
+      "neck_top_z": 0.452,
+      "cork_bottom_below_neck_top": true,
+      "cork_top_above_neck_top": true,
+      "ok": true
+    },
+    "liquid_gap": {
+      "liquid_r_bottom": 0.042,
+      "liquid_r_top": 0.034,
+      "liquid_r_design": [
+        0.042,
+        0.034
+      ],
+      "flask_wall_r_bottom": 0.05,
+      "flask_wall_r_top": 0.046,
+      "gap_bottom": 0.008,
+      "gap_top": 0.012,
+      "gap_design": [
+        0.008,
+        0.012
+      ],
+      "liquid_z_range": [
+        0.285,
+        0.33
+      ],
+      "liquid_inside_flask_z": true,
+      "ok": true
+    },
+    "flame_gap": {
+      "flame_top_z": 0.19,
+      "flame_top_design": 0.19,
+      "flask_bottom_z": 0.28,
+      "flask_bottom_design": 0.28,
+      "gap": 0.09,
+      "gap_design": 0.09,
+      "flame_bottom_z": 0.125,
+      "wick_top_z": 0.125,
+      "flame_starts_at_wick_top": true,
+      "ok": true
+    },
+    "finial_gap": {
+      "finial_bottom_vertex_z": 0.562,
+      "finial_bottom_design": 0.562,
+      "rod_top_z": 0.575,
+      "rod_top_design": 0.575,
+      "overlap_vertex_measured": 0.013,
+      "overlap_design_radius": 0.013,
+      "finial_on_rod_axis": true,
+      "ok": true
+    },
+    "burner_gap": {
+      "burner_bottom_z": 0.025,
+      "burner_bottom_design": 0.025,
+      "base_top_z": 0.025,
+      "base_top_design": 0.025,
+      "gap": 0.0,
+      "burner_x": 0.02,
+      "burner_x_design": 0.02,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.151,
+        0.15,
+        -0.09,
+        0.09,
+        0.0,
+        0.594
+      ],
+      "width": 0.301,
+      "depth": 0.18,
+      "height": 0.594,
+      "expected_size": [
+        0.301,
+        0.18,
+        0.594
+      ],
+      "note_size": [
+        0.301,
+        0.18,
+        0.594
+      ],
+      "ok": true
+    },
+    "ground": {
+      "z_min": 0.0,
+      "z_max": 0.594,
+      "base_bottom_z": 0.0,
+      "ok": true
+    },
+    "torus_winding": {
+      "Ring": 0
+    },
+    "lathe_winding": {
+      "Flask": 0
+    },
+    "centroid_winding": {
+      "Base": 0,
+      "Rod": 0,
+      "FinialBall": 0,
+      "Bosshead": 0,
+      "Thumbscrew": 0,
+      "ScrewKnob": 0,
+      "ClampArm": 0,
+      "Liquid": 0,
+      "Cork": 0,
+      "Burner": 0,
+      "BurnerNeck": 0,
+      "Wick": 0,
+      "Flame": 0
+    },
+    "analytic_flipped_total": 0,
+    "flask_degenerate_faces": 0,
+    "defects": []
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Stand_Iron",
+        "found": true,
+        "metallic": 0.7,
+        "roughness": 0.5,
+        "base_color": [
+          0.22,
+          0.22,
+          0.24
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.22,
+          0.22,
+          0.24
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Steel",
+        "found": true,
+        "metallic": 0.9,
+        "roughness": 0.3,
+        "base_color": [
+          0.55,
+          0.58,
+          0.62
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.58,
+          0.62
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Brass",
+        "found": true,
+        "metallic": 0.8,
+        "roughness": 0.35,
+        "base_color": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.62,
+          0.15
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Cork",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.9,
+        "base_color": [
+          0.62,
+          0.45,
+          0.26
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.62,
+          0.45,
+          0.26
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Wick",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.95,
+        "base_color": [
+          0.12,
+          0.1,
+          0.08
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.12,
+          0.1,
+          0.08
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.12,
+        "base_color": [
+          0.75,
+          0.88,
+          0.95
+        ],
+        "alpha": 0.35,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.75,
+          0.88,
+          0.95
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Liquid",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.85,
+          0.45,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.45,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Stand_Flame",
+        "found": true,
+        "emission_color": [
+          1.0,
+          0.55,
+          0.1
+        ],
+        "emission_strength": 3.0,
+        "design_emission": [
+          1.0,
+          0.55,
+          0.1
+        ],
+        "design_strength": 3.0,
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
