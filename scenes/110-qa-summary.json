@@ -1,0 +1,1780 @@
+{
+  "asset": "109-lowpoly-test-tube-rack",
+  "parts": 19,
+  "total_faces": 1098,
+  "total_verts": 1028,
+  "tris": 300,
+  "quads": 798,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 96,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 96,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Base": 0.725,
+    "Cork_1": 0.572,
+    "Cork_3": 0.572,
+    "Cork_5": 0.572,
+    "Liquid_1": 0.789,
+    "Liquid_2": 0.652,
+    "Liquid_3": 0.653,
+    "Liquid_4": 0.671,
+    "Liquid_5": 0.725,
+    "Liquid_6": 0.746,
+    "Side_L": 0.582,
+    "Side_R": 0.582,
+    "TopPlate": 0.661,
+    "Tube_1": 0.654,
+    "Tube_2": 0.654,
+    "Tube_3": 0.654,
+    "Tube_4": 0.654,
+    "Tube_5": 0.654,
+    "Tube_6": 0.654
+  },
+  "uv_islands": 144,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Base",
+  "empty_material_slots": 0,
+  "structure": {
+    "base": {
+      "range": [
+        -0.19,
+        0.19,
+        -0.06,
+        0.06,
+        0.0,
+        0.015
+      ],
+      "expected": [
+        -0.19,
+        0.19,
+        -0.06,
+        0.06,
+        0.0,
+        0.015
+      ],
+      "ok": true
+    },
+    "side_l": {
+      "range": [
+        -0.18,
+        -0.165,
+        -0.06,
+        0.06,
+        0.015,
+        0.175
+      ],
+      "expected": [
+        -0.18,
+        -0.16499999999999998,
+        -0.06,
+        0.06,
+        0.015,
+        0.175
+      ],
+      "ok": true
+    },
+    "side_r": {
+      "range": [
+        0.165,
+        0.18,
+        -0.06,
+        0.06,
+        0.015,
+        0.175
+      ],
+      "expected": [
+        0.16499999999999998,
+        0.18,
+        -0.06,
+        0.06,
+        0.015,
+        0.175
+      ],
+      "ok": true
+    },
+    "top": {
+      "range": [
+        -0.172,
+        0.172,
+        -0.05,
+        0.05,
+        0.15,
+        0.162
+      ],
+      "expected": [
+        -0.1725,
+        0.1725,
+        -0.05,
+        0.05,
+        0.15,
+        0.162
+      ],
+      "ok": true
+    },
+    "tubes": {
+      "Tube_1": {
+        "range": [
+          -0.142,
+          -0.108,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "expected": [
+          -0.142,
+          -0.108,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.028
+            ],
+            "radius": 0.002
+          },
+          {
+            "distance": 0.0015,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.03
+            ],
+            "radius": 0.009
+          },
+          {
+            "distance": 0.006,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.034
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.012,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.04
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.132,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.16
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.134,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.162
+            ],
+            "radius": 0.017
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.168
+            ],
+            "radius": 0.0145
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              -0.125,
+              0.0,
+              0.168
+            ],
+            "radius": 0.017
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.0015,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "design_distances": [
+          0.0,
+          0.002,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "design_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "tri_axial_positions": [
+          0.0
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Tube_2": {
+        "range": [
+          -0.092,
+          -0.058,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "expected": [
+          -0.092,
+          -0.058,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.028
+            ],
+            "radius": 0.002
+          },
+          {
+            "distance": 0.0015,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.03
+            ],
+            "radius": 0.009
+          },
+          {
+            "distance": 0.006,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.034
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.012,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.04
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.132,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.16
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.134,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.162
+            ],
+            "radius": 0.017
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.168
+            ],
+            "radius": 0.0145
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              -0.075,
+              0.0,
+              0.168
+            ],
+            "radius": 0.017
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.0015,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "design_distances": [
+          0.0,
+          0.002,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "design_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "tri_axial_positions": [
+          0.0
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Tube_3": {
+        "range": [
+          -0.042,
+          -0.008,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "expected": [
+          -0.042,
+          -0.008,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.028
+            ],
+            "radius": 0.002
+          },
+          {
+            "distance": 0.0015,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.03
+            ],
+            "radius": 0.009
+          },
+          {
+            "distance": 0.006,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.034
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.012,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.04
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.132,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.16
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.134,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.162
+            ],
+            "radius": 0.017
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.168
+            ],
+            "radius": 0.0145
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              -0.025,
+              0.0,
+              0.168
+            ],
+            "radius": 0.017
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.0015,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "design_distances": [
+          0.0,
+          0.002,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "design_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "tri_axial_positions": [
+          0.0
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Tube_4": {
+        "range": [
+          0.008,
+          0.042,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "expected": [
+          0.008,
+          0.042,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.028
+            ],
+            "radius": 0.002
+          },
+          {
+            "distance": 0.0015,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.03
+            ],
+            "radius": 0.009
+          },
+          {
+            "distance": 0.006,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.034
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.012,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.04
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.132,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.16
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.134,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.162
+            ],
+            "radius": 0.017
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.168
+            ],
+            "radius": 0.0145
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              0.025,
+              0.0,
+              0.168
+            ],
+            "radius": 0.017
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.0015,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "design_distances": [
+          0.0,
+          0.002,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "design_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "tri_axial_positions": [
+          0.0
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Tube_5": {
+        "range": [
+          0.058,
+          0.092,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "expected": [
+          0.058,
+          0.092,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.028
+            ],
+            "radius": 0.002
+          },
+          {
+            "distance": 0.0015,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.03
+            ],
+            "radius": 0.009
+          },
+          {
+            "distance": 0.006,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.034
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.012,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.04
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.132,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.16
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.134,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.162
+            ],
+            "radius": 0.017
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.168
+            ],
+            "radius": 0.0145
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              0.075,
+              0.0,
+              0.168
+            ],
+            "radius": 0.017
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.0015,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "design_distances": [
+          0.0,
+          0.002,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "design_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "tri_axial_positions": [
+          0.0
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Tube_6": {
+        "range": [
+          0.108,
+          0.142,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "expected": [
+          0.108,
+          0.142,
+          -0.017,
+          0.017,
+          0.028,
+          0.168
+        ],
+        "rings": [
+          {
+            "distance": 0.0,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.028
+            ],
+            "radius": 0.002
+          },
+          {
+            "distance": 0.0015,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.03
+            ],
+            "radius": 0.009
+          },
+          {
+            "distance": 0.006,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.034
+            ],
+            "radius": 0.013
+          },
+          {
+            "distance": 0.012,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.04
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.132,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.16
+            ],
+            "radius": 0.014
+          },
+          {
+            "distance": 0.134,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.162
+            ],
+            "radius": 0.017
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.168
+            ],
+            "radius": 0.0145
+          },
+          {
+            "distance": 0.14,
+            "count": 16,
+            "center": [
+              0.125,
+              0.0,
+              0.168
+            ],
+            "radius": 0.017
+          }
+        ],
+        "ring_distances": [
+          0.0,
+          0.0015,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "ring_counts": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "ring_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "design_distances": [
+          0.0,
+          0.002,
+          0.006,
+          0.012,
+          0.132,
+          0.134,
+          0.14,
+          0.14
+        ],
+        "design_radii": [
+          0.002,
+          0.009,
+          0.013,
+          0.014,
+          0.014,
+          0.017,
+          0.0145,
+          0.017
+        ],
+        "tri_axial_positions": [
+          0.0
+        ],
+        "tri_count": 16,
+        "ok": true
+      }
+    },
+    "liquids": {
+      "Liquid_1": {
+        "range": [
+          -0.137,
+          -0.113,
+          -0.012,
+          0.012,
+          0.032,
+          0.075
+        ],
+        "expected": [
+          -0.137,
+          -0.113,
+          -0.012,
+          0.012,
+          0.032,
+          0.075
+        ],
+        "rings": [
+          [
+            0.032,
+            12,
+            0.0115
+          ],
+          [
+            0.075,
+            12,
+            0.0115
+          ]
+        ],
+        "tri_axial_positions": [
+          0.032,
+          0.075
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Liquid_2": {
+        "range": [
+          -0.087,
+          -0.064,
+          -0.012,
+          0.012,
+          0.032,
+          0.095
+        ],
+        "expected": [
+          -0.087,
+          -0.064,
+          -0.012,
+          0.012,
+          0.032,
+          0.095
+        ],
+        "rings": [
+          [
+            0.032,
+            12,
+            0.0115
+          ],
+          [
+            0.095,
+            12,
+            0.0115
+          ]
+        ],
+        "tri_axial_positions": [
+          0.032,
+          0.095
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Liquid_3": {
+        "range": [
+          -0.036,
+          -0.014,
+          -0.012,
+          0.012,
+          0.032,
+          0.065
+        ],
+        "expected": [
+          -0.036,
+          -0.014,
+          -0.012,
+          0.012,
+          0.032,
+          0.065
+        ],
+        "rings": [
+          [
+            0.032,
+            12,
+            0.0115
+          ],
+          [
+            0.065,
+            12,
+            0.0115
+          ]
+        ],
+        "tri_axial_positions": [
+          0.032,
+          0.065
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Liquid_4": {
+        "range": [
+          0.014,
+          0.036,
+          -0.012,
+          0.012,
+          0.032,
+          0.105
+        ],
+        "expected": [
+          0.014,
+          0.036,
+          -0.012,
+          0.012,
+          0.032,
+          0.105
+        ],
+        "rings": [
+          [
+            0.032,
+            12,
+            0.0115
+          ],
+          [
+            0.105,
+            12,
+            0.0115
+          ]
+        ],
+        "tri_axial_positions": [
+          0.032,
+          0.105
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Liquid_5": {
+        "range": [
+          0.064,
+          0.087,
+          -0.012,
+          0.012,
+          0.032,
+          0.085
+        ],
+        "expected": [
+          0.064,
+          0.087,
+          -0.012,
+          0.012,
+          0.032,
+          0.085
+        ],
+        "rings": [
+          [
+            0.032,
+            12,
+            0.0115
+          ],
+          [
+            0.085,
+            12,
+            0.0115
+          ]
+        ],
+        "tri_axial_positions": [
+          0.032,
+          0.085
+        ],
+        "tri_count": 24,
+        "ok": true
+      },
+      "Liquid_6": {
+        "range": [
+          0.113,
+          0.137,
+          -0.012,
+          0.012,
+          0.032,
+          0.115
+        ],
+        "expected": [
+          0.113,
+          0.137,
+          -0.012,
+          0.012,
+          0.032,
+          0.115
+        ],
+        "rings": [
+          [
+            0.032,
+            12,
+            0.0115
+          ],
+          [
+            0.115,
+            12,
+            0.0115
+          ]
+        ],
+        "tri_axial_positions": [
+          0.032,
+          0.115
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "corks": {
+      "Cork_1": {
+        "range": [
+          -0.14,
+          -0.109,
+          -0.015,
+          0.015,
+          0.155,
+          0.176
+        ],
+        "expected": [
+          -0.14,
+          -0.109,
+          -0.015,
+          0.015,
+          0.155,
+          0.176
+        ],
+        "rings": [
+          [
+            0.155,
+            10,
+            0.0135
+          ],
+          [
+            0.176,
+            10,
+            0.0155
+          ]
+        ],
+        "tri_axial_positions": [
+          0.155,
+          0.176
+        ],
+        "tri_count": 20,
+        "ok": true
+      },
+      "Cork_3": {
+        "range": [
+          -0.041,
+          -0.01,
+          -0.015,
+          0.015,
+          0.155,
+          0.176
+        ],
+        "expected": [
+          -0.041,
+          -0.01,
+          -0.015,
+          0.015,
+          0.155,
+          0.176
+        ],
+        "rings": [
+          [
+            0.155,
+            10,
+            0.0135
+          ],
+          [
+            0.176,
+            10,
+            0.0155
+          ]
+        ],
+        "tri_axial_positions": [
+          0.155,
+          0.176
+        ],
+        "tri_count": 20,
+        "ok": true
+      },
+      "Cork_5": {
+        "range": [
+          0.06,
+          0.091,
+          -0.015,
+          0.015,
+          0.155,
+          0.176
+        ],
+        "expected": [
+          0.06,
+          0.091,
+          -0.015,
+          0.015,
+          0.155,
+          0.176
+        ],
+        "rings": [
+          [
+            0.155,
+            10,
+            0.0135
+          ],
+          [
+            0.176,
+            10,
+            0.0155
+          ]
+        ],
+        "tri_axial_positions": [
+          0.155,
+          0.176
+        ],
+        "tri_count": 20,
+        "ok": true
+      }
+    },
+    "hang_gap": {
+      "tube_bottom_z": 0.028,
+      "tube_bottom_design": 0.028,
+      "base_top_z": 0.015,
+      "base_top_design": 0.015,
+      "hang": 0.013,
+      "hang_design": 0.013,
+      "ok": true
+    },
+    "rim_gap": {
+      "rim_ring_z": 0.162,
+      "rim_ring_z_design": 0.162,
+      "rim_top_z": 0.168,
+      "rim_top_z_design": 0.168,
+      "plate_top_z": 0.162,
+      "plate_top_design": 0.162,
+      "rim_bottom_on_plate_top": -0.0,
+      "rim_top_above_plate": 0.006,
+      "rim_top_above_design": 0.006,
+      "rim_axial_measured": [
+        0.134,
+        0.14
+      ],
+      "ok": true
+    },
+    "side_gap": {
+      "outer_tube_x": 0.125,
+      "rim_r_measured": 0.017,
+      "rim_r_design": 0.017,
+      "body_r_measured": 0.014,
+      "body_r_design": 0.014,
+      "rim_outer_edge_x": 0.142,
+      "body_outer_edge_x": 0.139,
+      "panel_inner_x": 0.165,
+      "panel_inner_design": 0.165,
+      "clearance_rim": 0.023,
+      "clearance_body": 0.026,
+      "clearance_note_claimed": 0.026,
+      "ok": true
+    },
+    "spacing_gap": {
+      "spacing": 0.05,
+      "spacing_design": 0.05,
+      "rim_to_rim_gap": 0.016,
+      "body_to_body_gap": 0.022,
+      "body_gap_note_claimed": 0.022,
+      "ok": true
+    },
+    "liquid_gap": {
+      "liquid_r": 0.0115,
+      "liquid_r_design": 0.0115,
+      "tube_body_r": 0.014,
+      "tube_body_r_design": 0.014,
+      "gap": 0.0025,
+      "gap_design": 0.0025,
+      "ok": true
+    },
+    "cork_gap": {
+      "cork_r_bottom": 0.0135,
+      "cork_r_bottom_design": 0.0135,
+      "cork_r_top": 0.0155,
+      "cork_r_top_design": 0.0155,
+      "mouth_r": 0.0145,
+      "mouth_r_design": 0.0145,
+      "cork_bottom_inside_mouth": 0.001,
+      "cork_top_proud": 0.001,
+      "cork_z_range": [
+        0.155,
+        0.176
+      ],
+      "cork_z_design": [
+        0.155,
+        0.176
+      ],
+      "rim_top_z": 0.168,
+      "cork_bottom_below_rim_top": 0.013,
+      "cork_top_above_rim": 0.008,
+      "cork_top_above_design": 0.008,
+      "ok": true
+    },
+    "plate_gap": {
+      "plate_half_x": 0.1725,
+      "plate_half_x_design": 0.1725,
+      "panel_inner_x": 0.165,
+      "panel_inner_design": 0.165,
+      "embed": 0.0075,
+      "embed_design": 0.0075,
+      "ok": true
+    },
+    "tops_gap": {
+      "liquid_tops": [
+        0.075,
+        0.095,
+        0.065,
+        0.105,
+        0.085,
+        0.115
+      ],
+      "liquid_tops_design": [
+        0.075,
+        0.095,
+        0.065,
+        0.105,
+        0.085,
+        0.115
+      ],
+      "all_distinct": true,
+      "highest": 0.115,
+      "rim_top_z": 0.168,
+      "highest_below_rim": 0.053,
+      "below_rim_design": 0.053,
+      "ok": true
+    },
+    "corked_gap": {
+      "corks_present": [
+        "Cork_1",
+        "Cork_3",
+        "Cork_5"
+      ],
+      "corks_design": [
+        "Cork_1",
+        "Cork_3",
+        "Cork_5"
+      ],
+      "cork_2_4_6_absent": true,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.19,
+        0.19,
+        -0.06,
+        0.06,
+        0.0,
+        0.176
+      ],
+      "width": 0.38,
+      "depth": 0.12,
+      "height": 0.176,
+      "expected_size": [
+        0.38,
+        0.12,
+        0.176
+      ],
+      "note_size": [
+        0.38,
+        0.12,
+        0.176
+      ],
+      "ok": true
+    },
+    "ground": {
+      "z_min": 0.0,
+      "z_max": 0.176,
+      "base_bottom_z": 0.0,
+      "ok": true
+    },
+    "lathe_winding": {
+      "Tube_1": 0,
+      "Tube_2": 0,
+      "Tube_3": 0,
+      "Tube_4": 0,
+      "Tube_5": 0,
+      "Tube_6": 0
+    },
+    "centroid_winding": {
+      "Base": 0,
+      "Side_L": 0,
+      "Side_R": 0,
+      "TopPlate": 0,
+      "Liquid_1": 0,
+      "Cork_1": 0,
+      "Liquid_2": 0,
+      "Liquid_3": 0,
+      "Cork_3": 0,
+      "Liquid_4": 0,
+      "Liquid_5": 0,
+      "Cork_5": 0,
+      "Liquid_6": 0
+    },
+    "analytic_flipped_total": 0,
+    "tube_degenerate_faces": {
+      "Tube_1": 0,
+      "Tube_2": 0,
+      "Tube_3": 0,
+      "Tube_4": 0,
+      "Tube_5": 0,
+      "Tube_6": 0
+    },
+    "defects": []
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Rack_Wood",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.8,
+        "base_color": [
+          0.45,
+          0.3,
+          0.16
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.45,
+          0.3,
+          0.16
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_WoodDark",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.35,
+          0.22,
+          0.11
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.35,
+          0.22,
+          0.11
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Cork",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.9,
+        "base_color": [
+          0.62,
+          0.45,
+          0.26
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.62,
+          0.45,
+          0.26
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Glass",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.12,
+        "base_color": [
+          0.75,
+          0.88,
+          0.95
+        ],
+        "alpha": 0.35,
+        "render_method": "DITHERED",
+        "design_color_linear": [
+          0.75,
+          0.88,
+          0.95
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Liquid_Red",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.8,
+          0.12,
+          0.12
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.8,
+          0.12,
+          0.12
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Liquid_Green",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.15,
+          0.65,
+          0.2
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.15,
+          0.65,
+          0.2
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Liquid_Blue",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.15,
+          0.3,
+          0.85
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.15,
+          0.3,
+          0.85
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Liquid_Amber",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.85,
+          0.45,
+          0.1
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.45,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Liquid_Violet",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.55,
+          0.2,
+          0.75
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.2,
+          0.75
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Liquid_Teal",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.25,
+        "base_color": [
+          0.1,
+          0.6,
+          0.6
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.1,
+          0.6,
+          0.6
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
