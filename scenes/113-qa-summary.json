@@ -1,0 +1,2452 @@
+{
+  "asset": "112-lowpoly-herb-drying-rack",
+  "parts": 52,
+  "total_faces": 870,
+  "total_verts": 742,
+  "tris": 448,
+  "quads": 422,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 0,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 0,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Basket": 0.694,
+    "BasketWall_B": 0.445,
+    "BasketWall_F": 0.445,
+    "BasketWall_L": 0.888,
+    "BasketWall_R": 0.888,
+    "Bundle_Chamomile": 0.415,
+    "Bundle_Lavender": 0.415,
+    "Bundle_Mint": 0.415,
+    "Bundle_Sage": 0.415,
+    "Foot_L": 0.869,
+    "Foot_R": 0.869,
+    "HangTag": 0.625,
+    "Leaf_Chamomile_1": 0.357,
+    "Leaf_Chamomile_2": 0.357,
+    "Leaf_Chamomile_3": 0.357,
+    "Leaf_Chamomile_4": 0.357,
+    "Leaf_Chamomile_5": 0.357,
+    "Leaf_Chamomile_6": 0.357,
+    "Leaf_Lavender_1": 0.357,
+    "Leaf_Lavender_2": 0.357,
+    "Leaf_Lavender_3": 0.357,
+    "Leaf_Lavender_4": 0.357,
+    "Leaf_Lavender_5": 0.357,
+    "Leaf_Lavender_6": 0.357,
+    "Leaf_Mint_1": 0.357,
+    "Leaf_Mint_2": 0.357,
+    "Leaf_Mint_3": 0.357,
+    "Leaf_Mint_4": 0.357,
+    "Leaf_Mint_5": 0.357,
+    "Leaf_Mint_6": 0.357,
+    "Leaf_Sage_1": 0.357,
+    "Leaf_Sage_2": 0.357,
+    "Leaf_Sage_3": 0.357,
+    "Leaf_Sage_4": 0.357,
+    "Leaf_Sage_5": 0.357,
+    "Leaf_Sage_6": 0.357,
+    "MidBar": 0.181,
+    "Post_L": 0.235,
+    "Post_R": 0.235,
+    "Sprig_1": 0.152,
+    "Sprig_2": 0.152,
+    "Sprig_3": 0.152,
+    "Stem_Chamomile": 0.762,
+    "Stem_Lavender": 0.762,
+    "Stem_Mint": 0.762,
+    "Stem_Sage": 0.762,
+    "TagTwine": 0.35,
+    "Tie_Chamomile": 0.306,
+    "Tie_Lavender": 0.282,
+    "Tie_Mint": 0.306,
+    "Tie_Sage": 0.282,
+    "TopBar": 0.218
+  },
+  "uv_islands": 237,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Basket",
+  "empty_material_slots": 0,
+  "structure": {
+    "boxes": {
+      "Post_L": {
+        "range": [
+          -0.275,
+          -0.245,
+          -0.015,
+          0.015,
+          0.0,
+          0.52
+        ],
+        "expected": [
+          -0.275,
+          -0.245,
+          -0.015,
+          0.015,
+          0.0,
+          0.52
+        ],
+        "ok": true
+      },
+      "Post_R": {
+        "range": [
+          0.245,
+          0.275,
+          -0.015,
+          0.015,
+          0.0,
+          0.52
+        ],
+        "expected": [
+          0.245,
+          0.275,
+          -0.015,
+          0.015,
+          0.0,
+          0.52
+        ],
+        "ok": true
+      },
+      "Foot_L": {
+        "range": [
+          -0.28,
+          -0.24,
+          -0.08,
+          0.08,
+          0.0,
+          0.025
+        ],
+        "expected": [
+          -0.28,
+          -0.24,
+          -0.08,
+          0.08,
+          0.0,
+          0.025
+        ],
+        "ok": true
+      },
+      "Foot_R": {
+        "range": [
+          0.24,
+          0.28,
+          -0.08,
+          0.08,
+          0.0,
+          0.025
+        ],
+        "expected": [
+          0.24,
+          0.28,
+          -0.08,
+          0.08,
+          0.0,
+          0.025
+        ],
+        "ok": true
+      },
+      "TopBar": {
+        "range": [
+          -0.28,
+          0.28,
+          -0.015,
+          0.015,
+          0.49,
+          0.52
+        ],
+        "expected": [
+          -0.28,
+          0.28,
+          -0.015,
+          0.015,
+          0.49,
+          0.52
+        ],
+        "ok": true
+      },
+      "MidBar": {
+        "range": [
+          -0.28,
+          0.28,
+          -0.013,
+          0.013,
+          0.327,
+          0.352
+        ],
+        "expected": [
+          -0.28,
+          0.28,
+          -0.0125,
+          0.0125,
+          0.3275,
+          0.3525
+        ],
+        "ok": true
+      },
+      "Basket": {
+        "range": [
+          -0.04,
+          0.2,
+          -0.07,
+          0.07,
+          0.0,
+          0.015
+        ],
+        "expected": [
+          -0.04,
+          0.2,
+          -0.07,
+          0.07,
+          0.0,
+          0.015
+        ],
+        "ok": true
+      },
+      "BasketWall_F": {
+        "range": [
+          -0.04,
+          0.2,
+          -0.07,
+          -0.058,
+          0.015,
+          0.055
+        ],
+        "expected": [
+          -0.04,
+          0.2,
+          -0.07,
+          -0.058,
+          0.015,
+          0.055
+        ],
+        "ok": true
+      },
+      "BasketWall_B": {
+        "range": [
+          -0.04,
+          0.2,
+          0.058,
+          0.07,
+          0.015,
+          0.055
+        ],
+        "expected": [
+          -0.04,
+          0.2,
+          0.058,
+          0.07,
+          0.015,
+          0.055
+        ],
+        "ok": true
+      },
+      "BasketWall_L": {
+        "range": [
+          -0.04,
+          -0.028,
+          -0.058,
+          0.058,
+          0.015,
+          0.055
+        ],
+        "expected": [
+          -0.04,
+          -0.028,
+          -0.058,
+          0.058,
+          0.015,
+          0.055
+        ],
+        "ok": true
+      },
+      "BasketWall_R": {
+        "range": [
+          0.188,
+          0.2,
+          -0.058,
+          0.058,
+          0.015,
+          0.055
+        ],
+        "expected": [
+          0.188,
+          0.2,
+          -0.058,
+          0.058,
+          0.015,
+          0.055
+        ],
+        "ok": true
+      },
+      "HangTag": {
+        "range": [
+          0.207,
+          0.243,
+          -0.001,
+          0.001,
+          0.42,
+          0.47
+        ],
+        "expected": [
+          0.2075,
+          0.2425,
+          -0.001,
+          0.001,
+          0.42,
+          0.47
+        ],
+        "ok": true
+      }
+    },
+    "ties": {
+      "Tie_Sage": {
+        "verts": 72,
+        "verts_design": 72,
+        "axial_min": -0.0039,
+        "axial_max": 0.0039,
+        "axial_design": [
+          -0.0045,
+          0.0045
+        ],
+        "radial_min": 0.0225,
+        "radial_max": 0.0315,
+        "radial_design": [
+          0.0225,
+          0.0315
+        ],
+        "ok": true
+      },
+      "Tie_Lavender": {
+        "verts": 72,
+        "verts_design": 72,
+        "axial_min": -0.0039,
+        "axial_max": 0.0039,
+        "axial_design": [
+          -0.0045,
+          0.0045
+        ],
+        "radial_min": 0.0225,
+        "radial_max": 0.0315,
+        "radial_design": [
+          0.0225,
+          0.0315
+        ],
+        "ok": true
+      },
+      "Tie_Chamomile": {
+        "verts": 72,
+        "verts_design": 72,
+        "axial_min": -0.0039,
+        "axial_max": 0.0039,
+        "axial_design": [
+          -0.0045,
+          0.0045
+        ],
+        "radial_min": 0.0195,
+        "radial_max": 0.0285,
+        "radial_design": [
+          0.0195,
+          0.0285
+        ],
+        "ok": true
+      },
+      "Tie_Mint": {
+        "verts": 72,
+        "verts_design": 72,
+        "axial_min": -0.0039,
+        "axial_max": 0.0039,
+        "axial_design": [
+          -0.0045,
+          0.0045
+        ],
+        "radial_min": 0.0195,
+        "radial_max": 0.0285,
+        "radial_design": [
+          0.0195,
+          0.0285
+        ],
+        "ok": true
+      }
+    },
+    "stems": {
+      "Stem_Sage": {
+        "range": [
+          -0.164,
+          -0.156,
+          -0.003,
+          0.003,
+          0.465,
+          0.49
+        ],
+        "expected": [
+          -0.164,
+          -0.156,
+          -0.004,
+          0.004,
+          0.465,
+          0.49
+        ],
+        "rings": [
+          [
+            0.465,
+            6,
+            0.004
+          ],
+          [
+            0.49,
+            6,
+            0.004
+          ]
+        ],
+        "tri_axial_positions": [
+          0.465,
+          0.49
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Stem_Lavender": {
+        "range": [
+          0.116,
+          0.124,
+          -0.003,
+          0.003,
+          0.465,
+          0.49
+        ],
+        "expected": [
+          0.116,
+          0.124,
+          -0.004,
+          0.004,
+          0.465,
+          0.49
+        ],
+        "rings": [
+          [
+            0.465,
+            6,
+            0.004
+          ],
+          [
+            0.49,
+            6,
+            0.004
+          ]
+        ],
+        "tri_axial_positions": [
+          0.465,
+          0.49
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Stem_Chamomile": {
+        "range": [
+          -0.064,
+          -0.056,
+          -0.003,
+          0.003,
+          0.303,
+          0.327
+        ],
+        "expected": [
+          -0.064,
+          -0.056,
+          -0.004,
+          0.004,
+          0.303,
+          0.327
+        ],
+        "rings": [
+          [
+            0.3025,
+            6,
+            0.004
+          ],
+          [
+            0.3275,
+            6,
+            0.004
+          ]
+        ],
+        "tri_axial_positions": [
+          0.303,
+          0.327
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Stem_Mint": {
+        "range": [
+          0.206,
+          0.214,
+          -0.003,
+          0.003,
+          0.303,
+          0.327
+        ],
+        "expected": [
+          0.206,
+          0.214,
+          -0.004,
+          0.004,
+          0.303,
+          0.327
+        ],
+        "rings": [
+          [
+            0.3025,
+            6,
+            0.004
+          ],
+          [
+            0.3275,
+            6,
+            0.004
+          ]
+        ],
+        "tri_axial_positions": [
+          0.303,
+          0.327
+        ],
+        "tri_count": 12,
+        "ok": true
+      }
+    },
+    "bundles": {
+      "Bundle_Sage": {
+        "range": [
+          -0.202,
+          -0.118,
+          -0.042,
+          0.042,
+          0.36,
+          0.47
+        ],
+        "expected": [
+          -0.202,
+          -0.118,
+          -0.042,
+          0.042,
+          0.36,
+          0.47
+        ],
+        "rings": [
+          [
+            0.36,
+            8,
+            0.042
+          ],
+          [
+            0.47,
+            8,
+            0.01
+          ]
+        ],
+        "tri_axial_positions": [
+          0.36,
+          0.47
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Bundle_Lavender": {
+        "range": [
+          0.078,
+          0.162,
+          -0.042,
+          0.042,
+          0.36,
+          0.47
+        ],
+        "expected": [
+          0.078,
+          0.162,
+          -0.042,
+          0.042,
+          0.36,
+          0.47
+        ],
+        "rings": [
+          [
+            0.36,
+            8,
+            0.042
+          ],
+          [
+            0.47,
+            8,
+            0.01
+          ]
+        ],
+        "tri_axial_positions": [
+          0.36,
+          0.47
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Bundle_Chamomile": {
+        "range": [
+          -0.102,
+          -0.018,
+          -0.042,
+          0.042,
+          0.198,
+          0.308
+        ],
+        "expected": [
+          -0.102,
+          -0.018,
+          -0.042,
+          0.042,
+          0.198,
+          0.308
+        ],
+        "rings": [
+          [
+            0.1975,
+            8,
+            0.042
+          ],
+          [
+            0.3075,
+            8,
+            0.01
+          ]
+        ],
+        "tri_axial_positions": [
+          0.198,
+          0.308
+        ],
+        "tri_count": 16,
+        "ok": true
+      },
+      "Bundle_Mint": {
+        "range": [
+          0.168,
+          0.252,
+          -0.042,
+          0.042,
+          0.198,
+          0.308
+        ],
+        "expected": [
+          0.168,
+          0.252,
+          -0.042,
+          0.042,
+          0.198,
+          0.308
+        ],
+        "rings": [
+          [
+            0.1975,
+            8,
+            0.042
+          ],
+          [
+            0.3075,
+            8,
+            0.01
+          ]
+        ],
+        "tri_axial_positions": [
+          0.198,
+          0.308
+        ],
+        "tri_count": 16,
+        "ok": true
+      }
+    },
+    "tagtwine": {
+      "range": [
+        0.223,
+        0.227,
+        -0.002,
+        0.002,
+        0.465,
+        0.49
+      ],
+      "expected": [
+        0.223,
+        0.227,
+        -0.002,
+        0.002,
+        0.465,
+        0.49
+      ],
+      "rings": [
+        [
+          0.465,
+          6,
+          0.002
+        ],
+        [
+          0.49,
+          6,
+          0.002
+        ]
+      ],
+      "tri_axial_positions": [
+        0.465,
+        0.49
+      ],
+      "tri_count": 12,
+      "ok": true
+    },
+    "leaves": {
+      "Leaf_Sage_1": {
+        "range": [
+          -0.134,
+          -0.11,
+          0.012,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          -0.134,
+          -0.11,
+          0.011,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.127,
+          0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Sage_2": {
+        "range": [
+          -0.168,
+          -0.152,
+          0.032,
+          0.057,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          -0.168,
+          -0.152,
+          0.031,
+          0.057,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.16,
+          0.038,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Sage_3": {
+        "range": [
+          -0.21,
+          -0.186,
+          0.012,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          -0.21,
+          -0.186,
+          0.011,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.193,
+          0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Sage_4": {
+        "range": [
+          -0.21,
+          -0.186,
+          -0.029,
+          -0.012,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          -0.21,
+          -0.186,
+          -0.029,
+          -0.011,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.193,
+          -0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Sage_5": {
+        "range": [
+          -0.168,
+          -0.152,
+          -0.057,
+          -0.032,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          -0.168,
+          -0.152,
+          -0.057,
+          -0.031,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.16,
+          -0.038,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Sage_6": {
+        "range": [
+          -0.134,
+          -0.11,
+          -0.029,
+          -0.012,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          -0.134,
+          -0.11,
+          -0.029,
+          -0.011,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.127,
+          -0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Lavender_1": {
+        "range": [
+          0.146,
+          0.17,
+          0.012,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          0.146,
+          0.17,
+          0.011,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.153,
+          0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Lavender_2": {
+        "range": [
+          0.112,
+          0.128,
+          0.032,
+          0.057,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          0.112,
+          0.128,
+          0.031,
+          0.057,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.12,
+          0.038,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Lavender_3": {
+        "range": [
+          0.07,
+          0.094,
+          0.012,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          0.07,
+          0.094,
+          0.011,
+          0.029,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.087,
+          0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Lavender_4": {
+        "range": [
+          0.07,
+          0.094,
+          -0.029,
+          -0.012,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          0.07,
+          0.094,
+          -0.029,
+          -0.011,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.087,
+          -0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Lavender_5": {
+        "range": [
+          0.112,
+          0.128,
+          -0.057,
+          -0.032,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          0.112,
+          0.128,
+          -0.057,
+          -0.031,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.12,
+          -0.038,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Lavender_6": {
+        "range": [
+          0.146,
+          0.17,
+          -0.029,
+          -0.012,
+          0.331,
+          0.364
+        ],
+        "expected": [
+          0.146,
+          0.17,
+          -0.029,
+          -0.011,
+          0.331,
+          0.364
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.153,
+          -0.019,
+          0.36
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Chamomile_1": {
+        "range": [
+          -0.034,
+          -0.01,
+          0.012,
+          0.029,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          -0.034,
+          -0.01,
+          0.011,
+          0.029,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.027,
+          0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Chamomile_2": {
+        "range": [
+          -0.068,
+          -0.052,
+          0.032,
+          0.057,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          -0.068,
+          -0.052,
+          0.031,
+          0.057,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.06,
+          0.038,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Chamomile_3": {
+        "range": [
+          -0.11,
+          -0.086,
+          0.012,
+          0.029,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          -0.11,
+          -0.086,
+          0.011,
+          0.029,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.093,
+          0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Chamomile_4": {
+        "range": [
+          -0.11,
+          -0.086,
+          -0.029,
+          -0.012,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          -0.11,
+          -0.086,
+          -0.029,
+          -0.011,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.093,
+          -0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Chamomile_5": {
+        "range": [
+          -0.068,
+          -0.052,
+          -0.057,
+          -0.032,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          -0.068,
+          -0.052,
+          -0.057,
+          -0.031,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.06,
+          -0.038,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Chamomile_6": {
+        "range": [
+          -0.034,
+          -0.01,
+          -0.029,
+          -0.012,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          -0.034,
+          -0.01,
+          -0.029,
+          -0.011,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          -0.027,
+          -0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Mint_1": {
+        "range": [
+          0.236,
+          0.26,
+          0.012,
+          0.029,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          0.236,
+          0.26,
+          0.011,
+          0.029,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.243,
+          0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Mint_2": {
+        "range": [
+          0.202,
+          0.218,
+          0.032,
+          0.057,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          0.202,
+          0.218,
+          0.031,
+          0.057,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.21,
+          0.038,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Mint_3": {
+        "range": [
+          0.16,
+          0.184,
+          0.012,
+          0.029,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          0.16,
+          0.184,
+          0.011,
+          0.029,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.177,
+          0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Mint_4": {
+        "range": [
+          0.16,
+          0.184,
+          -0.029,
+          -0.012,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          0.16,
+          0.184,
+          -0.029,
+          -0.011,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.177,
+          -0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Mint_5": {
+        "range": [
+          0.202,
+          0.218,
+          -0.057,
+          -0.032,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          0.202,
+          0.218,
+          -0.057,
+          -0.031,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.21,
+          -0.038,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Leaf_Mint_6": {
+        "range": [
+          0.236,
+          0.26,
+          -0.029,
+          -0.012,
+          0.168,
+          0.201
+        ],
+        "expected": [
+          0.236,
+          0.26,
+          -0.029,
+          -0.011,
+          0.168,
+          0.202
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.008
+          ]
+        ],
+        "length": 0.035,
+        "apex_axial": 0.035,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.035,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.243,
+          -0.019,
+          0.198
+        ],
+        "tri_axial_positions": [
+          0.0,
+          0.012
+        ],
+        "tri_count": 12,
+        "ok": true
+      }
+    },
+    "sprigs": {
+      "Sprig_1": {
+        "range": [
+          0.03,
+          0.13,
+          -0.037,
+          -0.023,
+          0.016,
+          0.028
+        ],
+        "expected": [
+          0.03,
+          0.13,
+          -0.037,
+          -0.023,
+          0.015,
+          0.029
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.007
+          ]
+        ],
+        "length": 0.1,
+        "apex_axial": 0.1,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.1,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.03,
+          -0.03,
+          0.022
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.033
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Sprig_2": {
+        "range": [
+          0.03,
+          0.13,
+          -0.007,
+          0.007,
+          0.016,
+          0.028
+        ],
+        "expected": [
+          0.03,
+          0.13,
+          -0.007,
+          0.007,
+          0.015,
+          0.029
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.007
+          ]
+        ],
+        "length": 0.1,
+        "apex_axial": 0.1,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.1,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.03,
+          0.0,
+          0.022
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.033
+        ],
+        "tri_count": 12,
+        "ok": true
+      },
+      "Sprig_3": {
+        "range": [
+          0.03,
+          0.13,
+          0.023,
+          0.037,
+          0.016,
+          0.028
+        ],
+        "expected": [
+          0.03,
+          0.13,
+          0.023,
+          0.037,
+          0.015,
+          0.029
+        ],
+        "rings": [
+          [
+            -0.0,
+            6,
+            0.007
+          ]
+        ],
+        "length": 0.1,
+        "apex_axial": 0.1,
+        "apex_rho": 0.0,
+        "apex_axial_design": 0.1,
+        "base_centre_found": true,
+        "ring_centre": [
+          0.03,
+          0.03,
+          0.022
+        ],
+        "tri_axial_positions": [
+          -0.0,
+          0.033
+        ],
+        "tri_count": 12,
+        "ok": true
+      }
+    },
+    "bar_gap": {
+      "bar_end_x": 0.28,
+      "bar_end_design": 0.28,
+      "post_outer_x": 0.275,
+      "post_outer_design": 0.275,
+      "embed": 0.005,
+      "embed_design": 0.005,
+      "ok": true
+    },
+    "tie_gap": {
+      "Tie_Sage": {
+        "radial_min": 0.0225,
+        "radial_min_design": 0.0225,
+        "radial_max": 0.0315,
+        "radial_max_design": 0.0315,
+        "bar_half_diagonal": 0.0212,
+        "clearance": 0.0013,
+        "clearance_design": 0.0013,
+        "ok": true
+      },
+      "Tie_Lavender": {
+        "radial_min": 0.0225,
+        "radial_min_design": 0.0225,
+        "radial_max": 0.0315,
+        "radial_max_design": 0.0315,
+        "bar_half_diagonal": 0.0212,
+        "clearance": 0.0013,
+        "clearance_design": 0.0013,
+        "ok": true
+      },
+      "Tie_Chamomile": {
+        "radial_min": 0.0195,
+        "radial_min_design": 0.0195,
+        "radial_max": 0.0285,
+        "radial_max_design": 0.0285,
+        "bar_half_diagonal": 0.0177,
+        "clearance": 0.0018,
+        "clearance_design": 0.0018,
+        "ok": true
+      },
+      "Tie_Mint": {
+        "radial_min": 0.0195,
+        "radial_min_design": 0.0195,
+        "radial_max": 0.0285,
+        "radial_max_design": 0.0285,
+        "bar_half_diagonal": 0.0177,
+        "clearance": 0.0018,
+        "clearance_design": 0.0018,
+        "ok": true
+      }
+    },
+    "vert_gap": {
+      "top_leaf_tip_z": 0.3308,
+      "top_leaf_tip_design": 0.3308,
+      "mid_bundle_top_z": 0.3075,
+      "mid_bundle_top_design": 0.3075,
+      "clearance": 0.0233,
+      "clearance_design": 0.0233,
+      "ok": true
+    },
+    "x_gap": {
+      "sage_right": -0.118,
+      "chamomile_left": -0.102,
+      "gap_ac": 0.016,
+      "gap_ac_design": 0.016,
+      "lavender_right": 0.162,
+      "mint_left": 0.168,
+      "gap_bd": 0.006,
+      "gap_bd_design": 0.006,
+      "ok": true
+    },
+    "leaf_plan": {
+      "leaf_tip_radial": {
+        "Sage": 0.0573,
+        "Lavender": 0.0573,
+        "Chamomile": 0.0573,
+        "Mint": 0.0573
+      },
+      "leaf_tip_radial_design": 0.0573,
+      "bundle_body_r": 0.042,
+      "tip_protrudes_beyond_body": 0.0153,
+      "ok": true
+    },
+    "basket_gap": {
+      "basket_max_x": 0.2,
+      "basket_max_design": 0.2,
+      "post_inner_x": 0.245,
+      "post_inner_design": 0.245,
+      "clearance": 0.045,
+      "clearance_design": 0.045,
+      "ok": true
+    },
+    "tag_gap": {
+      "tag_max_x": 0.2425,
+      "tag_max_design": 0.2425,
+      "post_inner_x": 0.245,
+      "clearance": 0.0025,
+      "clearance_design": 0.0025,
+      "ok": true
+    },
+    "leaf_basket_gap": {
+      "mid_leaf_tip_z": 0.1683,
+      "mid_leaf_tip_design": 0.1683,
+      "wall_top_z": 0.055,
+      "wall_top_design": 0.055,
+      "clearance": 0.1133,
+      "clearance_design": 0.1133,
+      "ok": true
+    },
+    "stem_gap": {
+      "Stem_Sage": {
+        "stem_z": [
+          0.465,
+          0.49
+        ],
+        "stem_z_design": [
+          0.465,
+          0.49
+        ],
+        "bar_bottom_z": 0.49,
+        "top_at_bar_bottom": 0.0,
+        "bundle_top_z": 0.47,
+        "sunk_into_bundle": 0.005,
+        "sunk_design": 0.005,
+        "ok": true
+      },
+      "Stem_Lavender": {
+        "stem_z": [
+          0.465,
+          0.49
+        ],
+        "stem_z_design": [
+          0.465,
+          0.49
+        ],
+        "bar_bottom_z": 0.49,
+        "top_at_bar_bottom": 0.0,
+        "bundle_top_z": 0.47,
+        "sunk_into_bundle": 0.005,
+        "sunk_design": 0.005,
+        "ok": true
+      },
+      "Stem_Chamomile": {
+        "stem_z": [
+          0.3025,
+          0.3275
+        ],
+        "stem_z_design": [
+          0.3025,
+          0.3275
+        ],
+        "bar_bottom_z": 0.3275,
+        "top_at_bar_bottom": -0.0,
+        "bundle_top_z": 0.3075,
+        "sunk_into_bundle": 0.005,
+        "sunk_design": 0.005,
+        "ok": true
+      },
+      "Stem_Mint": {
+        "stem_z": [
+          0.3025,
+          0.3275
+        ],
+        "stem_z_design": [
+          0.3025,
+          0.3275
+        ],
+        "bar_bottom_z": 0.3275,
+        "top_at_bar_bottom": -0.0,
+        "bundle_top_z": 0.3075,
+        "sunk_into_bundle": 0.005,
+        "sunk_design": 0.005,
+        "ok": true
+      }
+    },
+    "twine_gap": {
+      "twine_z": [
+        0.465,
+        0.49
+      ],
+      "twine_z_design": [
+        0.465,
+        0.49
+      ],
+      "bar_bottom_z": 0.49,
+      "top_at_bar_bottom": 0.0,
+      "tag_top_z": 0.47,
+      "sunk_into_tag": 0.005,
+      "sunk_design": 0.005,
+      "ok": true
+    },
+    "sprig_gap": {
+      "Sprig_1": {
+        "x_range": [
+          0.0299,
+          0.13
+        ],
+        "x_design": [
+          0.03,
+          0.13
+        ],
+        "y_range": [
+          -0.037,
+          -0.023
+        ],
+        "wall_inner_y": 0.058,
+        "z_min": 0.0159,
+        "z_min_design": 0.015,
+        "basket_top_z": 0.015,
+        "rests_on_plate": 0.0009,
+        "ok": true
+      },
+      "Sprig_2": {
+        "x_range": [
+          0.0299,
+          0.13
+        ],
+        "x_design": [
+          0.03,
+          0.13
+        ],
+        "y_range": [
+          -0.007,
+          0.007
+        ],
+        "wall_inner_y": 0.058,
+        "z_min": 0.0159,
+        "z_min_design": 0.015,
+        "basket_top_z": 0.015,
+        "rests_on_plate": 0.0009,
+        "ok": true
+      },
+      "Sprig_3": {
+        "x_range": [
+          0.0299,
+          0.13
+        ],
+        "x_design": [
+          0.03,
+          0.13
+        ],
+        "y_range": [
+          0.023,
+          0.037
+        ],
+        "wall_inner_y": 0.058,
+        "z_min": 0.0159,
+        "z_min_design": 0.015,
+        "basket_top_z": 0.015,
+        "rests_on_plate": 0.0009,
+        "ok": true
+      }
+    },
+    "leaf_attach": {
+      "Sage": {
+        "base_centre_radial": [
+          0.0381,
+          0.038,
+          0.0381,
+          0.0381,
+          0.038,
+          0.0381
+        ],
+        "base_centre_design": 0.038,
+        "base_ring_max_radial": 0.044,
+        "base_ring_max_design_continuous": 0.0447,
+        "bundle_bottom_r": 0.042,
+        "ring_proud_of_wall": 0.002,
+        "ok": true
+      },
+      "Lavender": {
+        "base_centre_radial": [
+          0.0381,
+          0.038,
+          0.0381,
+          0.0381,
+          0.038,
+          0.0381
+        ],
+        "base_centre_design": 0.038,
+        "base_ring_max_radial": 0.044,
+        "base_ring_max_design_continuous": 0.0447,
+        "bundle_bottom_r": 0.042,
+        "ring_proud_of_wall": 0.002,
+        "ok": true
+      },
+      "Chamomile": {
+        "base_centre_radial": [
+          0.0381,
+          0.038,
+          0.0381,
+          0.0381,
+          0.038,
+          0.0381
+        ],
+        "base_centre_design": 0.038,
+        "base_ring_max_radial": 0.044,
+        "base_ring_max_design_continuous": 0.0447,
+        "bundle_bottom_r": 0.042,
+        "ring_proud_of_wall": 0.002,
+        "ok": true
+      },
+      "Mint": {
+        "base_centre_radial": [
+          0.0381,
+          0.038,
+          0.0381,
+          0.0381,
+          0.038,
+          0.0381
+        ],
+        "base_centre_design": 0.038,
+        "base_ring_max_radial": 0.044,
+        "base_ring_max_design_continuous": 0.0447,
+        "bundle_bottom_r": 0.042,
+        "ring_proud_of_wall": 0.002,
+        "ok": true
+      }
+    },
+    "overall": {
+      "bbox": [
+        -0.28,
+        0.28,
+        -0.08,
+        0.08,
+        0.0,
+        0.536
+      ],
+      "width": 0.56,
+      "depth": 0.16,
+      "height": 0.536,
+      "expected_size": [
+        0.56,
+        0.16,
+        0.5365
+      ],
+      "note_size": [
+        0.56,
+        0.16,
+        0.536
+      ],
+      "ok": true
+    },
+    "ground": {
+      "z_min": 0.0,
+      "z_max": 0.536,
+      "foot_bottom_z": 0.0,
+      "ok": true
+    },
+    "torus_winding": {
+      "Tie_Sage": 0,
+      "Tie_Lavender": 0,
+      "Tie_Chamomile": 0,
+      "Tie_Mint": 0
+    },
+    "centroid_winding": {
+      "Post_L": 0,
+      "Foot_L": 0,
+      "Post_R": 0,
+      "Foot_R": 0,
+      "TopBar": 0,
+      "MidBar": 0,
+      "Stem_Sage": 0,
+      "Bundle_Sage": 0,
+      "Leaf_Sage_1": 0,
+      "Leaf_Sage_2": 0,
+      "Leaf_Sage_3": 0,
+      "Leaf_Sage_4": 0,
+      "Leaf_Sage_5": 0,
+      "Leaf_Sage_6": 0,
+      "Stem_Lavender": 0,
+      "Bundle_Lavender": 0,
+      "Leaf_Lavender_1": 0,
+      "Leaf_Lavender_2": 0,
+      "Leaf_Lavender_3": 0,
+      "Leaf_Lavender_4": 0,
+      "Leaf_Lavender_5": 0,
+      "Leaf_Lavender_6": 0,
+      "Stem_Chamomile": 0,
+      "Bundle_Chamomile": 0,
+      "Leaf_Chamomile_1": 0,
+      "Leaf_Chamomile_2": 0,
+      "Leaf_Chamomile_3": 0,
+      "Leaf_Chamomile_4": 0,
+      "Leaf_Chamomile_5": 0,
+      "Leaf_Chamomile_6": 0,
+      "Stem_Mint": 0,
+      "Bundle_Mint": 0,
+      "Leaf_Mint_1": 0,
+      "Leaf_Mint_2": 0,
+      "Leaf_Mint_3": 0,
+      "Leaf_Mint_4": 0,
+      "Leaf_Mint_5": 0,
+      "Leaf_Mint_6": 0,
+      "Basket": 0,
+      "BasketWall_F": 0,
+      "BasketWall_B": 0,
+      "BasketWall_L": 0,
+      "BasketWall_R": 0,
+      "Sprig_1": 0,
+      "Sprig_2": 0,
+      "Sprig_3": 0,
+      "HangTag": 0,
+      "TagTwine": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": []
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Rack_Wood",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.8,
+        "base_color": [
+          0.45,
+          0.3,
+          0.16
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.45,
+          0.3,
+          0.16
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_WoodDark",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.35,
+          0.22,
+          0.11
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.35,
+          0.22,
+          0.11
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Twine",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.9,
+        "base_color": [
+          0.72,
+          0.6,
+          0.4
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.72,
+          0.6,
+          0.4
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Herb_Sage",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.35,
+          0.55,
+          0.3
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.35,
+          0.55,
+          0.3
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Herb_Lavender",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.55,
+          0.45,
+          0.7
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.45,
+          0.7
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Herb_Chamomile",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.75,
+          0.65,
+          0.25
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.75,
+          0.65,
+          0.25
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Herb_Mint",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.3,
+          0.6,
+          0.45
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.3,
+          0.6,
+          0.45
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Sprig_1",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.35,
+          0.55,
+          0.3
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.35,
+          0.55,
+          0.3
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Sprig_2",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.75,
+          0.65,
+          0.25
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.75,
+          0.65,
+          0.25
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Sprig_3",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.3,
+          0.6,
+          0.45
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.3,
+          0.6,
+          0.45
+        ],
+        "ok": true
+      },
+      {
+        "name": "Rack_Parchment",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.85,
+          0.78,
+          0.6
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.85,
+          0.78,
+          0.6
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}

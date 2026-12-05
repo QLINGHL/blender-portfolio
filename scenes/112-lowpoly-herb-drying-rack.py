@@ -211,10 +211,12 @@ BUNDLE_SIDES = 8
 LEAF_R = 0.008
 LEAF_LEN = 0.035
 LEAF_SIDES = 6
-# leaf direction (0.55, 0.55, -0.835) is not unit length; the real
-# vertical drop of a leaf tip is LEAF_LEN * 0.835 / |direction|
-LEAF_DROP = LEAF_LEN * 0.835 / math.sqrt(0.55 ** 2 + 0.55 ** 2
-                                        + 0.835 ** 2)
+# leaf direction is (0.55*cosA, 0.55*sinA, -0.835): 0.55 is the
+# horizontal magnitude, so |direction| = sqrt(0.55**2 + 0.835**2)
+# = 0.9999 (113 correction: the old formula double-counted the
+# horizontal component as sqrt(0.55**2 + 0.55**2 + 0.835**2)).
+# The real vertical drop of a leaf tip is LEAF_LEN * 0.835 / |direction|.
+LEAF_DROP = LEAF_LEN * 0.835 / math.sqrt(0.55 ** 2 + 0.835 ** 2)
 # bundles: (name, bar_z, x, colour)
 BUNDLES = [
     ("Sage", TOP_BAR_Z, -0.16, (0.35, 0.55, 0.30)),
