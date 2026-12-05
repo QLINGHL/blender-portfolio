@@ -1,0 +1,725 @@
+{
+  "asset": "herb_drying_rack_training_data",
+  "labels": [
+    "lowpoly_alchemist",
+    "lowpoly_herb_drying_rack",
+    "lowpoly_magnifier",
+    "lowpoly_worktable"
+  ],
+  "source_blends": [
+    "scenes/112-lowpoly-herb-drying-rack.blend",
+    "scenes/103-lowpoly-magnifier.blend",
+    "scenes/049-lowpoly-alchemist.blend"
+  ],
+  "layout": "Studio scene, no walls: the 112 herb drying rack stands on the worktable top at (0.38, -0.10, 0.725), 0.560 x 0.160 x 0.536 m, feet bottom on the table top; its left bar end sits flush with the table's left edge (x 0.100), feet at x 0.12..0.64 are inside; the 103 magnifier lies flat face-up on the worktable top at (0.78, -0.10, 0.740), 0.200 x 0.391 x 0.036 m, handle toward the front camera, x gap 0.020 to the rack; the small wooden worktable stands at (0.55, -0.10), top surface z 0.725; the 049 alchemist stands behind the table at (0, 0.55) facing the front camera so the flask he holds in front of him stays visible. Ground plane + three-point studio lights. Views are front / front-right diagonal / right side / high from the left. The 112 source passed 113 QA with no defects; the 103 source passed 104 QA with no defects. Name note: no collisions between the three blends, so 049's flask keeps the name Flask (same as 111, unlike 108, where 106 owned Flask first and 049's became Flask.001).",
+  "image": "renders/114-training-data-sample.png",
+  "image_size": [
+    1024,
+    1024
+  ],
+  "coordinate_system": "normalized 0-1 within each view's own 512x512 panel, origin top-left, y down; 'panel' gives the view's [x, y, w, h] in the 1024x1024 sheet, so a full-sheet coordinate is (panel_x + bbox_x*512)/1024",
+  "poly_counts": {
+    "groups": {
+      "alchemist": 1004,
+      "herb_drying_rack": 870,
+      "magnifier": 736,
+      "worktable": 30
+    },
+    "per_object": {
+      "Shoe.001": 6,
+      "Shoe": 6,
+      "Shawl": 32,
+      "Robe": 48,
+      "PotionRedCork": 18,
+      "PotionRedBody": 24,
+      "PotionPurpleCork": 18,
+      "PotionPurpleBody": 24,
+      "PotionBlueCork": 18,
+      "PotionBlueBody": 24,
+      "Neck": 18,
+      "Leg.001": 36,
+      "Leg": 36,
+      "Head": 48,
+      "Hand.001": 24,
+      "Hand": 24,
+      "HairCap": 40,
+      "GoggleStrap": 64,
+      "GoggleRim.001": 48,
+      "GoggleRim": 48,
+      "GoggleLens.001": 24,
+      "GoggleLens": 24,
+      "FlaskLiquid": 32,
+      "FlaskCork": 18,
+      "Flask": 40,
+      "Eye.001": 18,
+      "Eye": 18,
+      "Cuff.001": 18,
+      "Cuff": 18,
+      "Collar": 24,
+      "Buckle": 6,
+      "Belt": 24,
+      "Beard": 40,
+      "Arm.001": 36,
+      "Arm": 36,
+      "ApronStrap.001": 6,
+      "ApronStrap": 6,
+      "ApronPocket": 6,
+      "Apron": 6,
+      "TopBar": 6,
+      "Tie_Sage": 72,
+      "Tie_Mint": 72,
+      "Tie_Lavender": 72,
+      "Tie_Chamomile": 72,
+      "TagTwine": 18,
+      "Stem_Sage": 18,
+      "Stem_Mint": 18,
+      "Stem_Lavender": 18,
+      "Stem_Chamomile": 18,
+      "Sprig_3": 12,
+      "Sprig_2": 12,
+      "Sprig_1": 12,
+      "Post_R": 6,
+      "Post_L": 6,
+      "MidBar": 6,
+      "Leaf_Sage_6": 12,
+      "Leaf_Sage_5": 12,
+      "Leaf_Sage_4": 12,
+      "Leaf_Sage_3": 12,
+      "Leaf_Sage_2": 12,
+      "Leaf_Sage_1": 12,
+      "Leaf_Mint_6": 12,
+      "Leaf_Mint_5": 12,
+      "Leaf_Mint_4": 12,
+      "Leaf_Mint_3": 12,
+      "Leaf_Mint_2": 12,
+      "Leaf_Mint_1": 12,
+      "Leaf_Lavender_6": 12,
+      "Leaf_Lavender_5": 12,
+      "Leaf_Lavender_4": 12,
+      "Leaf_Lavender_3": 12,
+      "Leaf_Lavender_2": 12,
+      "Leaf_Lavender_1": 12,
+      "Leaf_Chamomile_6": 12,
+      "Leaf_Chamomile_5": 12,
+      "Leaf_Chamomile_4": 12,
+      "Leaf_Chamomile_3": 12,
+      "Leaf_Chamomile_2": 12,
+      "Leaf_Chamomile_1": 12,
+      "HangTag": 6,
+      "Foot_R": 6,
+      "Foot_L": 6,
+      "Bundle_Sage": 24,
+      "Bundle_Mint": 24,
+      "Bundle_Lavender": 24,
+      "Bundle_Chamomile": 24,
+      "BasketWall_R": 6,
+      "BasketWall_L": 6,
+      "BasketWall_F": 6,
+      "BasketWall_B": 6,
+      "Basket": 6,
+      "Rim": 320,
+      "PivotPin": 36,
+      "Lens": 288,
+      "Handle": 36,
+      "Ferrule": 36,
+      "EndKnob": 20,
+      "Table_Top": 6,
+      "TableLeg_0": 6,
+      "TableLeg_1": 6,
+      "TableLeg_2": 6,
+      "TableLeg_3": 6
+    }
+  },
+  "total_polys": 2640,
+  "scene_total_polys": 2641,
+  "views": [
+    {
+      "view": "front",
+      "azimuth_deg": 0.0,
+      "elevation_deg": 11.0,
+      "panel": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.4322,
+        0.3276,
+        0.6936,
+        0.6662
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.4322,
+            0.3276,
+            0.5678,
+            0.6402
+          ],
+          "keypoints": {
+            "head_center": [
+              0.5,
+              0.367
+            ],
+            "goggles_center": [
+              0.5,
+              0.3524
+            ],
+            "flask_center": [
+              0.5,
+              0.4607
+            ],
+            "flask_liquid_center": [
+              0.5,
+              0.47
+            ],
+            "belt_bottle_red_center": [
+              0.4533,
+              0.4942
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_herb_drying_rack",
+          "bbox": [
+            0.5182,
+            0.4246,
+            0.6239,
+            0.526
+          ],
+          "keypoints": {
+            "top_bar_center": [
+              0.5711,
+              0.4305
+            ],
+            "mid_bar_center": [
+              0.5707,
+              0.461
+            ],
+            "bundle_sage_center": [
+              0.541,
+              0.4471
+            ],
+            "bundle_lavender_center": [
+              0.5933,
+              0.4471
+            ],
+            "bundle_chamomile_center": [
+              0.5594,
+              0.477
+            ],
+            "bundle_mint_center": [
+              0.6095,
+              0.477
+            ],
+            "basket_center": [
+              0.5847,
+              0.5215
+            ],
+            "hang_tag_center": [
+              0.613,
+              0.4416
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.6252,
+            0.5152,
+            0.6623,
+            0.5346
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.6437,
+              0.5201
+            ],
+            "rim_center": [
+              0.6437,
+              0.5201
+            ],
+            "handle_center": [
+              0.6481,
+              0.5274
+            ],
+            "ferrule_center": [
+              0.6464,
+              0.5246
+            ],
+            "pivot_pin_center": [
+              0.6459,
+              0.5237
+            ],
+            "end_knob_center": [
+              0.6504,
+              0.5312
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5175,
+            0.5117,
+            0.6936,
+            0.6662
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.6012,
+              0.5273
+            ],
+            "table_center": [
+              0.6003,
+              0.5772
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "diag",
+      "azimuth_deg": 47.3,
+      "elevation_deg": 20.6,
+      "panel": [
+        512,
+        0,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.5053,
+        0.3349,
+        0.692,
+        0.6962
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5146,
+            0.3349,
+            0.6647,
+            0.6256
+          ],
+          "keypoints": {
+            "head_center": [
+              0.6067,
+              0.3718
+            ],
+            "goggles_center": [
+              0.5885,
+              0.3611
+            ],
+            "flask_center": [
+              0.5508,
+              0.4621
+            ],
+            "flask_liquid_center": [
+              0.5506,
+              0.4701
+            ],
+            "belt_bottle_red_center": [
+              0.5222,
+              0.4807
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_herb_drying_rack",
+          "bbox": [
+            0.5323,
+            0.4386,
+            0.6208,
+            0.5522
+          ],
+          "keypoints": {
+            "top_bar_center": [
+              0.5776,
+              0.4525
+            ],
+            "mid_bar_center": [
+              0.5769,
+              0.4798
+            ],
+            "bundle_sage_center": [
+              0.5572,
+              0.4609
+            ],
+            "bundle_lavender_center": [
+              0.5926,
+              0.4725
+            ],
+            "bundle_chamomile_center": [
+              0.569,
+              0.4915
+            ],
+            "bundle_mint_center": [
+              0.6035,
+              0.5036
+            ],
+            "basket_center": [
+              0.5855,
+              0.5373
+            ],
+            "hang_tag_center": [
+              0.6067,
+              0.472
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.5908,
+            0.5443,
+            0.6453,
+            0.5688
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.6273,
+              0.5522
+            ],
+            "rim_center": [
+              0.6273,
+              0.5522
+            ],
+            "handle_center": [
+              0.6051,
+              0.5611
+            ],
+            "ferrule_center": [
+              0.6137,
+              0.5577
+            ],
+            "pivot_pin_center": [
+              0.6163,
+              0.5566
+            ],
+            "end_knob_center": [
+              0.5937,
+              0.5658
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.5053,
+            0.5095,
+            0.692,
+            0.6962
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5968,
+              0.5469
+            ],
+            "table_center": [
+              0.5953,
+              0.5911
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "side",
+      "azimuth_deg": 90.0,
+      "elevation_deg": 9.9,
+      "panel": [
+        0,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.4898,
+        0.3515,
+        0.727,
+        0.7085
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.5539,
+            0.3515,
+            0.727,
+            0.6608
+          ],
+          "keypoints": {
+            "head_center": [
+              0.659,
+              0.3921
+            ],
+            "goggles_center": [
+              0.6297,
+              0.3752
+            ],
+            "flask_center": [
+              0.5732,
+              0.4761
+            ],
+            "flask_liquid_center": [
+              0.5731,
+              0.485
+            ],
+            "belt_bottle_red_center": [
+              0.5717,
+              0.5009
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_herb_drying_rack",
+          "bbox": [
+            0.5299,
+            0.4422,
+            0.5635,
+            0.555
+          ],
+          "keypoints": {
+            "top_bar_center": [
+              0.5466,
+              0.4516
+            ],
+            "mid_bar_center": [
+              0.5464,
+              0.482
+            ],
+            "bundle_sage_center": [
+              0.5453,
+              0.464
+            ],
+            "bundle_lavender_center": [
+              0.5474,
+              0.4715
+            ],
+            "bundle_chamomile_center": [
+              0.5458,
+              0.4961
+            ],
+            "bundle_mint_center": [
+              0.5479,
+              0.5048
+            ],
+            "basket_center": [
+              0.5465,
+              0.5454
+            ],
+            "hang_tag_center": [
+              0.5483,
+              0.4687
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.4919,
+            0.5518,
+            0.5688,
+            0.563
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.5491,
+              0.5573
+            ],
+            "rim_center": [
+              0.5491,
+              0.5573
+            ],
+            "handle_center": [
+              0.513,
+              0.5573
+            ],
+            "ferrule_center": [
+              0.5267,
+              0.5573
+            ],
+            "pivot_pin_center": [
+              0.531,
+              0.5573
+            ],
+            "end_knob_center": [
+              0.4949,
+              0.5573
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4898,
+            0.5333,
+            0.6123,
+            0.7085
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.5472,
+              0.555
+            ],
+            "table_center": [
+              0.5468,
+              0.6062
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "view": "high",
+      "azimuth_deg": 293.3,
+      "elevation_deg": 43.1,
+      "panel": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "scene_bbox": [
+        0.3178,
+        0.3586,
+        0.5595,
+        0.5913
+      ],
+      "objects": [
+        {
+          "label": "lowpoly_alchemist",
+          "bbox": [
+            0.3178,
+            0.3586,
+            0.4647,
+            0.5913
+          ],
+          "keypoints": {
+            "head_center": [
+              0.3741,
+              0.3941
+            ],
+            "goggles_center": [
+              0.3959,
+              0.3887
+            ],
+            "flask_center": [
+              0.4427,
+              0.4681
+            ],
+            "flask_liquid_center": [
+              0.443,
+              0.4738
+            ],
+            "belt_bottle_red_center": [
+              0.4257,
+              0.5126
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_herb_drying_rack",
+          "bbox": [
+            0.4621,
+            0.3941,
+            0.5144,
+            0.5027
+          ],
+          "keypoints": {
+            "top_bar_center": [
+              0.4883,
+              0.4196
+            ],
+            "mid_bar_center": [
+              0.4885,
+              0.4382
+            ],
+            "bundle_sage_center": [
+              0.4789,
+              0.4437
+            ],
+            "bundle_lavender_center": [
+              0.4954,
+              0.4197
+            ],
+            "bundle_chamomile_center": [
+              0.4851,
+              0.453
+            ],
+            "bundle_mint_center": [
+              0.5005,
+              0.4302
+            ],
+            "basket_center": [
+              0.4933,
+              0.4673
+            ],
+            "hang_tag_center": [
+              0.5013,
+              0.4076
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_magnifier",
+          "bbox": [
+            0.4971,
+            0.431,
+            0.5479,
+            0.4518
+          ],
+          "keypoints": {
+            "lens_center": [
+              0.5107,
+              0.44
+            ],
+            "rim_center": [
+              0.5107,
+              0.44
+            ],
+            "handle_center": [
+              0.5339,
+              0.4464
+            ],
+            "ferrule_center": [
+              0.525,
+              0.444
+            ],
+            "pivot_pin_center": [
+              0.5223,
+              0.4432
+            ],
+            "end_knob_center": [
+              0.5456,
+              0.4497
+            ]
+          }
+        },
+        {
+          "label": "lowpoly_worktable",
+          "bbox": [
+            0.4337,
+            0.4142,
+            0.5595,
+            0.5778
+          ],
+          "keypoints": {
+            "table_top_center": [
+              0.4983,
+              0.4631
+            ],
+            "table_center": [
+              0.4983,
+              0.4915
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
