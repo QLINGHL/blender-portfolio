@@ -1,0 +1,1200 @@
+{
+  "asset": "115-lowpoly-parchment-scroll",
+  "parts": 29,
+  "total_faces": 608,
+  "total_verts": 532,
+  "tris": 264,
+  "quads": 344,
+  "ngons": 0,
+  "ngons_ok": true,
+  "duplicate_verts": 0,
+  "loose_edges": 0,
+  "nonmanifold_edges": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 0,
+  "boundary_edges_ok": true,
+  "open_boundary_edges": 0,
+  "inverted_normals": 0,
+  "inverted_normals_recalc_raw": 0,
+  "inverted_normals_recalc_excluded": 0,
+  "analytic_flipped_total": 0,
+  "face_counts_match_design": true,
+  "face_mismatch": {},
+  "missing_parts": [],
+  "extra_parts": [],
+  "uv_out_of_bounds": 0,
+  "uv_ok": true,
+  "uv_utilization_per_part": {
+    "Border_B": 0.013,
+    "Border_F": 0.013,
+    "Glyph_1_1": 0.541,
+    "Glyph_1_2": 0.828,
+    "Glyph_1_3": 0.485,
+    "Glyph_2_1": 0.541,
+    "Glyph_2_2": 0.704,
+    "Glyph_2_3": 0.485,
+    "Glyph_3_1": 0.541,
+    "Glyph_3_2": 0.828,
+    "Glyph_3_3": 0.485,
+    "Glyph_4_1": 0.541,
+    "Glyph_4_2": 0.704,
+    "Glyph_4_3": 0.485,
+    "Knob_L_Neg": 0.455,
+    "Knob_L_Pos": 0.455,
+    "Knob_R_Neg": 0.455,
+    "Knob_R_Pos": 0.455,
+    "PaperRoll_L": 0.775,
+    "PaperRoll_R": 0.775,
+    "Roller_L": 0.324,
+    "Roller_R": 0.324,
+    "RuneRing": 0.085,
+    "RuneTri_1": 0.173,
+    "RuneTri_2": 0.173,
+    "RuneTri_3": 0.173,
+    "Sheet": 0.847,
+    "WaxEmboss": 0.448,
+    "WaxSeal": 0.444
+  },
+  "uv_islands": 177,
+  "uv_overlap_pct": 0.0,
+  "uv_overlap_worst_part": "Border_B",
+  "empty_material_slots": 0,
+  "structure": {
+    "boxes": {
+      "Sheet": {
+        "range": [
+          -0.26,
+          0.26,
+          -0.11,
+          0.11,
+          0.001,
+          0.003
+        ],
+        "expected": [
+          -0.26,
+          0.26,
+          -0.11,
+          0.11,
+          0.001,
+          0.003
+        ],
+        "ok": true
+      },
+      "Border_F": {
+        "range": [
+          -0.24,
+          0.24,
+          -0.096,
+          -0.094,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.24,
+          0.24,
+          -0.096,
+          -0.094,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Border_B": {
+        "range": [
+          -0.24,
+          0.24,
+          0.094,
+          0.096,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.24,
+          0.24,
+          0.094,
+          0.096,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_1_1": {
+        "range": [
+          -0.23,
+          -0.212,
+          -0.077,
+          -0.073,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.23,
+          -0.21200000000000002,
+          -0.07675,
+          -0.07325,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_1_2": {
+        "range": [
+          -0.185,
+          -0.173,
+          -0.077,
+          -0.073,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.185,
+          -0.173,
+          -0.07675,
+          -0.07325,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_1_3": {
+        "range": [
+          -0.14,
+          -0.12,
+          -0.077,
+          -0.073,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.14,
+          -0.12000000000000001,
+          -0.07675,
+          -0.07325,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_2_1": {
+        "range": [
+          -0.23,
+          -0.212,
+          -0.027,
+          -0.023,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.23,
+          -0.21200000000000002,
+          -0.026750000000000003,
+          -0.02325,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_2_2": {
+        "range": [
+          -0.181,
+          -0.177,
+          -0.032,
+          -0.018,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.18075,
+          -0.17725,
+          -0.032,
+          -0.018000000000000002,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_2_3": {
+        "range": [
+          -0.14,
+          -0.12,
+          -0.027,
+          -0.023,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.14,
+          -0.12000000000000001,
+          -0.026750000000000003,
+          -0.02325,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_3_1": {
+        "range": [
+          -0.23,
+          -0.212,
+          0.023,
+          0.027,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.23,
+          -0.21200000000000002,
+          0.02325,
+          0.026750000000000003,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_3_2": {
+        "range": [
+          -0.185,
+          -0.173,
+          0.023,
+          0.027,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.185,
+          -0.173,
+          0.02325,
+          0.026750000000000003,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_3_3": {
+        "range": [
+          -0.14,
+          -0.12,
+          0.023,
+          0.027,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.14,
+          -0.12000000000000001,
+          0.02325,
+          0.026750000000000003,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_4_1": {
+        "range": [
+          -0.23,
+          -0.212,
+          0.073,
+          0.077,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.23,
+          -0.21200000000000002,
+          0.07325,
+          0.07675,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_4_2": {
+        "range": [
+          -0.181,
+          -0.177,
+          0.068,
+          0.082,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.18075,
+          -0.17725,
+          0.06799999999999999,
+          0.082,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      },
+      "Glyph_4_3": {
+        "range": [
+          -0.14,
+          -0.12,
+          0.073,
+          0.077,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.14,
+          -0.12000000000000001,
+          0.07325,
+          0.07675,
+          0.003,
+          0.0042
+        ],
+        "ok": true
+      }
+    },
+    "cyls": {
+      "Roller_L": {
+        "range": [
+          -0.28,
+          -0.24,
+          -0.18,
+          0.18,
+          0.012,
+          0.052
+        ],
+        "expected": [
+          -0.28,
+          -0.24,
+          -0.18,
+          0.18,
+          0.012,
+          0.052
+        ],
+        "rings": [
+          [
+            -0.18,
+            16,
+            0.02
+          ],
+          [
+            0.18,
+            16,
+            0.02
+          ]
+        ],
+        "tri_axial_positions": [
+          -0.18,
+          0.18
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "PaperRoll_L": {
+        "range": [
+          -0.292,
+          -0.228,
+          -0.12,
+          0.12,
+          0.0,
+          0.064
+        ],
+        "expected": [
+          -0.292,
+          -0.228,
+          -0.12,
+          0.12,
+          0.0,
+          0.064
+        ],
+        "rings": [
+          [
+            -0.12,
+            16,
+            0.032
+          ],
+          [
+            0.12,
+            16,
+            0.032
+          ]
+        ],
+        "tri_axial_positions": [
+          -0.12,
+          0.12
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "Roller_R": {
+        "range": [
+          0.24,
+          0.28,
+          -0.18,
+          0.18,
+          0.012,
+          0.052
+        ],
+        "expected": [
+          0.24,
+          0.28,
+          -0.18,
+          0.18,
+          0.012,
+          0.052
+        ],
+        "rings": [
+          [
+            -0.18,
+            16,
+            0.02
+          ],
+          [
+            0.18,
+            16,
+            0.02
+          ]
+        ],
+        "tri_axial_positions": [
+          -0.18,
+          0.18
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "PaperRoll_R": {
+        "range": [
+          0.228,
+          0.292,
+          -0.12,
+          0.12,
+          0.0,
+          0.064
+        ],
+        "expected": [
+          0.228,
+          0.292,
+          -0.12,
+          0.12,
+          0.0,
+          0.064
+        ],
+        "rings": [
+          [
+            -0.12,
+            16,
+            0.032
+          ],
+          [
+            0.12,
+            16,
+            0.032
+          ]
+        ],
+        "tri_axial_positions": [
+          -0.12,
+          0.12
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "WaxSeal": {
+        "range": [
+          0.153,
+          0.217,
+          -0.032,
+          0.032,
+          0.003,
+          0.008
+        ],
+        "expected": [
+          0.153,
+          0.217,
+          -0.032,
+          0.032,
+          0.003,
+          0.008
+        ],
+        "rings": [
+          [
+            0.003,
+            16,
+            0.032
+          ],
+          [
+            0.008,
+            16,
+            0.032
+          ]
+        ],
+        "tri_axial_positions": [
+          0.003,
+          0.008
+        ],
+        "tri_count": 32,
+        "ok": true
+      },
+      "WaxEmboss": {
+        "range": [
+          0.167,
+          0.203,
+          -0.018,
+          0.018,
+          0.008,
+          0.011
+        ],
+        "expected": [
+          0.167,
+          0.203,
+          -0.018,
+          0.018,
+          0.008,
+          0.011
+        ],
+        "rings": [
+          [
+            0.008,
+            12,
+            0.018
+          ],
+          [
+            0.011,
+            12,
+            0.018
+          ]
+        ],
+        "tri_axial_positions": [
+          0.008,
+          0.011
+        ],
+        "tri_count": 24,
+        "ok": true
+      }
+    },
+    "ring": {
+      "verts": 144,
+      "verts_design": 144,
+      "axial_min": 0.0033,
+      "axial_max": 0.0067,
+      "axial_design": [
+        0.003,
+        0.007
+      ],
+      "radial_min": 0.048,
+      "radial_max": 0.052,
+      "radial_design": [
+        0.048,
+        0.052
+      ],
+      "ok": true
+    },
+    "knobs": {
+      "Knob_L_Pos": {
+        "range": [
+          -0.283,
+          -0.237,
+          0.173,
+          0.217,
+          0.006,
+          0.058
+        ],
+        "expected": [
+          -0.283,
+          -0.237,
+          0.173,
+          0.217,
+          0.006,
+          0.058
+        ],
+        "verts": 12,
+        "faces": 20,
+        "tris": 20,
+        "ok": true
+      },
+      "Knob_L_Neg": {
+        "range": [
+          -0.283,
+          -0.237,
+          -0.217,
+          -0.173,
+          0.006,
+          0.058
+        ],
+        "expected": [
+          -0.283,
+          -0.237,
+          -0.217,
+          -0.173,
+          0.006,
+          0.058
+        ],
+        "verts": 12,
+        "faces": 20,
+        "tris": 20,
+        "ok": true
+      },
+      "Knob_R_Pos": {
+        "range": [
+          0.237,
+          0.283,
+          0.173,
+          0.217,
+          0.006,
+          0.058
+        ],
+        "expected": [
+          0.237,
+          0.283,
+          0.173,
+          0.217,
+          0.006,
+          0.058
+        ],
+        "verts": 12,
+        "faces": 20,
+        "tris": 20,
+        "ok": true
+      },
+      "Knob_R_Neg": {
+        "range": [
+          0.237,
+          0.283,
+          -0.217,
+          -0.173,
+          0.006,
+          0.058
+        ],
+        "expected": [
+          0.237,
+          0.283,
+          -0.217,
+          -0.173,
+          0.006,
+          0.058
+        ],
+        "verts": 12,
+        "faces": 20,
+        "tris": 20,
+        "ok": true
+      }
+    },
+    "tris": {
+      "RuneTri_1": {
+        "range": [
+          -0.012,
+          0.022,
+          -0.019,
+          0.036,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.012,
+          0.022,
+          -0.019,
+          0.036,
+          0.003,
+          0.004
+        ],
+        "ok": true
+      },
+      "RuneTri_2": {
+        "range": [
+          -0.01,
+          0.05,
+          -0.02,
+          -0.015,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          -0.01,
+          0.05,
+          -0.02,
+          -0.016,
+          0.003,
+          0.004
+        ],
+        "ok": true
+      },
+      "RuneTri_3": {
+        "range": [
+          0.018,
+          0.052,
+          -0.019,
+          0.036,
+          0.003,
+          0.004
+        ],
+        "expected": [
+          0.018,
+          0.052,
+          -0.019,
+          0.036,
+          0.003,
+          0.004
+        ],
+        "ok": true
+      }
+    },
+    "rod_gap": {
+      "Roller_L": {
+        "rod_half": 0.18,
+        "rod_half_design": 0.18,
+        "roll_half": 0.12,
+        "roll_half_design": 0.12,
+        "protrudes": 0.06,
+        "protrudes_design": 0.06,
+        "ok": true
+      },
+      "Roller_R": {
+        "rod_half": 0.18,
+        "rod_half_design": 0.18,
+        "roll_half": 0.12,
+        "roll_half_design": 0.12,
+        "protrudes": 0.06,
+        "protrudes_design": 0.06,
+        "ok": true
+      }
+    },
+    "roll_wrap": {
+      "L": {
+        "roll_r": 0.032,
+        "rod_r": 0.02,
+        "radial_gap": 0.012,
+        "radial_gap_design": 0.012,
+        "ok": true
+      },
+      "R": {
+        "roll_r": 0.032,
+        "rod_r": 0.02,
+        "radial_gap": 0.012,
+        "radial_gap_design": 0.012,
+        "ok": true
+      }
+    },
+    "knob_gap": {
+      "Knob_L_Pos": {
+        "knob_inner_y": 0.1729,
+        "knob_inner_design_nominal": 0.169,
+        "rod_end_y": 0.18,
+        "overlap": 0.0071,
+        "overlap_design_nominal": 0.011,
+        "ok": true
+      },
+      "Knob_L_Neg": {
+        "knob_inner_y": 0.1729,
+        "knob_inner_design_nominal": 0.169,
+        "rod_end_y": 0.18,
+        "overlap": 0.0071,
+        "overlap_design_nominal": 0.011,
+        "ok": true
+      },
+      "Knob_R_Pos": {
+        "knob_inner_y": 0.1729,
+        "knob_inner_design_nominal": 0.169,
+        "rod_end_y": 0.18,
+        "overlap": 0.0071,
+        "overlap_design_nominal": 0.011,
+        "ok": true
+      },
+      "Knob_R_Neg": {
+        "knob_inner_y": 0.1729,
+        "knob_inner_design_nominal": 0.169,
+        "rod_end_y": 0.18,
+        "overlap": 0.0071,
+        "overlap_design_nominal": 0.011,
+        "ok": true
+      }
+    },
+    "sheet_tuck": {
+      "sheet_end_x": 0.26,
+      "sheet_end_design": 0.26,
+      "roll_centre_x": 0.26,
+      "roll_centre_design": 0.26,
+      "tuck_past_centre": -0.0,
+      "tuck_design": 0.0,
+      "sheet_inside_roll_outer_edge": 0.032,
+      "sheet_z": [
+        0.001,
+        0.003
+      ],
+      "roll_z": [
+        0.0,
+        0.064
+      ],
+      "sheet_z_inside_roll_z": true,
+      "ok": true
+    },
+    "sheet_ground": {
+      "sheet_bottom_z": 0.001,
+      "sheet_bottom_design": 0.001,
+      "ok": true
+    },
+    "ink_gap": {
+      "Glyph_1_1": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_1_2": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_1_3": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_2_1": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_2_2": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_2_3": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_3_1": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_3_2": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_3_3": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_4_1": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_4_2": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Glyph_4_3": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Border_F": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "Border_B": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      },
+      "RuneRing": {
+        "bottom_z": 0.0033,
+        "sheet_top_z": 0.003,
+        "gap": 0.0003,
+        "ok": true
+      },
+      "WaxSeal": {
+        "bottom_z": 0.003,
+        "sheet_top_z": 0.003,
+        "gap": 0.0,
+        "ok": true
+      }
+    },
+    "seg_gap": {
+      "glyph_block_right": -0.12,
+      "glyph_block_right_design": -0.12,
+      "ring_left": -0.032,
+      "ring_left_design_centreline": -0.03,
+      "ring_left_design_tube": -0.032,
+      "glyph_ring_gap": 0.088,
+      "glyph_ring_gap_design_note": 0.09,
+      "glyph_ring_gap_design_tube": 0.088,
+      "ring_right": 0.072,
+      "ring_right_design_tube": 0.072,
+      "seal_left": 0.153,
+      "seal_left_design": 0.153,
+      "ring_seal_gap": 0.081,
+      "ring_seal_gap_design_note": 0.083,
+      "ring_seal_gap_design_tube": 0.081,
+      "seal_right": 0.217,
+      "seal_right_design": 0.217,
+      "sheet_end": 0.26,
+      "seal_inside_sheet": 0.043,
+      "seal_inside_sheet_design": 0.043,
+      "ok": true
+    },
+    "tri_gap": {
+      "vertex_1": {
+        "pos": [
+          0.02,
+          0.035
+        ],
+        "radial": 0.035,
+        "radial_design": 0.035
+      },
+      "vertex_2": {
+        "pos": [
+          -0.0103,
+          -0.0175
+        ],
+        "radial": 0.035,
+        "radial_design": 0.035
+      },
+      "vertex_3": {
+        "pos": [
+          0.0503,
+          -0.0175
+        ],
+        "radial": 0.035,
+        "radial_design": 0.035
+      },
+      "measured_max_radial": 0.036,
+      "measured_max_radial_design": 0.036,
+      "ring_inner_edge": 0.048,
+      "clearance": 0.012,
+      "clearance_design": 0.012,
+      "ok": true
+    },
+    "emboss_gap": {
+      "emboss_bottom_z": 0.008,
+      "seal_top_z": 0.008,
+      "gap": 0.0,
+      "emboss_r": 0.018,
+      "seal_r": 0.032,
+      "inside_by": 0.014,
+      "inside_by_design": 0.014,
+      "ok": true
+    },
+    "hang": {
+      "rod_bottom_z": 0.012,
+      "rod_bottom_design": 0.012,
+      "knob_bottom_z": 0.006,
+      "knob_bottom_design": 0.006,
+      "ok": true
+    },
+    "overall": {
+      "bbox": [
+        -0.292,
+        0.292,
+        -0.217,
+        0.217,
+        0.0,
+        0.064
+      ],
+      "width": 0.584,
+      "depth": 0.434,
+      "height": 0.064,
+      "expected_size": [
+        0.584,
+        0.434,
+        0.064
+      ],
+      "ok": true
+    },
+    "ground": {
+      "z_min": 0.0,
+      "z_max": 0.064,
+      "roll_bottom_z": 0.0,
+      "ok": true
+    },
+    "ring_winding": 0,
+    "centroid_winding": {
+      "Roller_L": 0,
+      "PaperRoll_L": 0,
+      "Knob_L_Pos": 0,
+      "Knob_L_Neg": 0,
+      "Roller_R": 0,
+      "PaperRoll_R": 0,
+      "Knob_R_Pos": 0,
+      "Knob_R_Neg": 0,
+      "Sheet": 0,
+      "Border_F": 0,
+      "Border_B": 0,
+      "Glyph_1_1": 0,
+      "Glyph_1_2": 0,
+      "Glyph_1_3": 0,
+      "Glyph_2_1": 0,
+      "Glyph_2_2": 0,
+      "Glyph_2_3": 0,
+      "Glyph_3_1": 0,
+      "Glyph_3_2": 0,
+      "Glyph_3_3": 0,
+      "Glyph_4_1": 0,
+      "Glyph_4_2": 0,
+      "Glyph_4_3": 0,
+      "RuneTri_1": 0,
+      "RuneTri_2": 0,
+      "RuneTri_3": 0,
+      "WaxSeal": 0,
+      "WaxEmboss": 0
+    },
+    "analytic_flipped_total": 0,
+    "defects": []
+  },
+  "structure_ok": true,
+  "materials": {
+    "rows": [
+      {
+        "name": "Scroll_Wood",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.8,
+        "base_color": [
+          0.45,
+          0.3,
+          0.16
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.45,
+          0.3,
+          0.16
+        ],
+        "ok": true
+      },
+      {
+        "name": "Scroll_WoodDark",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.35,
+          0.22,
+          0.11
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.35,
+          0.22,
+          0.11
+        ],
+        "ok": true
+      },
+      {
+        "name": "Scroll_Parchment",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.87,
+          0.8,
+          0.62
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.87,
+          0.8,
+          0.62
+        ],
+        "ok": true
+      },
+      {
+        "name": "Scroll_PaperRoll",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.85,
+        "base_color": [
+          0.84,
+          0.76,
+          0.58
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.84,
+          0.76,
+          0.58
+        ],
+        "ok": true
+      },
+      {
+        "name": "Scroll_Ink",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.9,
+        "base_color": [
+          0.12,
+          0.1,
+          0.12
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.12,
+          0.1,
+          0.12
+        ],
+        "ok": true
+      },
+      {
+        "name": "Scroll_Wax",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.5,
+        "base_color": [
+          0.55,
+          0.08,
+          0.08
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.55,
+          0.08,
+          0.08
+        ],
+        "ok": true
+      },
+      {
+        "name": "Scroll_WaxDark",
+        "found": true,
+        "metallic": 0.0,
+        "roughness": 0.55,
+        "base_color": [
+          0.42,
+          0.05,
+          0.05
+        ],
+        "alpha": null,
+        "render_method": null,
+        "design_color_linear": [
+          0.42,
+          0.05,
+          0.05
+        ],
+        "ok": true
+      }
+    ],
+    "all_ok": true,
+    "unused_design_mats": [],
+    "assignment_mismatches": [],
+    "empty_material_slots": 0
+  },
+  "overall_pass": true
+}
